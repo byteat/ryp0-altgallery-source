@@ -61,6 +61,23 @@
       "excludePrerelease": true,
       "maxVersions": 10,
       "required": false
+    },
+    {
+      "name": "dshgo",
+      "type": "github-releases",
+      "repo": "ccch1mneyyy/dsh-Go",
+      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+      "appName": "DSH Go",
+      "developerName": "ccch1mneyyy",
+      "subtitle": "DeepSeek Harness 装进口袋：手机本机运行，也能遥控电脑",
+      "localizedDescription": "DSH Go 是 DeepSeek Harness 的移动端：可在手机本机运行引擎，也可遥控桌面主机；内置本机引擎、浏览器、系统工具与手机操控能力。",
+      "iconURL": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-Go/main/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "category": "Tools",
+      "minOSVersion": "15.0",
+      "assetPattern": "-ios-unsigned\\.ipa$",
+      "excludePrerelease": true,
+      "maxVersions": 10,
+      "required": false
     }
   ],
   "network": {
