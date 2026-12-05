@@ -66,7 +66,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/fslalhaitham-crypto/harbor-on-ios-/releases/download/3rdrelease/Harbor.2.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "importSource": {
@@ -137,7 +137,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Kianuni/Erosion-CN/releases/download/v1.0.8/Erosion_v1.0.8_Bilingual.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "importSource": {
@@ -197,7 +197,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/XIaodou0416/Beans-Music/releases/download/v1.6.6/Beans-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "importSource": {
@@ -253,7 +253,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/marioparaschiv/unbound/releases/download/loader-latest/Unbound.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "importSource": {
@@ -323,7 +323,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/amiamii1983/iosdm/releases/download/v1.0/iosdm.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "importSource": {
@@ -383,7 +383,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/asac123/BrogueCE-1.15.1-zh-ios/releases/download/v1.15.1-ios-zh1/BrogueCE-1.15.1-zh-ios-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "importSource": {
@@ -440,7 +440,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/stremio-origin/ios/releases/download/v1.2.2/stremio-origin-ios-1.2.2.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "importSource": {
@@ -504,7 +504,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/swaggyP36000/TrollStore-IPAs/releases/download/07-17-2023/NineAnimator-1.3.0-3.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "importSource": {
@@ -612,7 +612,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/shopifygav222/horizon-pocket-edition-ios/releases/download/v1.1.4/HorizonPE-1.1.4.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "importSource": {
@@ -711,7 +711,7 @@
       "status": {
         "state": "broken",
         "checkedDownloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.7/Reloc.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Reloc.ipa: Download returned HTTP 404"
       },
       "importSource": {
@@ -791,7 +791,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-9452be9542b601f10cb20703c887b1e7-0e405cbffda16b5d176ee51b2f626d503b219d82-d324455a7436.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "importSource": {
@@ -864,7 +864,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/chrissotraidis/etpad/releases/download/v0.1.1/ETPad-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "importSource": {
@@ -976,7 +976,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/chrissotraidis/padmint/releases/download/v0.6.14/PadMint-ios-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "importSource": {
@@ -1071,7 +1071,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.3.1/NusaNX-0.3.1.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "importSource": {
@@ -1213,7 +1213,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-b781558809afdd11e35bee268dbd3d9d-a9d6321822d266474674f29b39293ab8a9778ddd-81103b5980a8.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "importSource": {
@@ -1267,7 +1267,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://ipa.cypwn.xyz/ipas/CapCut_12.0_Cracked.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "importSource": {
@@ -1749,7 +1749,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/pxx917144686/APP/releases/download/3.0.7/APP_3.0.7.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "importSource": {
@@ -1809,7 +1809,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/frs0n/GestaltEdit/releases/download/v2.3.1/GestaltEdit-v2.3.1-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "importSource": {
@@ -1879,7 +1879,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/DjangoCustard225/Vesper/releases/download/v0.5.4/Vesper.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "importSource": {
@@ -1948,7 +1948,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/verback2308/Opaline/releases/download/1.12.0/Opaline_1.12.0.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "importSource": {
@@ -2004,7 +2004,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/sasobhabha/Gester/releases/download/v1/Gester-2.4.1.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "importSource": {
@@ -2061,7 +2061,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/ryanbr/noop/releases/download/testing-latest/NOOP-ios-unsigned-v12.1.0.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "importSource": {
@@ -2157,7 +2157,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/latest-ios-beta/GameStream-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "importSource": {
@@ -2217,7 +2217,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/34306/ForceDuoApp/releases/download/1.2/ForceDuo-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "importSource": {
@@ -2254,15 +2254,15 @@
       "versions": [
         {
           "version": "beta-latest",
-          "date": "2026-12-04T10:20:44Z",
+          "date": "2026-12-05T13:07:09Z",
           "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/beta-latest/ZYX-Beta-unsigned.ipa",
           "upstreamAssetURL": "https://github.com/henrywizzrd/zyx/releases/download/beta-latest/ZYX-Beta-unsigned.ipa",
-          "size": 28259826,
-          "sha256": "7d77bf1a568b884be84b0343fdd843c16a01d0a102a868ef8b58c06ff27aa07d",
+          "size": 28381662,
+          "sha256": "cd1736af47ddc7f2147480bdb37c32959505b332cd6e55b3e175460e1173f9ee",
           "ipaBundleIdentifier": "com.henrywizzrd.zyx.beta",
           "sourceAssetName": "ZYX-Beta-unsigned.ipa",
           "releaseChannel": "beta",
-          "buildVersion": "284",
+          "buildVersion": "328",
           "sourceAppName": "ZYX Beta"
         },
         {
@@ -2351,9 +2351,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
+        "checkedAt": "2026-12-05T13:09:39Z",
         "checkedDownloadURL": "https://github.com/henrywizzrd/zyx/releases/download/beta-latest/ZYX-Beta-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
-        "message": "Download is available"
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
@@ -2408,7 +2408,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.7.1/AnimeFlow-ios-2.7.1.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "AnimeFlow 是一个跨平台动漫视频播放应用，支持 Android、iOS、Windows、macOS 与 Linux。内置多数据源与自定义 XPath 爬虫配置，支持基于 Anime4K 的实时视频 4K 超分辨率，对接 Bangumi 同步收藏与追番数据，并支持多平台弹幕源与丰富的弹幕设置。",
@@ -2483,7 +2483,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/LinkPass888/CarCanvas/releases/download/v2.1.2/CarCanvas-v2.1.2-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "Replace CarPlay wallpapers with your own photos, with original-cache backup and restore. Powered by worse_query.",
@@ -2609,7 +2609,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Thijs2004/CyPort/releases/download/v1.6.1/CyPort-1.6.1-2.3.1%2B2.5-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: Thijs2004/CyPort.",
@@ -2772,7 +2772,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/MikeMikerson/sts2-ios-launcher-public/releases/download/v1.4.0/STS2Mobile-1.4.0.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: MikeMikerson/sts2-ios-launcher-public.",
@@ -2895,7 +2895,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/MaxFRdev/MaxPS4/releases/download/v0.5.2-beta/MaxPS4-FEXCore-SideStore.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "updatePolicy": "daily",
@@ -2960,7 +2960,7 @@
         "historySyncPending": false,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-89b3469310d84696450242e02fa33d5b",
-        "sourceURL": "https://github.com/cartouche-app/Cartouche/releases/tag/v0.19.0",
+        "sourceURL": "https://github.com/cartouche-app/Cartouche/releases/tag/v0.20.0",
         "workflowPath": ".github/workflows/update-app-project-89b3469310d84696450242e02fa33d5b.yml"
       },
       "backup": {
@@ -2991,13 +2991,52 @@
       "name": "Cartouche",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.19.0/Cartouche-0.19.0.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.20.0/Cartouche-0.20.0.ipa",
+        "checkedAt": "2026-12-05T11:55:55Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v0.20.0",
+          "date": "2026-12-05T11:53:43Z",
+          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.20.0/Cartouche-0.20.0.ipa",
+          "size": 32070317,
+          "sha256": "be90f2e90cc59176e5e36539f061e15bbab715adf8e5d9056225a502504f1f4f",
+          "upstreamAssetURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.20.0/Cartouche-0.20.0.ipa",
+          "sourceAssetName": "Cartouche-0.20.0.ipa",
+          "sourceAppName": "LiveContainer",
+          "ipaBundleIdentifier": "io.github.clabeuhtegrite.cartouche",
+          "releaseChannel": "prerelease",
+          "buildVersion": "0.20.0"
+        },
+        {
+          "version": "v0.20.0",
+          "date": "2026-12-05T11:53:43Z",
+          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.20.0/Cartouche-0.20.0-SideStore.ipa",
+          "size": 32033563,
+          "sha256": "0dd5894907d2d3f01a41ecd09052f3f2b7a3060597dd0572bb3a0e542a0de410",
+          "upstreamAssetURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.20.0/Cartouche-0.20.0-SideStore.ipa",
+          "sourceAssetName": "Cartouche-0.20.0-SideStore.ipa",
+          "sourceAppName": "LiveContainer",
+          "ipaBundleIdentifier": "io.github.clabeuhtegrite.cartouche",
+          "releaseChannel": "prerelease",
+          "buildVersion": "0.20.0"
+        },
+        {
+          "version": "v0.20.0",
+          "date": "2026-12-05T11:53:43Z",
+          "downloadURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.20.0/Cartouche-0.20.0-Own-Certificate.ipa",
+          "size": 28330383,
+          "sha256": "65be92443e9f3754ad322d93add522e553d45c8c4e69f8084d5ab5ed7b60e6df",
+          "upstreamAssetURL": "https://github.com/cartouche-app/Cartouche/releases/download/v0.20.0/Cartouche-0.20.0-Own-Certificate.ipa",
+          "sourceAssetName": "Cartouche-0.20.0-Own-Certificate.ipa",
+          "sourceAppName": "LiveContainer",
+          "ipaBundleIdentifier": "io.github.clabeuhtegrite.cartouche",
+          "releaseChannel": "prerelease",
+          "buildVersion": "0.20.0"
+        },
         {
           "version": "v0.19.0",
           "date": "2026-12-01T15:21:35Z",
@@ -3675,7 +3714,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Niimahz/Anker_build/releases/download/v1.0.0/Anker-v1.0.0-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -3746,7 +3785,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.6.6/HermesEnabler.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "updatePolicy": "daily",
@@ -4034,7 +4073,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/grechucia/gwent-reimagined/releases/download/v1.0.1/GwentReimagined-1.0.1-iOS.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: grechucia/gwent-reimagined.",
@@ -4106,7 +4145,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Lakr233/Asspp/releases/download/4.2.2/Asspp.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: Lakr233/Asspp.",
@@ -4278,7 +4317,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/oneamendez/crate-ios/releases/download/v0.2.1/crate-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: oneamendez/crate-ios.",
@@ -4425,7 +4464,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/DevZer0D4Y/UT2004-iOS/releases/download/v0.1.0-7/UT2004-iOS-0.1.0-7.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -4481,7 +4520,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/DevZer0D4Y/BeatSaber-iOS/releases/download/v1.0.0/BeatSaber.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -4537,7 +4576,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/DevZer0D4Y/MinecraftStoryMode-iOS/releases/download/v0.1.0/MCSM-iOS.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -4596,7 +4635,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/CesarGarza55/NXHorizon/releases/download/v1.0.3/NXHorizon-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -4694,7 +4733,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/oledz-i/Hinoki/releases/download/v1.7.1/Hinoki-1.7.1.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -4961,7 +5000,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/pwnapplehat/TetherlessiOS/releases/download/v1.2.6/Tetherless-1.2.6-Legacy.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: pwnapplehat/TetherlessiOS.",
@@ -5242,7 +5281,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: huamidev/GestaltX.",
@@ -5437,7 +5476,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/hubzzzgr/SideStore-tvOS/releases/download/v0.7.0-tvos.0702/SideTVstore-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -5493,7 +5532,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/hubzzzgr/TVContainer/releases/download/1.0/TVContainer.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -5551,7 +5590,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/sytsu/Caterpillar/releases/download/v1.1/Caterpillar.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "updatePolicy": "daily",
@@ -5590,7 +5629,7 @@
         "historySyncPending": false,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-8626e5db6200db4e70c0ff2cdbd9a479",
-        "sourceURL": "https://github.com/ARMSX2/ARMSX3/actions/runs/47363906463",
+        "sourceURL": "https://github.com/ARMSX2/ARMSX3/actions/runs/47520932391",
         "workflowPath": ".github/workflows/update-app-project-8626e5db6200db4e70c0ff2cdbd9a479.yml"
       },
       "backup": {
@@ -5621,13 +5660,55 @@
       "name": "ARMSX3",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-8626e5db6200db4e70c0ff2cdbd9a479-00538721cd181e6bec5adda48ba1a7a40a759d43-c77cdaef9c46.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-8626e5db6200db4e70c0ff2cdbd9a479-96a31084ba8ab58ba004a9dd66406fcdc57d3ac4-672ff73a23c1.ipa",
+        "checkedAt": "2026-12-05T13:10:57Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "96a31084ba8ab58ba004a9dd66406fcdc57d3ac4",
+          "date": "2026-12-05T12:40:41Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-8626e5db6200db4e70c0ff2cdbd9a479-96a31084ba8ab58ba004a9dd66406fcdc57d3ac4-672ff73a23c1.ipa",
+          "size": 47259807,
+          "sha256": "672ff73a23c1987eabdee289e051ac365002698944ba7279fec50b5a2c66f048",
+          "upstreamAssetURL": "https://api.github.com/repos/ARMSX2/ARMSX3/actions/artifacts/15933054232/zip",
+          "sourceAssetName": "ARMSX3-Release-ios-llvm-unsigned.ipa",
+          "sourceArchiveEntry": "ARMSX3-Release-ios-llvm-unsigned.ipa",
+          "sourceAppName": "ARMSX3",
+          "ipaBundleIdentifier": "com.armsx3.ARMSX3",
+          "releaseChannel": "actions",
+          "buildVersion": "13"
+        },
+        {
+          "version": "87840c8fd1a41a9f943beb74e34bfac84ef58c21",
+          "date": "2026-12-05T12:36:15Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-8626e5db6200db4e70c0ff2cdbd9a479-87840c8fd1a41a9f943beb74e34bfac84ef58c21-4871eba98fd9.ipa",
+          "size": 47259390,
+          "sha256": "4871eba98fd9df94da3e315f8c8146b3940335792572ef43e35164a3e8208965",
+          "upstreamAssetURL": "https://api.github.com/repos/ARMSX2/ARMSX3/actions/artifacts/15933178257/zip",
+          "sourceAssetName": "ARMSX3-Release-ios-llvm-unsigned.ipa",
+          "sourceArchiveEntry": "ARMSX3-Release-ios-llvm-unsigned.ipa",
+          "sourceAppName": "ARMSX3",
+          "ipaBundleIdentifier": "com.armsx3.ARMSX3",
+          "releaseChannel": "actions",
+          "buildVersion": "13"
+        },
+        {
+          "version": "a396ac17010644db1f1c29691cd8150c3cec4b6a",
+          "date": "2026-12-05T10:36:47Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-8626e5db6200db4e70c0ff2cdbd9a479-a396ac17010644db1f1c29691cd8150c3cec4b6a-e08446fc869f.ipa",
+          "size": 47257780,
+          "sha256": "e08446fc869f80ca4b9a1c44ca3fa4229b9c8db2f753654cbc3b781f5b3d0514",
+          "upstreamAssetURL": "https://api.github.com/repos/ARMSX2/ARMSX3/actions/artifacts/15929293162/zip",
+          "sourceAssetName": "ARMSX3-Release-ios-llvm-unsigned.ipa",
+          "sourceArchiveEntry": "ARMSX3-Release-ios-llvm-unsigned.ipa",
+          "sourceAppName": "ARMSX3",
+          "ipaBundleIdentifier": "com.armsx3.ARMSX3",
+          "releaseChannel": "actions",
+          "buildVersion": "13"
+        },
         {
           "version": "00538721cd181e6bec5adda48ba1a7a40a759d43",
           "date": "2026-12-04T15:21:23Z",
@@ -6083,7 +6164,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/enmity-mod/tweak/releases/download/v2.2.6/Enmity.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: enmity-mod/tweak.",
@@ -6259,7 +6340,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.2.0/Apollo-Reborn-4.2.0-GLASS-NOEXTENSIONS.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "Please let us choose the GLASS version of Apollo reborn when an update drops. Kind regards",
@@ -7813,12 +7894,12 @@
           "version": "v1.15.11_3.0.0"
         },
         {
-          "version": "4.1.0",
-          "date": "2026-11-14T03:22:21Z",
-          "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.1.0/Apollo-Reborn-4.1.0-GLASS.ipa",
-          "size": 129416970,
+          "version": "4.2.0",
+          "date": "2026-12-04T21:05:49Z",
+          "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.2.0/Apollo-Reborn-4.2.0-GLASS.ipa",
+          "size": 135015868,
           "releaseChannel": "release",
-          "localizedDescription": "### Features\n\n- Add a **Subreddit Switcher** choice of **Classic** or **Modern** under Interface → Display & Navigation: Classic brings back Apollo's original Favorites popup for title taps and Posts tab holds, and Modern keeps the search sheet (#1604: @IllIIllIllIllII)\n  - Classic is the default on regular iPhones, so updating from 4.0.x brings the popup back; Modern is the default on iPhone Duo\n  - Modern now opens with the keyboard up and starts loading your pick right away, and on the iPhone Duo holding the Posts tab opens the switcher from the side rail and when unfolded\n- Add **Jump Button Navigation** so the comment jump button can step through comments posted since your last visit instead of top-level threads; press and hold to go back one (#1506: @IllIIllIllIllII)\n  - Choose Threads (default) or New Comments under Settings → General below Jump Button Position, or from a post's ••• menu; the button shows a NEW label in that mode\n- Add **Tint Tab Bar Icons** to give unselected tab icons a muted shade of your theme's accent, on the classic and Liquid Glass tab bars and the iPhone Duo side rail (#1684: @IllIIllIllIllII, @AcornElf)\n  - Add **Accent Navigation Buttons** on Liquid Glass to draw Back, toolbar and menu buttons in your theme's accent; titles stay neutral\n  - Both are off by default under Settings → Appearance → Theme Manager → Options\n- Add **Unread Badges** under Interface to show the Inbox's unread count as a small dot on the tab bar and on the Inbox's Notifications and Chat tabs, and to color unread badges with your theme's accent instead of red (#1680: @icpryde, @AcornElf)\n  - Compact Dot on Tab Bar, Compact Dot in Inbox (shown while modern Chat is on) and Theme Color are each off by default\n- Show **Hidden & Deleted** in Apollo's own post and comment lists, so results follow your post size, thumbnails, text size, themes, swipe actions and menus, and open their threads like anywhere else (#1485: @IllIIllIllIllII)\n  - Items keep their Hidden, Removed or Deleted label, removed posts keep their saved title and media, and the Posts tab has its own Compact Posts / Large Thumbnails button\n- Add a **Spelling** setting under Interface → Display & Navigation: Apollo Reborn's screens now use American spelling to match Apollo, and choosing British changes the whole app's spelling to British (#1648: @IllIIllIllIllII)\n  - Posts, comments, usernames and subreddit names keep the spelling they were written with\n- Add **All+** to blend NSFW posts back into r/all by Reddit's own hot ranking, the way old Reddit's r/all showed them (#1472: @nnastasi)\n  - Off by default: turn on Show NSFW in r/all under Posts & Feeds → All+; it applies to the Hot, Best and Rising sorts, and an optional NSFW boost slider moves them higher\n- Make swipes on the open **iPhone Duo** follow your finger: Back within a pane, closing a thread, opening and closing the subreddit list and leaving a profile, with a forward swipe to bring a closed thread or profile back (#1656: @IllIIllIllIllII)\n  - With **Disable Left Swipes** on, swipe right anywhere in a pane to go Back, folded or unfolded, while galleries and carousels keep their own swipes (#1476: @nnastasi)\n  - Turning Split View on or off no longer squashes post and comment text or makes the title bar jump, and sideways drags no longer open posts or start the text loupe\n- Add a **draggable divider** between the feed and thread in the open iPhone Duo's landscape split view: hold the grip and drag to resize, and Apollo remembers your width (#1672: @IllIIllIllIllII)\n  - It snaps near ⅓, 40%, 50% and 60%; double-tap the grip to return to 50/50\n- Use the **Focused feed** layout in open portrait on the iPhone Duo too, and switch layouts from feeds and threads opened in Inbox, Account and Search (#1682, #1652: @IllIIllIllIllII)\n  - Tall images, galleries and videos now fill the Focused column instead of half its width\n- Add **tabletop video controls** on the half-folded iPhone Duo: a fullscreen video moves above the fold, with large rewind, play/pause and forward buttons, a timeline, mute, Playback Speed and AirPlay below it (#1591: @nunoo)\n  - It turns on by itself when you half-fold with a video open and goes back to the normal viewer when you unfold; on every device, Hold for Video Speed no longer fires when you press a video control\n\n### Fixes\n\n- Load **hot**, **new** and **rising** feeds, **more replies** rows and subreddit icons again on **API-Key-Free** accounts after Reddit started blocking them in early November (#1657, #1666: @DeltAndy123)\n  - Installs with Use Route Updates on already picked these up; this version builds them in\n- Reload a feed that failed because Reddit's rate limit was reached on **API-Key-Free** accounts once the limit resets, instead of leaving \"Couldn't load posts\" until you pull to refresh (#1670: @icpryde)\n  - The empty list says the posts will load when the limit resets, and the Inbox sends one fewer request at launch\n- Keep **API-Key-Free Mode** off after you turn it off, instead of it switching back on at the next launch; the account returns to its API key sign-in, or Apollo asks you to sign in again if that sign-in no longer works (#1627: @icpryde)\n- Load **more replies** rows and Inbox replies' parent comments again for **API keys** Reddit started refusing in late October (#1620: @icpryde)\n- Keep your **subscribed subreddits** in the subreddit list when Apollo's background refresh fails, often right after returning to the app, instead of showing only Home, Popular and All until you pull to refresh (#1674: @icpryde)\n- Fix a crash right after opening Apollo on iOS 27.2 with **Liquid Glass** when you switch away while the navigation buttons are still animating in, and a crash opening Settings → General on some iPhone Duo setups (#1630: @icpryde)\n- Fix Apollo **freezing** after closing a comment thread on Liquid Glass, most often in the unfolded iPhone Duo split view (#1515: @nnastasi)\n- Show **Reddit API Key Required** when you sign in with an API key before adding one, instead of opening Reddit's login page and failing after you log in; **Add API Key** opens Accounts & API Keys (#1597: @icpryde)\n- Post a **GIF from your camera roll** in a comment or reply as the animated GIF instead of a still of its first frame, whichever upload host you use (#1669: @icpryde)\n  - Subreddits that allow images but not GIFs in comments still get the still\n- Start a **YouTube** video in Apollo's player when iOS refuses to autoplay it, instead of the loading screen spinning forever (#1599: @icpryde)\n- Stop showing **\"Translated from …\"** under short comments, names and stretched words that Google only re-spells when it isn't sure of the language (#1675: @icpryde)\n- Open an **Inbox reply** or comment link without the Find in Comments bar flashing over the loading page, the comments jumping after they load, or an imgur image showing a link card first (#1602: @icpryde)\n- Reopen **Popular** or **All** at launch with Restore Reading Session on, instead of every tab you open snapping back to Posts for a few seconds and the feed never reopening (#1627: @icpryde)\n- Open **Community Highlights** cards again on Apollo 1.14 (iOS 14), along with sidebar and settings links, Search tab results and profile social links that did nothing when tapped since 4.0.0 (#1619: @icpryde)\n- Open the right action from a subreddit header's **Sidebar** and **Set User Flair** buttons after reordering or hiding items with **Customize Action Menus** (#1596: @IllIIllIllIllII)\n- Swipe up on the **Account Switcher**'s list to expand it to full screen and drag down at the top to shrink it, and reorder accounts without the sheet moving (#1645: @IllIIllIllIllII)\n  - On the closed iPhone Duo the \"Accounts\" title is centered, and the per-account API key editor fits with Back inside the sheet and Clear Custom Key for This Account visible (#1683: @IllIIllIllIllII)\n- Keep the **Return Button** after a swipe-back you let go of, instead of it disappearing from a page that stayed open (#1678: @IllIIllIllIllII)\n  - On the iPhone Duo it is now round like the buttons beside it and stays after List and Split in open portrait\n- Point the **Touch ID** prompt at the side button when reopening Apollo in another orientation with Touch ID & Passcode on, instead of a corner of the screen (#1633: @IllIIllIllIllII)\n- Slide **navigation titles** left into free space on Liquid Glass instead of shrinking them to \"…\", such as beside a Live Activity on the unfolded iPhone Duo (#1632: @IllIIllIllIllII)\n- Open the **Delete Multireddit** and **Unsubscribe** confirmations beside the subreddit list's Delete button on Liquid Glass, without a dark circle over the list (#1677: @IllIIllIllIllII)\n- Polish the **classic (non-Liquid Glass) look** (#1601, #1603, #1605, #1606, #1616, #1617, #1618: @IllIIllIllIllII)\n  - Keep the feed search bar readable and in place: tapping it no longer slides the nav bar away, Cancel puts it back, and the subreddit banner stays visible; with Hide Bars on Scroll, scrolling back up and going back bring the header and nav bar back where they belong\n  - Match the rows Apollo Reborn adds to Settings to the height of Apollo's own rows, and let you reorder Settings Shortcuts by dragging\n  - Open the account switcher as the usual bottom sheet inside posts, with its buttons in your theme color instead of blue\n  - Open the ••• on your own profile as Apollo's action sheet, and show the Return Button as a normal navigation-bar button in your theme color\n- Make **Swipe Tab Bar to Navigate** work on the iPhone Duo: swipe down the side rail to go Back and up to go Forward, or along the bottom bar in open portrait, with the page following your finger (#1702: @IllIIllIllIllII)\n  - On every iPhone, letting go of a Forward swipe early no longer clears your forward history\n- Keep the closed **iPhone Duo**'s side rail working when a Live Activity, Moderator or Translate leaves it short of room: More (•••) opens in one tap with Sort, its time ranges and Moderator tools inside, and the subreddit list keeps Edit and Add in the rail (#1473, #1688: @IllIIllIllIllII)\n- Center **subreddit headers** beside the side rail on the closed iPhone Duo, so the banner, icon and name aren't cut off by the Back button (#1655: @IllIIllIllIllII)\n- Fit the **update prompt** and **What's New** on the closed iPhone Duo, so the version line, Release Notes link and Download IPA aren't cut off and Continue is centered (#1598, #1600: @IllIIllIllIllII)\n- Open the unfolded **iPhone Duo** to the subreddit list when **Default Reddit to Load** is set to Lists, and keep the list open when unfolding from it, instead of loading Home (#1676: @IllIIllIllIllII)\n- Keep the **comment jump button** in place while swiping back from a thread on the iPhone Duo, instead of it jumping to the left edge as the swipe starts (#1699: @IllIIllIllIllII)\n- Show the color and icon behind a **swiped comment** in the unfolded iPhone Duo split, instead of an invisible swipe (#1634: @IllIIllIllIllII)\n- Keep scrolling responsive right after you fold or unfold the **iPhone Duo**, instead of the first scroll being ignored or put back (#1497: @nnastasi)\n- Keep the keyboard up when you tap a search field on the open **iPhone Duo** with another app's video pinned to the top of the screen, instead of it closing right away (#1705: @IllIIllIllIllII)\n- Keep the iPhone Duo feed layout when **Picture in Picture** or another app sits on top of the open Duo: the Feed Layout button shows, media fits the shorter pane, posts are no longer cut off on the right, and Hide Tab Bar on Scroll works (#1693: @nunoo)\n- Stop a **forward swipe** on the open iPhone Duo reopening a page you had already left after picking a subreddit or opening a thread (#1489: @nnastasi)",
+          "localizedDescription": "### Features\n\n- Add Reddit's **For You** feed to Home: pick For You in Home's Sort by… menu to see the posts Reddit picks for you, drawn with Apollo's own post cards (#1641: @jordanearle)\n  - It needs a signed-in account: API-Key-Free accounts load it right away, and API-key accounts sign in to reddit.com once, the same sign-in Polls use. It stays on across launches until you pick another sort\n- Add **GraphQL (Beta)** for **API-Key-Free** accounts: with **Use GraphQL** on, Apollo loads a subreddit's posts, a post's comments and their \"more replies\" through Reddit's GraphQL API, the one Reddit's own apps use, which Reddit counts separately from the usual rate limit (#1811, #1818: @DeltAndy123, @icpryde)\n  - Off by default under Accounts & API Keys → Routes → GraphQL (Beta). It covers a subreddit's Best, Hot, New and Top, its details, threads and lookups by ID such as your subreddits' icons; Home, r/all, profiles, search and everything you post take the usual route, as does anything it can't answer\n  - While the usual route waits out a rate limit, a subreddit's next page and a thread's \"more replies\" keep loading through GraphQL\n- Turn the composer's **formatting bar** into a floating Liquid Glass capsule with every option in one strip you swipe sideways, including Spoiler, Strikethrough, Header, lists, Code, Text Faces and SpongeText that used to sit behind ••• (#1718, #1799: @IllIIllIllIllII, @icpryde)\n  - r/ and u/ suggestions and Add Title To Link now show inside the capsule, and the strip scrolls even with Disable Left Swipes and Disable Right Swipes on; the classic look keeps Apollo's bar\n- Give the **comment and post composers** a modern look on iOS 26: on Liquid Glass, Distinguish and Sticky become capsules, the \"replying to\" text sits in a rounded card and Post fills with your accent, and new posts' Media, Link and Text tabs use rounded cards like Poll (#1723: @IllIIllIllIllII)\n  - The rounded post tabs show on the classic look on iOS 26 too, and on the closed iPhone Duo the post-type picker no longer runs under the status column\n- Play **GIF galleries** in the feed: Reddit galleries with GIFs now use the swipe-through gallery instead of a still three-image collage, and the page you're on plays muted and looping while it's on screen (#1776: @IllIIllIllIllII)\n  - It follows Apollo's Autoplay GIFs/Videos setting, and galleries that mix images and GIFs work too\n- Open follow-up choices as **submenus** in Liquid Glass menus, such as Top's time ranges under Sort and the Delete confirmation under a post's or comment's •••, instead of closing the menu and opening a new one (#1766: @DeltAndy123)\n  - This also covers Add to Multireddit, Default Posts Sort, Default Reddit to Load → Multireddit and moderator menus such as Comment Nuke, the Mod Log filters, Unapprove and Unmute Modmail\n- Add **Reddit Tracking** under Privacy so your accounts aren't tied together: Apollo stops sending this phone's ID when it asks Reddit for a signed-out token, keeps Reddit's visitor cookies off requests made as your accounts, and clears Reddit's leftover site data before another web sign-in (#1816: @icpryde)\n  - **Send Device ID** and **Keep Reddit Cookies** bring the old behavior back and are off by default; a **User Agent** picker offers Default or this device's Safari, which stays current after iOS updates\n- Show a red **suspension banner** when Reddit has suspended your account, with the time left and a tap to read Reddit's notice, instead of comments failing with \"Authentication Error\" and API-Key-Free accounts hitting the rate limit with no reason given (#1772: @icpryde)\n  - It reminds you at most once a day (once a week for a permanent suspension), its ••• has Remind Me in a Week and Don't Remind Me Again, and **Suspension Banner** under Accounts & API Keys turns it off\n  - On API-Key-Free accounts, \"Reddit Rate Limit Reached\" now shows once per limit and once more when you come back after a minute away, instead of every time you open Control Center or the notification shade\n- Translate **Inbox** items too: with **Enable Bulk Translation** on, replies, mentions and messages follow your Translation Mode, with the same Translated from … line and tap to see the original as comments (#1713: @icpryde)\n  - In Manual (Globe) mode each Inbox item gets its own Translate tap; private message threads and modern Modmail aren't translated yet\n- Rework **Filters & Blocks**: each list (Filtered Keywords, Filtered Subreddits, Blocked Users, Subreddit-Specific Filters and Subreddit Name Filters) folds under a heading with its count, its Add row stays in reach while folded, and Tag Filters shows its options only while it's on (#1822: @icpryde, @AcornElf)\n  - **Sort Alphabetically**, on by default, lists keywords, filtered subreddits and blocked users A-Z, and filters keep the capitals you type while still matching any case\n  - Every add prompt works the same way, and removing a subreddit's filter asks first when it has keywords or flairs\n- Add a **Feed Sidebar** beside Posts on the open **iPhone Duo** in landscape, in place of the List button: it lists your feed shortcuts, a Subreddits button for the subreddit list, and your favorites, followed users or multireddits, and switches the feed in place when you tap one (#1765, #1774: @IllIIllIllIllII, @nunoo)\n  - Off by default: turn on Feed Sidebar on the new **iPhone Duo** page in Apollo Reborn's settings, where Sidebar Style picks Standard or Liquid Glass and Show in Sidebar picks Favorites, Multireddits or Both\n  - The subreddit list's **Panel Style** moved to the same page from Subreddits, keeping your choice\n  - Opening a thread beside the feed in Split View swaps the sidebar for the List button until you close it, and a Back swipe from the feed's edge then closes the thread\n- Move both columns with your finger when you swipe a thread closed or swipe forward to bring it back on the open **iPhone Duo**, the way the Back button animates them, instead of sliding a picture of the thread over a stretched feed that only resized when you let go (#1725: @IllIIllIllIllII)\n  - A thread you swipe back keeps its Find in Comments bar and header video, and a swipe you let go of early leaves the thread as it was\n- Add **Mark Stickied Posts Read** so Mark Read on Scroll also marks stickied posts read once you scroll past them, which Apollo never did (#1795: @icpryde)\n  - Off by default under Settings → General → Mark Read / Hiding Posts\n- Add **Show Hidden Posts** so posts you hid show up again in a subreddit's own feed, while Home, Popular, All and multireddits keep hiding them (#1760: @Tokahiro, @icpryde)\n  - Off by default under Settings → General → Mark Read / Hiding Posts → Subreddit Feeds, for signed-in accounts with an API key. It also brings back posts hidden by Hide Read Posts, Auto Hide Read Posts and Reddit's \"hide posts I voted on\" options\n  - A subreddit's ••• menu turns it on or off for that subreddit, and **Remember Per Subreddit** keeps that choice after Apollo quits\n- Add a **Monochrome** Icon Style for Feed Shortcuts that shows Tinted's icons in white in Dark Mode and black in Light Mode, under Subreddits → Feed Shortcuts → Icon Style (#1749: @IllIIllIllIllII)\n- Add Liquid Glass versions of Qi Sandor's **Ye Snow Guardian** and **Gingerbread George** to the **Classics** app icons, and show them in the Christmas Daily Spotlight in place of the Ultra ones (#1830: @IllIIllIllIllII)\n- Show **Friends**, the **flair picker** and a subreddit's **Bans**, **Mutes**, **Approved Submitters** and **Removal Reasons** as rounded inset cards on iOS 26, like Settings and Apollo's other lists (#1819: @IllIIllIllIllII)\n  - On Liquid Glass, Bans, Mutes and the Mod Mail inbox give their two top-right buttons room instead of squeezing them into one pill\n\n### Performance\n\n- Load Reddit's **Chat** page the first time you open the Inbox instead of in the background at every launch when **Use Modern Reddit Chat** is on, and check for new chat messages without loading reddit.com in a hidden page (#1812, #1811: @DeltAndy123)\n\n### Fixes\n\n- Play **Reddit videos and GIFs** when Reddit fails to serve them, instead of a GIF label with no sound, a spinner that never ends, a black viewer, or Apollo freezing for several seconds as you open the post (#1726: @icpryde)\n- Stop **API-Key-Free** sign-ins being treated as expired after Reddit began refusing Apollo's account check, which could ask you to sign in again on a working account; Apollo also reads your Blur mature (18+) images and media preference again (#1780: @DeltAndy123)\n- Load **post flairs** when submitting a post, and **View Moderators**, again on **API-Key-Free** accounts, instead of a flair menu with only Cancel and an empty moderator list; the user flair editor shows each flair's emoji and text limits again (#1734: @DeltAndy123)\n- Post from **API-Key-Free** accounts Reddit asks for a captcha, such as new or low-karma ones, instead of \"Server Error\" on every try, and see \"Posted!\" for image posts from them instead of an error for a post that went up (#1793: @icpryde)\n  - If Reddit still wants a captcha, the composer keeps your draft and says so; the sidebar's widgets, your own flair, modmail and moderator lists also load again on these accounts a day after signing in\n- Wait for Reddit's rate limit to reset before loading more of a list on **API-Key-Free** accounts, then load it by itself, instead of showing \"Loading next page failed\" each time you scroll near the end (#1788: @icpryde)\n- Make **Add Friend** and **Remove Friend** stick on **API-Key-Free** accounts, instead of saying \"Added friend!\" and the friend being gone after you reopen Apollo (#1792: @icpryde)\n- Load a subreddit's **flair emojis** on **API-Key-Free** accounts in subreddits that don't let you pick your own flair, such as in your flair on a comment you just posted and on Floating Tabs match-thread crests, without loading the subreddit's page in the background each time (#1806: @DeltAndy123)\n- Finish **signing in with an API key** from Issue Signing In and with any Redirect URI, instead of a Safari page saying the address is invalid or an Accept button that does nothing (#1764: @DeltAndy123)\n  - Apollo now picks the sign-in sheet for you, so **Universal OAuth Sign-In** is gone: the system sheet, with passkeys and Sign in with Apple, on iOS 16 and later, and the in-app sheet for \"Web app\" keys and iOS 15\n- Fix Apollo **crashing at every launch** on some jailbroken iOS 14 devices since 4.1.0 (#1756: @icpryde)\n- Fix a **crash** right after opening an image when Apollo is low on memory, caused by link cards looking for faces to frame their image around (#1748: @icpryde)\n- Fix a **crash** on iPad when you tap Share in the **YouTube player**'s long-press menu; the share sheet now opens in the middle of the screen (#1832: @icpryde)\n- Fill the screen with tall images and vertical videos in the **fullscreen viewer**, and land the opening zoom where the media ends up, instead of black bands above and below and a jump right after it opens (#1739: @IllIIllIllIllII)\n  - Tall media now runs under the Dynamic Island and home indicator, like Photos; Close, the page count and the vote bar stay on top\n- Zoom open any page you tap in a **feed gallery**, instead of pages after the third fading to black until the image downloads (#1738: @IllIIllIllIllII)\n- Show each post once on **Home** and other feeds when Reddit sends the same post more than once, instead of repeats that vanish and make the list jump when the next page loads (#1747: @icpryde)\n- Show Reddit's **content warning** when you open a subreddit Reddit puts one in front of, such as r/Drugs, and accept it with **Continue**, instead of \"Couldn't load posts\" every time until you accepted it on Reddit's website (#1796: @icpryde)\n  - After **Not Now**, the feed says the subreddit has a content warning and **View Warning** opens it again. API-key accounts that haven't signed in to reddit.com, the sign-in Polls use, get **Open Reddit** in place of Continue, and an expired sign-in asks you to sign in again\n- Keep **subreddit icons** after relaunching Apollo, instead of Favorites and other subreddits in the subreddit list going back to letter placeholders every other launch (#1803: @DeltAndy123)\n- Slide out just the subreddit you **swipe to Unfavorite** in the subreddit list, instead of other favorites vanishing, a gap opening and a row sliding sideways (#1754: @IllIIllIllIllII)\n- Keep **Moderator Posts** hidden in the subreddit list after you hide every subreddit you moderate, instead of Edit bringing it back and leaving a gap in your favorites (#1775: @IllIIllIllIllII)\n- Go forward with a swipe that starts on the subreddit list's **A-Z index**, instead of the index scrolling the list under your finger or blocking the swipe (#1697: @Thetromboneman1)\n- Show the right **separators** in subreddit feeds with **Community Highlights** on when sorted by New, Top, Rising or Controversial, instead of a missing line under the first post and a double-thick one where a pinned post was hidden (#1807: @IllIIllIllIllII)\n- Load a different community each time you pull to refresh **Random** or **Random NSFW**, and name a banned or private pick in the title and error instead of the previous community (#1724: @DeltAndy123)\n- Write **Apollo AI** summaries in the language you picked, instead of sometimes in the article's own language when it's long and in another script such as Arabic (#1737: @icpryde)\n- Show a removed, deleted or hidden post's text in **Hidden & Deleted**, on its card and above its comments, instead of a blank space (a hidden post only got its text the second time you opened it) (#1828: @icpryde)\n  - Hidden & Deleted now loads on **API-Key-Free** accounts, as the account you're using, and says when Reddit couldn't be asked instead of \"No hidden or deleted posts found\"\n- Keep the **Find in Comments** bar intact on Liquid Glass when you start a swipe back and let go, and fade its match count away with it when it scrolls off, instead of the bar losing its glass or staying stuck in its searching layout and the count floating over the comments (#1808, #1809: @IllIIllIllIllII)\n- Hide the header and tab bar as you scroll **Friends**' Posts and Comments and a subreddit's **Traffic Stats** on Liquid Glass, with the tabs under the header hiding along with it (#1814: @IllIIllIllIllII)\n- Make **Apollo Reborn's settings rows** the same height as Apollo's own at every text size on the classic look, instead of shorter rows at larger text sizes and on iPad (#1823: @IllIIllIllIllII)\n- Keep the feed scrolling when you swipe back from a post after folding, unfolding or rotating the **iPhone Duo**, instead of the feed freezing with overlapping rows until you switched tabs (#1813: @IllIIllIllIllII)\n- Fix a crash while using **Find in Comments** on the unfolded iPhone Duo, such as unfolding the phone in the middle of a search (#1778: @IllIIllIllIllII)\n- Show feed posts in full on the **iPhone Duo** after you rotate, fold or unfold, switch between the Focused feed and Original, or return to Apollo, instead of some images staying cut off with no vote row below (#1769: @IllIIllIllIllII)\n- Switch to the half-folded layout when you half-fold the open **iPhone Duo** in landscape, and back to the flat one when you open it fully, instead of keeping the flat layout until the next fold and then jumping back and forth (#1732: @IllIIllIllIllII)\n  - Search's two columns follow the fold too, and other tabs are already laid out for it when you switch back\n- Scroll to the top when you tap the top of the screen on the **iPhone Duo** with **Hide Header on Scroll** on, instead of opening the post under your finger once the header has hidden (#1758: @IllIIllIllIllII)\n  - Taps near the middle of the top scroll up even with Pixel Pals on, and in the open iPhone Duo's split view a top tap scrolls only the column you tapped\n- Reopen the **subreddit list** on the unfolded iPhone Duo where you left it, instead of jumping back to Home, Popular and All every time, and keep your place across rotating, folding and unfolding (#1753: @IllIIllIllIllII)\n- Keep the **Settings** page you opened, and your place on it, when you fold or unfold the **iPhone Duo**, instead of the closed iPhone Duo going back to the Settings list and the page coming back several rows off after unfolding (#1833: @icpryde)\n- Keep the feed behind a fullscreen image or video the right way up while you swipe it away on the unfolded **iPhone Duo** in landscape, instead of turned sideways with the tab bar across the top (#1740: @IllIIllIllIllII)\n- Keep comments in place on the **iPhone Duo** when you let go of a Back swipe with the header hidden, instead of every comment jumping down as the header comes back (#1727: @IllIIllIllIllII)\n- Keep the **Saved!** banners for saved images and posts clear of the side rail on the closed iPhone Duo, instead of running under it (#1762: @IllIIllIllIllII)\n- Bring back the **•••** button on the iPhone Duo's side rail as soon as you close **Find in Comments**, instead of it staying gone until you leave the thread (#1805: @IllIIllIllIllII)\n- Keep **Friends** and **Traffic Stats** clear of the iPhone Duo's side rail, so Friends' Comments tab on the closed iPhone Duo and Traffic Stats' tabs, charts and tables are no longer cut off under it (#1815: @IllIIllIllIllII)",
           "ipaBundleIdentifier": "com.christianselig.Apollo"
         }
       ]
@@ -7858,7 +7939,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Yebot32/xenra/releases/download/v0.5.0/xenra-ios-0.5.0.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: Yebot32/xenra.",
@@ -7917,7 +7998,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/frs0n/placard/releases/download/v2.0.3/placard-v2.0.3-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "PosterBoard Wallpapers for iOS 26 - 27",
@@ -8236,7 +8317,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/pwnapplehat/EscapeOS/releases/download/v0.3.2/EscapeOS-0.3.2.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "On-device app-data browser, backup and restore for sideloaded iOS. No jailbreak. No Keychain.",
@@ -8447,7 +8528,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/ChrisMack32/Locus/releases/download/v1.0.3/Locus-1.0.3.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "Free open-source iPhone location teleport (MIT)",
@@ -8532,7 +8613,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.3/Dusklight-v2.0.3-ios-arm64.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "Dusklight brings a classic adventure to PC and mobile platforms with a variety of fixes and improvements.",
@@ -8753,7 +8834,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/MakrSas/Monolith/releases/download/v0.3.0-beta.1/Monolith.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "Emulate macOS on iOS and iPadOS",
@@ -8809,7 +8890,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/MchinaMd57764/WQToolkit/releases/download/v1.0/WQToolkit-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: MchinaMd57764/WQToolkit.",
@@ -8877,7 +8958,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/hseons/WQManager/releases/download/v0.6.2/WQManager-0.6.2.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "iOS 26 app data manager, backup & cache cleaner built with Objective-C",
@@ -9117,7 +9198,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/MuffinEMU/Muffin-EMU/releases/download/v11.8/MuffinEMU-fakesigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -13374,7 +13455,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/jailbreakdotparty/Erosion/releases/download/0.3.1/Erosion_v0.3.1.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "updatePolicy": "daily",
@@ -13483,7 +13564,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/ichitaso/Regitela/releases/download/v1.0.7/Regitela_1.0.7.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "updatePolicy": "daily",
@@ -13632,7 +13713,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.2/Andarium-1.2-19.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: imxieyi/Kernarium.",
@@ -13729,7 +13810,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0/releases/download/2.3.2/ryP0-2.3.2.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "New Theme and more",
@@ -13840,7 +13921,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -14413,12 +14494,25 @@
       "name": "WQFiles",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.40/WQFiles.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-05T11:54:11Z",
+        "checkedDownloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.40-test1/WQFiles.ipa",
+        "message": "Updated after package verification"
       },
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v0.9.40-test1",
+          "date": "2026-12-05T11:53:14Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.40-test1/WQFiles.ipa",
+          "upstreamAssetURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.40-test1/WQFiles.ipa",
+          "size": 2412140,
+          "sha256": "ef7d42657a10e5c608cd68837879fb6d7f7ce532cdeb5031c9f62bd328f1bd6d",
+          "ipaBundleIdentifier": "cz.kolbi.wqfiles",
+          "sourceAssetName": "WQFiles.ipa",
+          "releaseChannel": "prerelease",
+          "buildVersion": "123",
+          "sourceAppName": "WQ Files"
+        },
         {
           "version": "v0.9.40",
           "date": "2026-12-04T19:39:34Z",
@@ -14978,7 +15072,7 @@
       "status": {
         "state": "broken",
         "checkedDownloadURL": "https://github.com/ztby/terminal_worse/releases/download/v1.0/Terminal.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Terminal.ipa: Download returned HTTP 404"
       },
       "subtitle": "",
@@ -15032,7 +15126,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/AniBakaBaka/AniBaka/releases/download/5.2.5%2B261113/baka-5.2.5%2B261113-ios-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "AniBaka 是一个基于 Flutter 的跨平台番剧聚合与媒体播放客户端，支持多番剧源、弹幕、字幕、离线缓存与本地媒体库，并提供动漫实时超分辨率画质增强。",
@@ -15101,7 +15195,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/iamjhe08/VidGrab/releases/download/1.3.6c/VidGrab-1.3.6c.tipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: iamjhe08/VidGrab.",
@@ -15433,7 +15527,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/impin2rex/Laya/releases/download/v1.9.7/Laya-1.9.7-ios.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: impin2rex/Laya.",
@@ -15583,7 +15677,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/leonardob8777-bit/Eagle/releases/download/v1.0.7/Eagle-1.0.7-102.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: leonardob8777-bit/Eagle.",
@@ -15864,7 +15958,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.23.3/Reynard-Jailbroken.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: minh-ton/reynard-browser.",
@@ -17103,7 +17197,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Ayan4k/Ram-Checker/releases/download/Stable/RamChecker.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "Tool to check your ram",
@@ -17130,7 +17224,7 @@
         "historySyncPending": false,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-f898930d3389c29be00602fe5365a1ac",
-        "sourceURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/tag/v3.1.5",
+        "sourceURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/tag/v3.1.6",
         "workflowPath": ".github/workflows/update-app-project-f898930d3389c29be00602fe5365a1ac.yml"
       },
       "backup": {
@@ -17162,13 +17256,26 @@
       "name": "Kazumi for iOS",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.5/Kazumi_ios_v3.1.5_no_sign.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.6/Kazumi_ios_v3.1.6_no_sign.ipa",
+        "checkedAt": "2026-12-05T11:39:44Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "原生 SwiftUI 实现Kazumi，支持Anskip自动跳过片头片尾，支持番剧更新提醒，原版有的都有，没有的也有。",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v3.1.6",
+          "date": "2026-12-05T11:38:27Z",
+          "downloadURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.6/Kazumi_ios_v3.1.6_no_sign.ipa",
+          "size": 21472249,
+          "sha256": "25a12fc214754520642a38a3a22c2b520c4872738896131d41e662bd74d7c99c",
+          "upstreamAssetURL": "https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.1.6/Kazumi_ios_v3.1.6_no_sign.ipa",
+          "sourceAssetName": "Kazumi_ios_v3.1.6_no_sign.ipa",
+          "sourceAppName": "Kazumi",
+          "ipaBundleIdentifier": "com.linkpass.kazumi",
+          "releaseChannel": "release",
+          "buildVersion": "30106"
+        },
         {
           "version": "v3.1.5",
           "date": "2026-12-04T08:50:01Z",
@@ -17591,7 +17698,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/tylerkaska112/Porthole/releases/download/v1.4.1/Porthole-1.4.1-983.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -17756,7 +17863,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.6.0/papercut-0.6.0-eu-ios-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -18102,7 +18209,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/org.openjk.ios.sp/release-44d9e98a7451d9ce960d92c8c1ce95c0214e789722938f010401486cfe4b37f9.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -18200,7 +18307,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-f0109aa8f391f797d5156a0a-4f55a4c7842740c0f1240dfc8655141dd1404859b9db85169c0e1c592fe9eeaf.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -18426,7 +18533,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/flyngmt/Nookery/releases/download/v1.0.0/Nookery-v1.0.0-ios-arm64.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -18482,7 +18589,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/SubhanHabib/OpenRAC-iOS/releases/download/v0.1.1/OpenRAC_rac1-ntsc_0.1.1_ios.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -18552,7 +18659,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/arjuk95-dot/FNV-iOS-Shim/releases/download/ios-build-20/FNV-iOS-build20-calltrace-comparison-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -18665,7 +18772,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/WiseManChris/MHGURecomp-iOS/releases/download/v1.0.0-ios/MHGURecomp.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -18724,7 +18831,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Leviidev/Henge/releases/download/0.3/Henge.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -19018,7 +19125,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v1.20.4/PPSSPP-iOS-v1.20.4.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -19142,7 +19249,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/OMetaVR/DiOShonored/releases/download/v0.1.0-beta.3/DiOShonored-shell.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -19340,7 +19447,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.1/iRAM-Plus.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -19780,7 +19887,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.0.0/AltLoad.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -20128,7 +20235,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "Animeko 是一个 Kotlin/Compose Multiplatform 打造的一站式弹幕追番平台，集找番、追番、看番于一体，支持 Bangumi 云同步观看记录、多视频数据源聚合（含 BitTorrent、Jellyfin、Emby）、离线缓存与弹幕云过滤。",
@@ -20186,7 +20293,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/breeze-project-org/Breeze/releases/download/v3.1.2/Breeze-iOS-v3.1.2.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: deretame/Breeze.",
@@ -20904,7 +21011,7 @@
       "status": {
         "state": "broken",
         "checkedDownloadURL": "https://github.com/kodjodevf/mangayomi/releases/download/v0.9.97/Mangayomi-v0.9.97-ios.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Mangayomi-v0.9.97-ios.ipa: Download returned HTTP 404"
       },
       "subtitle": "GitHub project request: kodjodevf/mangayomi.",
@@ -21627,7 +21734,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://archive.org/download/super-mario-64_202409/SuperMario64_60FPS_1.2.1.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "super mario 64 on ios with 60fps!",
@@ -21682,7 +21789,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Leviidev/Utsuro/releases/download/0.1.0/Utsuro.tipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -21780,7 +21887,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/project-4a1a129c09874263ac2e03acc0269a61-76d37591586f6c468e5b626f5cdafa137259ff76-d7b07f2a1f2c.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -23869,7 +23976,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/oledz-i/Hinoki/releases/download/v1.7.1/Hinoki-1.7.1.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -24140,7 +24247,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/varunsalian/debrify/releases/download/v0.11.3-alpha.1/debrify-v0.11.3-alpha.1-tvos-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "Add source for direct download please, is like Stremio",
@@ -25535,7 +25642,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/rooootdev/lara/releases/download/nightly/lara.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "updatePolicy": "daily",
@@ -25634,7 +25741,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/hugeBlack/GetMoreRam/releases/download/nightly/GetMoreRam.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -25734,7 +25841,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Kelly-Inc/horizon-ios/releases/download/ios-build-118.1/Horizon-iOS-0.1.74-build118.1-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "updatePolicy": "daily",
@@ -26352,7 +26459,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/stossy11/MeloCafe/releases/download/1.1/MeloCafe.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -26421,7 +26528,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/yashjain8824/better-xcloud/releases/download/v0.24.2/BetterXCloud_iOS.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -26480,7 +26587,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/shplash/ModShelf/releases/download/v1.1.3/ModShelf-v1.1.3.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: shplash/ModShelf.",
@@ -26591,7 +26698,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/grayankit/Dartotsu-Downloader/releases/download/46438e9/Dartotsu-iOS-main.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: grayankit/Dartotsu-Downloader.",
@@ -29017,7 +29124,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://unc0ver.dev/downloads/8.1.0/fc07a4f8b3417ef92ebe10440c2fa5a645d0453f/unc0ver_Release_8.1.0.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "unc0ver is a jailbreak tool by Pwn20wnd for iOS 11.0 to 14.8. It installs Cydia so you can add tweaks, and its RootFS Restore turns your device back to stock. It works on iOS 11.0 to 14.8 only, and each version supports the iOS versions of its time, so newer isn't always what a device needs: every version here lists what it added. All of them are here, back to v2.0.0, downloaded straight from unc0ver.dev and unc0ver's GitHub releases.",
@@ -29181,7 +29288,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://repo.getzeus.app/assets/apps/zcontainer/zContainer-1.6-16.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "zContainer runs as many apps as you like inside one app, so a free Apple Account's 3 slots stop being a limit. It looks and works like your Home Screen, with pages, a dock, search and its own Settings. Install it from Zeus and it comes with Zeus's certificate, ready to sign the apps you add. Apps in zContainer can't send notifications or use extensions, and they share files. zContainer is built on LiveContainer and is free software under the AGPL. Source: https://github.com/getzeusapp/LiveContainer/tree/zcontainer",
@@ -29299,7 +29406,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.6-25.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "Zeus signs apps with your Apple Account and installs them on this iPhone, then keeps them going: a countdown shows when each one runs out, and Refresh All renews every app, and Zeus itself, in one go.",
@@ -29499,7 +29606,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://ipogo.app/download/ipogo-4.7.9.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "iPoGo is Pokémon GO with a full set of extra tools built in. Teleport anywhere in the world, walk routes on their own or with an on-screen joystick, browse nearby and global lists of Pokémon, raids, and quests, preview IVs right on the encounter screen, and land excellent curveballs every time. VIP adds Auto Catch and Spin, Release on Catch, a one-tap bag cleaner, and blocking every Pokémon that isn't shiny. This is iPoGo 4.4.2, built on Pokémon GO 0.433.0.",
@@ -29567,7 +29674,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://codeberg.org/ltchipotle/LemoNX.Binaries/releases/download/2026.12.01-232/LemoNX-20261201-1723-mods232.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "Nintendo Switch emulation for iPhone and iPad. Requires JIT and your own game dumps, keys, and firmware.",
@@ -29637,7 +29744,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/mcpebd/ipa-wo-hynis-jutsu/releases/download/v26.60/Minecraft-Hynis%2BHyniSwizzleFPS-26.60.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "updatePolicy": "daily",
@@ -29747,7 +29854,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/DevZer0D4Y/P4G-iOS/releases/download/build2_1/Persona4Golden-iOS-0.1.1.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -29832,7 +29939,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/nathanialf/ico-pc/releases/download/v0.12.0/ico-pc-v0.12.0-ios-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -30826,7 +30933,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/77emul/77U-BETA/releases/download/v0.1.0-beta.3/77U-iOS-iPadOS-0.1.0-1056.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -30911,7 +31018,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/kuscholar/iDeck/releases/download/v0.1.3-alpha.6/iDeck-0.1.3-alpha.6-build145.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -31040,7 +31147,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/iSVG4/Bai/releases/download/Release/Bai.tipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "Only TrollStore",
@@ -31099,7 +31206,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/project-89132ca96fefd86ded3d81da828fffa6-65c7f75de0638ed3cf6eafccbede356e024644c3-eed51337ae78.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -31326,7 +31433,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/mxhm11cr/LinuxRunner/releases/download/v1.1.3/LinuxRunner-1.1.3-build915.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -31459,7 +31566,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/huzaifahshahid71-ops/Strata/releases/download/v4.0.0/Strata-4.0%2BSideStore.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -31518,12 +31625,12 @@
           "version": "3.8.11"
         },
         {
-          "version": "3.8.14",
-          "date": "2026-11-27T08:54:40Z",
+          "version": "3.8.15",
+          "date": "2026-12-05T05:58:10Z",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-          "size": 23997759,
+          "size": 22028267,
           "releaseChannel": "release",
-          "localizedDescription": "**Commit:** [f7965ef83fe281f008de180c2ac4a90f093451f9](https://github.com/LiveContainer/LiveContainer/commit/f7965ef83fe281f008de180c2ac4a90f093451f9)\n**Message:** Fix Launch App Intent open-url parameter handling\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/45969131746/attempts/1).",
+          "localizedDescription": "**Commit:** [5e25b29094b47cce3112de078d5cf63ac363bb8d](https://github.com/LiveContainer/LiveContainer/commit/5e25b29094b47cce3112de078d5cf63ac363bb8d)\n**Message:** show device model in sidestore info overlay, bump version\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/47486313520/attempts/1).",
           "ipaBundleIdentifier": "com.kdt.livecontainer"
         }
       ]
@@ -31563,7 +31670,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/DevZer0D4Y/Skate2-iOS/releases/download/v1.0.0/Skate2-iOS.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -31619,7 +31726,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/DevZer0D4Y/SonicGenerations-iOS/releases/download/v1.0.0/Sonic-Generations-iOS.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -31678,7 +31785,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/roothide/Dopamine-roothide/releases/download/30/Dopamine-roothide-3.0.13-30.tipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: roothide/Dopamine-roothide.",
@@ -32131,7 +32238,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/lpfoj/lsx4/releases/download/ios-jit-128.9954/LSX4-JIT-128.9954.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -32401,7 +32508,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/DevZer0D4Y/SonicFreeRiders-iOS/releases/download/v1.0.0/SonicFreeRiders-iOS-1.0.0.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -32460,7 +32567,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/TarbleFR/RewindBox/releases/download/0.0.11/RewindBox-0.0.11.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -32668,7 +32775,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/DevZer0D4Y/MarathonRecompilediOS/releases/download/ios-2026-10-16-c/Sonic06-iOS.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -32828,7 +32935,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/DevZer0D4Y/ProjectReignition-iOS/releases/download/1.0.9/ProjectReignition-iOS.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -32884,7 +32991,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/DevZer0D4Y/TheChoicerVoicer-iOS/releases/download/1.0.0/TheChoicerVoicer-iOS.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -32940,7 +33047,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/DevZer0D4Y/UT3-iOS/releases/download/v0.1.0/UT3-iOS.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -32998,7 +33105,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/mikevillarroel/layers/releases/download/v1.0.7/Layers-1.0.7.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "updatePolicy": "daily",
@@ -33147,7 +33254,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.1/TendieMaker-1.1.1.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "updatePolicy": "daily",
@@ -33322,7 +33429,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.1.9/BuildBox-2.1.9.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "updatePolicy": "daily",
@@ -33608,7 +33715,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/thebcd69/bcd-games/releases/download/v0.1.1000/BCD.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "He’s",
@@ -33981,7 +34088,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/huzaifahshahid71-ops/hollow-games-ios-builder/releases/download/phone-v1.1.0-rc.1/Hollow-Builder-1.1.0-RC1-Unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -34093,7 +34200,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -36243,7 +36350,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/CHANG-JUI-LIN/Yuedu-reader/releases/download/v1.0.4-2/YueduReader.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: CHANG-JUI-LIN/Yuedu-reader.",
@@ -36310,7 +36417,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/TouchFriend/BiliBiliMApp/releases/download/3.2.0/BiliBiliMApp_8.89.0.v3.2.0.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: TouchFriend/BiliBiliMApp.",
@@ -36434,7 +36541,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/DevZer0D4Y/ReCoD4/releases/download/R6-beta.1/COD4iOS-1.0.4-build13-performance_stats_enabled-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -36623,7 +36730,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.0/YTKACE_1.2.0_YouTube_21.47.6.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: itzzace/ytkace.",
@@ -37144,7 +37251,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/coflyn/Mori/releases/download/v4.8.0/Mori-v4.8.0-iOS-Unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: coflyn/Mori.",
@@ -37363,12 +37470,12 @@
           "version": "v4.3.0"
         },
         {
-          "version": "4.7.0",
-          "date": "2026-11-28T23:53:24Z",
-          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.7.0/Mori-v4.7.0-iOS-Unsigned.ipa",
-          "size": 2257092,
+          "version": "4.8.0",
+          "date": "2026-12-04T23:22:24Z",
+          "downloadURL": "https://github.com/coflyn/Mori/releases/download/v4.8.0/Mori-v4.8.0-iOS-Unsigned.ipa",
+          "size": 2289238,
           "releaseChannel": "release",
-          "localizedDescription": "# What's New in Mori 4.7.0\r\n\r\n### New Features & Enhancements\r\n\r\n* **Multi-Link Destination Resolver**: Upgraded resolver into universal Link Resolver supporting Safelinku (`sfl.gl`, `sfl.ink`), Move2Link (`move2link.co`, `move2link.com`), Boost.ink, and generic `.ink` shortlinks with instant direct extraction and client-side base64 decoding.\r\n* **Images to PDF Tool (`img2pdf`)**: Combine multiple photos (JPG, PNG, WebP) into a single PDF with Fit (Original) and A4 presets via `pdf-lib`.\r\n* **PDF to Images Tool (`pdf2img`)**: Render PDF document pages into high-resolution JPG or PNG images with 1.5x and 2.0x HD scale presets via `pdf.js`.\r\n* **Offline Video Compressor Tool**: 100% client-side video compressor using Canvas 2D downscaling and MediaRecorder bitrate regulation (Low, Medium, High, and Custom presets) with zero WASM/FFmpeg dependencies and accurate MP4/WebM duration header patching (`patchMediaDuration`).\r\n* **Offline Video FPS Converter Tool**: Hardware-accelerated video frame rate converter supporting 15, 24, 30, 60, and custom 1–120 FPS via canvas stream recording with Web Audio API pass-through.\r\n* **Copy Caption Button**: Added `#copyCaptionBtn` next to result title to copy full raw post captions/titles (including hashtags and emojis) directly to clipboard with visual checkmark feedback.\r\n* **Central Kurdish (ckb) Localization (#34)**: Added Central Kurdish (کوردی / Sorani) translation across 680+ keys with full RTL (Right-to-Left) layout support.\r\n\r\n### Bug Fixes & Scraper Repairs\r\n\r\n* **TikTok Server 1 (TikTokIO) Endpoint**: Migrated deprecated TikTokIO endpoint `/api/v1/tk/html` to new `/api-tik/html`.\r\n* **Facebook SnapSave Parser**: Removed render row filtering in SnapSave scraper so direct download links with class `render` are properly extracted.\r\n* **YouTube Server 2 (ytmp3.gl) HTTP 403**: Updated Server 2 default API key to resolve 403 authorization error.\r\n* **Settings & Language Dropdown Viewport Clipping (#33)**: Added maximum height limit with scrollable container to language dropdown to prevent off-screen flip and layout clipping.\r\n\r\n### Performance & Reliability\r\n\r\n* **Scrapers Bundle v8**: Upgraded core scrapers bundle with browser CORS preflight headers sanitization and live hot-reload support.\r\n* **Duration Header Injection**: Native seekable duration header patching (`patchMediaDuration`) for MP4 (`mvhd`/`tkhd`/`mdhd`) and WebM (EBML Segment Info Duration) ensuring proper seekable metadata in system galleries and video players.\r\n\r\n**Full Changelog**: https://github.com/coflyn/Mori/compare/v4.6.1...v4.7.0",
+          "localizedDescription": "# What's New in Mori 4.8.0\r\n\r\n### New Features & Enhancements\r\n\r\n* **Redesigned Home Screen**: Left-aligned header with quick Settings (top left) and History (top right) buttons, loading spinner next to the Mori title, outlined \"Media link\" input, and a bottom-left menu with a dropup for Gallery, Tools, and the Downloads bubble (red dot while downloads are active).\r\n* **Split Paste / Analyze FAB**: A single 52px Paste button when the input is empty; once a link is entered, Paste shrinks into a 40px compact button above the Analyze button.\r\n* **Rename Title (#36)**: Pencil button next to Copy Caption turns the title into an inline input (Enter/blur or ✓ to save, Esc to cancel). The new title is used for filenames (single, Download All, PDF), copy caption, and History.\r\n* **SoundCloud Support**: Direct scraper with `on.soundcloud.com` shortlink resolving, dynamic `client_id` extraction, `api-v2.soundcloud.com/resolve`, progressive MP3 first, then HLS audio merged into `.m4a` with per-segment progress.\r\n* **Weibo Support**: Direct scraper via `m.weibo.cn` (with `$render_data` fallback) for MP4 videos and multi-photo posts including retweets, plus Weibo TV (`/tv/show/<oid>`) through `h5.video.weibo.com` without login. Mori now supports **18 platforms**.\r\n* **8 Color Palettes**: Material You style palettes in Settings → Appearance (default, mint, olive, rose, ocean, lavender, amber, slate), each with light and dark previews.\r\n* **Diagnostics Page**: Platform/version/viewport summary, connection, storage and history count, active network config, native bridge status, health check for 22 endpoints (GitHub OTA plus all scrapers with S1/S2), the 10 latest errors, and a Copy diagnostics report (JSON) button.\r\n* **History Multi-Select**: Checkboxes in Edit mode with a sticky Delete (N) button to remove several items in one confirmation.\r\n* **Batch Modal Selection & Retry**: Per-item checkboxes before Download all (N), plus a Retry failed button that re-analyzes only failed links.\r\n* **Unread History Indicator**: Red dot on the History icon when a new download is saved, cleared once History is opened.\r\n* **Privacy Lock Scope**: Choose to lock Gallery & History, Gallery only, or History only.\r\n* **New Download Settings**: Clean Filename, Skip Duplicate URL, and Download Notifications toggles, plus Concurrent Downloads 10 and 20 at once.\r\n* **Android Download Notification**: Progress bar, size and speed info, silent updates, tap to open Mori, and a Cancel action that also clears the bubble and progress UI.\r\n* **Request Feature**: Report a Bug and Request Feature in About & Help can be sent through GitHub Issues or WhatsApp.\r\n\r\n### UI & Design\r\n\r\n* **Full-Screen Pages**: History, Settings, Tools, and Gallery open full screen with a Back button. Settings slides in from the left (→ back on the right), History from the right, Tools/Gallery from the bottom.\r\n* **Settings Reorganized**: 8 main items. Storage & Download split into Downloads and Storage, Diagnostics added, lists grouped with section dividers, and Hide Progress Bar moved to Downloads.\r\n* **Softer Dark Mode**: Warm charcoal palette with a new `--card-border` token, so borders no longer form bright white boxes.\r\n* **Consistent Styling**: User Guide, Choose Server, confirm dialogs, Batch modal, History buttons, Gallery toolbar, Download Bubble, update popup, and the share sheet (Quick Save) now use the Home design tokens.\r\n* **Sentence Case**: Removed ALL-CAPS styling across the UI and converted uppercase strings in 5 locales.\r\n* **Matching Skeleton**: The analyze skeleton now mirrors the real result card.\r\n* **Updated Guides**: User Guide, How to Use, and About Mori refreshed for the new layout in all 11 languages, with a warning about long (30+ minute) videos.\r\n* Removed the Show Gallery Tab and Show Tools Tab toggles.\r\n\r\n### Bug Fixes & Scraper Repairs\r\n\r\n* **TikTokIO Downloads Hanging**: Dedicated headers without `Range`, plus connect/read timeouts so stuck downloads time out and fall back.\r\n* **Instagram Routing**: Server 1 tries direct embed extraction before falling back, validates token expiry (`k_exp`), detects more URL variants (`instagr.am`, `ddinstagram.com`), and the SaveVid/SnapSave label is renamed to FastDL.\r\n* **Bandcamp Direct Extraction**: Reads `data-tralbum` straight from `*.bandcamp.com` before falling back to bandcampdownloader.app.\r\n* **History Audio Leak**: Video/audio no longer keeps playing after closing a History modal with the Back button; page swipes are blocked while a modal or the gallery viewer is open.\r\n* **History Scrolling**: Fixed cards being clipped by WebKit during fast scrolling.\r\n* **Duplicate History Items**: Items sharing the same URL can now be selected and deleted individually.\r\n* **Gallery Dialogs**: Confirm dialogs no longer appear behind the Gallery viewer.\r\n* **RTL Layout**: Fixed Arabic & Kurdish layout for the new Home, share sheet, and controls.\r\n* **Weibo Previews**: Fixed image previews on native (no proxy, Weibo Referer, base64 responses).\r\n* Fixed Video/Music Path backgrounds overriding Settings lists, dropup icons staying highlighted, and the download bubble now fills to 100% before showing Saved (✓).\r\n\r\n### Performance & Reliability\r\n\r\n* **Instant Theme Switching**: Transitions are paused while switching dark mode or palettes, so changes apply without lag.\r\n* **Live Background**: Particles no longer reset when the keyboard opens, and pointer events on inputs/buttons are ignored.\r\n* **i18n Cleanup**: Removed 26 unused keys and added new Home/Settings keys across all 11 locales.\r\n* Scrollbars are hidden globally while scrolling still works.\r\n\r\n**Full Changelog**: https://github.com/coflyn/Mori/compare/v4.7.0...v4.8.0",
           "ipaBundleIdentifier": "com.mori.downloader"
         }
       ]
@@ -37409,7 +37516,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/app-09d8f1ab279d40c38882e11adad1af01-65478f0f1dc4c469ec0d0035d46b4861197110c1-337e066ef4e6.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: YiHoooong/AirliftSilence-iOS.",
@@ -37665,7 +37772,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/celia-sh/Hana/releases/download/v1.1.0/Hana-iOS-1.1.0-45-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "使用 SwiftUI 构建的 Hanime1 客户端，面向 iOS、iPadOS 与 macOS。",
@@ -37719,7 +37826,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/bep1s69/nfsmw-ios/releases/download/v0.6.2/NFSMW.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "This is the static recompilation port for NFSMW 2005 I’m actively working on and maintaining on GitHub",
@@ -37867,7 +37974,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/app-615d86a9e61e488c9803deb087829c90-c4797387ca9a81f31fdcdd2723ec1050ca35fdb3-c4e03c185919.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -38134,7 +38241,7 @@
       "status": {
         "state": "broken",
         "checkedDownloadURL": "https://github.com/Taylen-chud/Amethyst-iOS/releases/download/1.2.0/Amethyst-1.2.0.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Amethyst-1.2.0.ipa: Download returned HTTP 404"
       },
       "updatePolicy": "daily",
@@ -38222,7 +38329,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Gsjsjzhznsz/Prisma-Minecraft-iOS-Launcher/releases/download/v6.5.5/com.prisma-devs.prisma-6.5.5-ios.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -38302,7 +38409,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/imports/org.angelauramc.amethyst-f98c4133c72d39e06ceac42b57cc4477c52105fc-9e934826b921.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -38377,7 +38484,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/app-5d25dc266a154f1e9274170b8280263a-9f0b082ddce2d912322b04910b8a8dd964bf45a8-c271bf5e4dc0.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "updatePolicy": "daily",
@@ -38804,7 +38911,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.0/NeoFreeBird-sideloaded-X_7.4.0_12.46.1.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "updatePolicy": "daily",
@@ -38961,7 +39068,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.0/NeoFreeBird-sideloaded-Twitter_7.4.0_12.46.1.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "updatePolicy": "daily",
@@ -39096,12 +39203,24 @@
       "name": "LiveContainer+SideStore",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-f2abe97caae34e08b24fc5f72e7db77f-d1d40a318a93849938d82428c93941da7751b1e5-f4156f58eb24.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedDownloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "nightly",
+          "date": "2026-12-05T05:58:10Z",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
+          "upstreamAssetURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
+          "size": 22028267,
+          "sha256": "93b87a10032519c51a37b404a5fab6f35633aea80aa439443453952fcf93982c",
+          "ipaBundleIdentifier": "com.kdt.livecontainer",
+          "sourceAssetName": "LiveContainer+SideStore.ipa",
+          "releaseChannel": "nightly",
+          "buildVersion": "3.8.15"
+        },
         {
           "version": "d1d40a318a93849938d82428c93941da7751b1e5",
           "date": "2026-12-03T18:02:40Z",
@@ -39124,18 +39243,6 @@
           "sourceAssetName": "LiveContainer+SideStore.ipa",
           "ipaBundleIdentifier": "com.kdt.livecontainer",
           "releaseChannel": "actions",
-          "buildVersion": "3.8.14"
-        },
-        {
-          "version": "nightly",
-          "date": "2026-11-27T08:54:40Z",
-          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-          "upstreamAssetURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-          "size": 23997759,
-          "sha256": "9cc00834bc7256e8f8c1923dfaf01e8aafa8d8338188378268fd82b07ad90027",
-          "ipaBundleIdentifier": "com.kdt.livecontainer",
-          "sourceAssetName": "LiveContainer+SideStore.ipa",
-          "releaseChannel": "nightly",
           "buildVersion": "3.8.14"
         },
         {
@@ -39502,12 +39609,24 @@
       "name": "LiveContainer",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-d4f5309c64c94e4ea74bfcf1f0032d33-d1d40a318a93849938d82428c93941da7751b1e5-480cc8bfb700.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedDownloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "nightly",
+          "date": "2026-12-05T05:58:10Z",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
+          "upstreamAssetURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
+          "size": 3073442,
+          "sha256": "9f31f32a0ac0aaccfc5f603403e7197a15a79b9269d76b4f29ca8a67bdedad7f",
+          "ipaBundleIdentifier": "com.kdt.livecontainer",
+          "sourceAssetName": "LiveContainer.ipa",
+          "releaseChannel": "nightly",
+          "buildVersion": "3.8.15"
+        },
         {
           "version": "d1d40a318a93849938d82428c93941da7751b1e5",
           "date": "2026-12-03T18:02:40Z",
@@ -39530,18 +39649,6 @@
           "sourceAssetName": "LiveContainer.ipa",
           "ipaBundleIdentifier": "com.kdt.livecontainer",
           "releaseChannel": "actions",
-          "buildVersion": "3.8.14"
-        },
-        {
-          "version": "nightly",
-          "date": "2026-11-27T08:54:38Z",
-          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
-          "upstreamAssetURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer.ipa",
-          "size": 5042963,
-          "sha256": "a5555e22ed96906f9107e002aee001ed803594ea166956648765206ec1e40ede",
-          "ipaBundleIdentifier": "com.kdt.livecontainer",
-          "sourceAssetName": "LiveContainer.ipa",
-          "releaseChannel": "nightly",
           "buildVersion": "3.8.14"
         },
         {
@@ -39943,7 +40050,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.18/WrapPin-Standard-1.0.18-build61-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: suversal/WrapPin.",
@@ -40024,7 +40131,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/zzanehip/The-OldOS-Project/releases/download/2.0_8/OldOS.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "OldOS is a testament to the days of yesteryear, showcasing what iOS once was ten years ago. The ethos of the app is to merge the technologies of today with a pixel-perfect recreation of the user experience of the past. The vast majority of apps in OldOS are fully functional — meaning they seamlessly integrate with the data on your phone to deliver a live, emulator-esque experience. What does this mean? Well, you can play your music in iPod, get directions in Maps, surf the web in Safari, view the current weather in Weather, and much more. By the same token, no shortcuts were taken in fully fleshing out the operating system. You can change your background, adjust settings, search apps, et cetera. There are a few apps still not ready for primetime but don't worry, they're coming soon. With OldOS, you no longer need to worry about securing a legacy iPhone to experience nostalgia — it's available on your daily driver. Part of the goal with OldOS is to enable anyone to understand how iOS works and demonstrate just how powerful SwiftUI truly is. For that reason, the entire app is open-sourced — enabling developers to learn about, modify, and add to the app. I thought building this over my last six or so months in high school and sharing it with the world would be a fun and productive endeavor.",
@@ -40159,7 +40266,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/RyanYuuki/AnymeX/releases/download/v3.2.2/AnymeX-iOS-v3.2.2.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: RyanYuuki/AnymeX.",
@@ -40346,7 +40453,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/125hz/Tsubomi/releases/download/0.47.0/Tsubomi.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "Vita emulator with jit",
@@ -40403,7 +40510,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/wsvn53/scrcpy-mobile/releases/download/v4.6.0/Scrcpy-Remote-v4.6.0.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: wsvn53/scrcpy-mobile.",
@@ -40470,7 +40577,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/EduAlexxis/ByeTunes/releases/download/v2.6/ByeTunes.v2.6.-.Version.fix.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: EduAlexxis/ByeTunes.",
@@ -40537,7 +40644,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/chrissotraidis/bluewake/releases/download/v0.13.0/BlueWake-v0.13.0-ios-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "The Legend of Zelda: The Wind Waker iOS port",
@@ -40727,7 +40834,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.40.0-test3/Cyanide-1.40.0.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: kolbicz/Cyanide.",
@@ -41326,7 +41433,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: infinityf4p/TiebaPure-iOS.",
@@ -41546,7 +41653,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/daimiaopeng/coolapk-desktop/releases/download/v1.35.0/coolapk-v1.35.0-ios-arm64-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: daimiaopeng/coolapk-desktop.",
@@ -42437,7 +42544,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/DevZer0D4Y/NativePorts/releases/download/v0.4.6/UMK3-0.4.2-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -42564,7 +42671,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/DevZer0D4Y/NativePorts/releases/download/v0.4.6/THPS2-0.4.3-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -42691,7 +42798,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/DevZer0D4Y/NativePorts/releases/download/v0.4.6/SlamJam96-0.4.2-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -42818,7 +42925,7 @@
       "status": {
         "state": "broken",
         "checkedDownloadURL": "https://github.com/EspressU/EspressU-Emu/releases/download/v1.5/EspressU-1.5.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "EspressU-1.5.ipa: Download returned HTTP 404"
       },
       "subtitle": "",
@@ -42994,7 +43101,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/DevZer0D4Y/NativePorts/releases/download/v0.4.6/SSF2T-0.4.2-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -43120,7 +43227,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/DevZer0D4Y/MegaMan64Recompiled-Mobile/releases/download/v0.9.1-mobile.1/MegaMan64-iOS-v0.9.1-mobile.1.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: DevZer0D4Y/MegaMan64Recompiled-Mobile.",
@@ -43185,7 +43292,7 @@
       "status": {
         "state": "broken",
         "checkedDownloadURL": "https://github.com/onlyknt/pziOS/releases/download/pziOS/pziOS-0.9.0-beta.6-b42.22.2.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "pziOS-0.9.0-beta.6-b42.22.2.ipa: Download returned HTTP 404"
       },
       "subtitle": "GitHub project request: onlyknt/pziOS.",
@@ -43288,7 +43395,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.0/MiniWatts-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: ResistanceTo/MiniWatts.",
@@ -43570,7 +43677,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "com-example-kazumi-364d8606",
-        "sourceURL": "https://github.com/Predidit/Kazumi/actions/runs/47273893299",
+        "sourceURL": "https://github.com/Predidit/Kazumi/actions/runs/47483681008",
         "workflowPath": ".github/workflows/update-app-com-example-kazumi-364d8606.yml"
       },
       "backup": {
@@ -43597,13 +43704,25 @@
       "name": "Kazumi",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-9a6ea95989f43ecce0b498ef7645afb939cfe834-69140ed7a4f7.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-936dfb73618786afb8fd3895c2dfa8454fd5e5b8-a3f8244e2717.ipa",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: Predidit/Kazumi.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "936dfb73618786afb8fd3895c2dfa8454fd5e5b8",
+          "date": "2026-12-05T05:24:37Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-936dfb73618786afb8fd3895c2dfa8454fd5e5b8-a3f8244e2717.ipa",
+          "size": 30463711,
+          "sha256": "a3f8244e271790264afcff41b19bd6feef8b7600d03deddbf228729324e4864a",
+          "upstreamAssetURL": "https://api.github.com/repos/Predidit/Kazumi/actions/artifacts/15918015578/zip",
+          "sourceAssetName": "Kazumi_ios_canary_no_sign.ipa",
+          "ipaBundleIdentifier": "com.example.kazumi",
+          "releaseChannel": "actions",
+          "buildVersion": "20407"
+        },
         {
           "version": "9a6ea95989f43ecce0b498ef7645afb939cfe834",
           "date": "2026-12-04T05:26:36Z",
@@ -44587,7 +44706,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Balackburn/Apollo/releases/download/v1.15.11_4.2.0/Apollo-Reborn-4.2.0.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "Apollo is an app for Reddit built for customizability, smoothness, gestures, and taking advantage of everything iOS has to offer. Apollo is a beautiful Reddit app built for fast navigation with an incredibly powerful set of features. Thanks to features like the Jump Bar, fully customizable gestures, and a super-charged Media Viewer, browsing Reddit has never been this amazing. It's created specifically with iOS design guidelines in mind, so it fits right at home on your device, and with input from thousands of Redditors helping sculpt and perfect it over several years before launching: • Jump Bar, for super-fast hopping between subreddits • Super-charged Media Viewer for an amazing experience viewing images, GIFs, videos, albums, and more from a variety of sources. • Tabbed interface for easy navigating • Incredibly powerful Markdown composer for writing comments and posts • Full inline Imgur uploading, both images and albums • Large or compact posts depending on your preference • Dark mode (can be automatic) • Fully customizable gestures • Safari View Controller for browsing articles and links • Inline previews of media in comments • 3D Touch support • Beautifully organized Inbox • Filtering and blocking • Face ID / Touch ID / Passcode lock • Moderator features • Tons of settings to tweak • GIF scrubbing to go backward and forward in time • Multiple accounts • Powerful search • Full Markdown rendering • Unobtrusive Volume Indicator As well as much, much more and it's constantly evolving. If you have anything you'd specifically like to see, come to the ApolloApp subreddit and we'd love to hear it! Apollo is an unofficial app, and side effects may include an incredible browsing experience.",
@@ -44673,7 +44792,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/app-aidoku-aidoku-c3112316-40e3311a597e2debfb1b530da63b883248a68a04-98ecc4e5da53.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "Manga reading app",
@@ -45010,7 +45129,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/shplash/IPAID/releases/download/v2.0/IPAID-2.0.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: shplash/IPAID.",
@@ -45099,7 +45218,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/seanhowarthdev/Roam-Control/releases/download/v0.9.9/RoamControl-0.9.9-Build105.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: seanhowarthdev/Roam-Control.",
@@ -45173,7 +45292,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/DevZer0D4Y/SegaSuperstarsTennis-iOS/releases/download/1.0.0/SEGA-Superstars-Tennis-iOS.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -45224,7 +45343,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/chrissotraidis/kartpad/releases/download/v0.8.13/KartPad-v0.8.13-ios-for-padmint.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "GitHub project request: chrissotraidis/kartpad.",
@@ -45384,7 +45503,7 @@
       "status": {
         "state": "update-error",
         "checkedDownloadURL": "https://ipa.cypwn.xyz/ipas/CloverPit-1.4.8.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Private updater: No repository app matched the configured selector with a usable IPA version."
       },
       "subtitle": "A rogue-lite slot machine nightmare",
@@ -45433,7 +45552,7 @@
       "status": {
         "state": "update-error",
         "checkedDownloadURL": "https://ipa.cypwn.xyz/ipas/Vesc_Tool_6.06.2.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Private updater: No repository app matched the configured selector with a usable IPA version."
       },
       "subtitle": "Configure your VESC Ecosystem",
@@ -45484,7 +45603,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/g8row/PhotosBackup/releases/download/0.4.1/PhotosBackup.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "Backs up photos to Google Photos without counting against your Google storage using the Google pixel 1 unlimited storage api",
@@ -45748,7 +45867,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/creeper4004/The-Simpsons-Hit-and-Run-iOS/releases/download/v0.2/Simpsons-Hit-and-Run-iOS-0.2.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -45820,7 +45939,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Leviidev/Podium/releases/download/0.1.0/Podium_v0.1.0.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -45871,7 +45990,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v2.5.2/airbeep-v2.5.2-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "https://github.com/LinkPass888/AirBeep/releases",
@@ -46237,7 +46356,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/DevZer0D4Y/NBAHangtime-iOS/releases/download/v0.4.4/NBA-Hangtime-iOS.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "updatePolicy": "daily",
@@ -46329,7 +46448,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/crypticplank/flappybird/releases/download/4.3/org.brandonplank.flappybird.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "This Flappy Bird is a revival of the original Flappy Bird by Dong Nguyen. There are a many new features to enhance gameplay as well! • Tap to flap • Avoid the hitting the pipes • Flap for infinity!",
@@ -46399,7 +46518,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.0.2/ManicEMU.v2.0.2.SideloadJIT.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -46470,7 +46589,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/imports/com.clickgamer.AngryBirds-1.0-cdea1290dcaa.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "updatePolicy": "static",
@@ -46506,7 +46625,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://archive.org/download/deer_hunter_2014_2.2.0_ios_5.1/Deer_Hunter_2014_2.2.0_ios_5.1.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "updatePolicy": "static",
@@ -46553,7 +46672,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/KoreanSeats1/Theft4/releases/download/v0.3.2/Theft4-0.3.2-144-ios-arm64.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "updatePolicy": "daily",
@@ -46696,7 +46815,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/DevZer0D4Y/TheSimpsonsGame-iOS/releases/download/v0.2.4/TheSimpsonsGame-v0.2.4.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -46755,7 +46874,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "iTorrent officially in the AltStore! It is an ordinary torrent client for iOS with Files app support and much more. What can this app do: • Download in the background • Live Activity and Dynamic Island progress bar • Downloading on external drives • Sequential download (use VLC to watch films while loading) • Add torrent files from Share menu (Safari and other apps) • Add magnet links directly from Safari • Store files in Files app • File sharing directly from app • Download torrent by url • Download torrent by magnet • Show progress in Dynamic Island • Send notification on torrent downloaded • Web/WebDav Server • Select files download priority • Change UI to dark theme • Color personalization • RSS Feed • ???",
@@ -46929,7 +47048,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/altstoreio/AltStore/releases/download/v2.3/AltStore_Classic_Notarized_2_3.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -47000,7 +47119,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Nouvborne/Ketamine/releases/download/1.2.1/Ketamine-1.2.1.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "updatePolicy": "daily",
@@ -47073,7 +47192,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/andrewnakas/skate3-ios-setup/releases/download/v2.7.1/skate3.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "A static recompilation of Skate 3 for iOS, rendering through Vulkan on MoltenVK. Runs at a locked 60fps on an iPhone 13 mini (A15): median frame 16.7ms, 95th percentile 16.8-17.8ms. YOU MUST SUPPLY THE GAME. This app contains no game content and will not start without it. AFTER INSTALLING: 1. Connect your iPhone to a computer and open Finder > your iPhone > Files > Skate 3 (on Windows, iTunes > File Sharing). 2. Drop in a 'game' folder containing your own disc files. That is about 6GB, so allow a few minutes. 3. Add Title Update 3, the free update EA published on Xbox Live - it is not on the disc and the game will not run without it. The app can download it for you: choose \"Install the title update\" and then Download. If you would rather supply it yourself, copy the package into the same Skate 3 folder and it is found automatically. The setup screens walk you through steps 2 and 3. On-screen touch controls appear when no controller is attached; MFi and Bluetooth controllers are picked up automatically. Press Start + Select together for a performance menu that shows your frame rate and what is limiting it. Requires iOS 16.0 or later.",
@@ -47244,7 +47363,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/MyNameIsArko/FactorioPad/releases/download/v2.3.0/FactorioPad-template.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -47461,7 +47580,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/LeoManrique/sm64coopdx-ios/releases/download/v151.1.0/sm64coopdx.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "updatePolicy": "daily",
@@ -47682,7 +47801,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/chrissotraidis/meleepad/releases/download/v0.4.1/MeleePad-v0.4.1-ios-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -47854,7 +47973,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/playportdev/playport/releases/download/v0.5.0/Playport-0.5.0.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -47994,7 +48113,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/org-emexlabs-nyxian-c609773b-9236c22f146a0f63bb597e629573e151ae4d4df7-1a9a666b9fee.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -48157,7 +48276,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/com-nadotv-nadotv-014a4e4a/current.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "updatePolicy": "daily",
@@ -48199,7 +48318,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/com-animecloud-rm-aae34788/current.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "Anime Arabic Sub",
@@ -48243,7 +48362,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/claration/Feather/releases/download/v2.9.0/Feather.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "Feather is a free on-device iOS application manager/installer built with UIKit for quality.",
@@ -48412,7 +48531,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.181-og/Madeira.Nightly.181.og.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -49594,7 +49713,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/DevZer0D4Y/MCX360-EDITION/releases/download/R2/MCX360Edition.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "updatePolicy": "daily",
@@ -49666,7 +49785,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/DevZer0D4Y/UnleashedRecompilediOS/releases/download/v1.1.0/SonicUnleashed_iOS_v1.1.0.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "updatePolicy": "daily",
@@ -49739,7 +49858,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Mak5er/AirCard-iOS/releases/download/v1.3.2/AirCard-iOS.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "updatePolicy": "daily",
@@ -49832,7 +49951,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/xmiguel911x/PSX3IOS/releases/download/v0.2.7-beta/PSX3IOS-beta.0.2.7-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -49939,7 +50058,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/XITRIX/RPCS3-iOS-Releases/releases/download/v0.10.1/RPCS3-VisionOS.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -50009,7 +50128,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/MaftyManicEMU/DukeX/releases/download/v1.0.2/DukeX.v1.0.2.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -50148,7 +50267,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0-beta.5/nuvio-1.1.0-beta.5-full-release.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -50563,7 +50682,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Leviidev/Husk/releases/download/3.4/Husk.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -50919,7 +51038,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/software-iridium-b8778bc6-ecb4a63ea25d7b0f66715ef7a7cb1afd62a10d87-d1e9c02cfdc9.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -51291,7 +51410,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/StikDebug/StikPair/releases/download/v1.2.0/StikPair.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "A simple SwiftUI iOS app that creates a pairing file on-device, using iOS 27+ wireless pairing. Note: Requires iOS 27+.",
@@ -51350,7 +51469,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "An on-device debugger and developer toolbox for iOS versions 17.4+ powered by idevice. Note: Requires LocalDevVPN, cannot be natively used inside LiveContainer to enable JIT for the same LiveContainer.",
@@ -51442,7 +51561,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Leviidev/AetherPS4/releases/download/v1.0.1_release/AetherPS4-iOS.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "PS4 Emulator",
@@ -51482,7 +51601,7 @@
       "status": {
         "state": "broken",
         "checkedDownloadURL": "https://starforgejo.dev/projects/MeloNX/releases/download/2.7/MeloNX.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download did not return an IPA/TIPA package"
       },
       "tintColor": "#f8566f",
@@ -51553,7 +51672,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/dolphinios.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "tintColor": "#007AFF",
@@ -51782,7 +51901,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/ipsx2.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "tintColor": "#1B1280",
@@ -51833,7 +51952,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.3.5-build-12326-d5f30d9cf8d7.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "tintColor": "#FF5733",
@@ -52131,7 +52250,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/3.8.0/LiveContainer.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "",
@@ -52263,7 +52382,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/minecraft/current.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "tintColor": "#4B8B3B",
@@ -52316,7 +52435,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.4.1-620a204073f9.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "tintColor": "#FF2D55",
@@ -52841,7 +52960,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/YangJiiii/EnsWilde/releases/download/EnsWilde3.1.3/EnsWilde.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "tintColor": "#FF9900",
@@ -52943,7 +53062,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/YangJiiii/3105/releases/download/v2.0/3105-2.0-build8-20260914-125906-unsigned.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "tintColor": "#007AFF",
@@ -53054,7 +53173,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/jailbreakdotparty/PancakeStore/releases/download/1.3.1/PancakeStore_v1.3.1.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "tintColor": "#E2B974",
@@ -53176,7 +53295,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/armsx2-stable-iOSv2.6.1-bc656ab8376e.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "tintColor": "#1B1280",
@@ -53369,7 +53488,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/armsx2-nightly-Nightly-2026.12.02-5e8755158cc3.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "tintColor": "#1B1280",
@@ -53674,7 +53793,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Baconium/JESSI/releases/download/1.1.2/JESSI.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "tintColor": "#4A90E2",
@@ -53845,7 +53964,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly/mond-development-9ad223103e7f.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "tintColor": "#000000",
@@ -54014,7 +54133,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://repo.ballermc.com/tubevault/YouTube_v21.38.2_YTPlus_v5.2.2_cracked%5Btg%40tubevault%5D.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "Cracked by Zarzel (shinewake), updated by BallerMC to 21.36.6",
@@ -54082,7 +54201,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://repo.ballermc.com/tubevault/MaxMusic_2.4.1_9.45.2.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "Mod by Mark02-2012",
@@ -54194,7 +54313,7 @@
       "status": {
         "state": "healthy",
         "checkedDownloadURL": "https://pub-25644d4114404c50baab5bb1fb002079.r2.dev/apps/com-frontierdesign-videostar-e776c460/current.ipa",
-        "checkedAt": "2026-12-05T01:56:34Z",
+        "checkedAt": "2026-12-05T08:00:24Z",
         "message": "Download is available"
       },
       "subtitle": "Video Editor",
@@ -55747,11 +55866,11 @@
       "versions": [
         {
           "version": "0.1.0",
-          "date": "2026-12-04T16:37:53Z",
+          "date": "2026-12-05T06:19:10Z",
           "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
-          "size": 65373581,
+          "size": 65547249,
           "releaseChannel": "release",
-          "localizedDescription": "* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen streaming and recording\n* Share one atomic file write\n* Fix mDNS browsing and name conflict handling\n* Simplify the JavaScriptCore adapter\n* Add swipt driver to serve a device from the computer\n* Build the Linux and Windows driver with the WebKit of a Bun release\n* Port the driver and the CLI to Linux and Windows\n* Follow Apple's terms and style guides in the CLI translations\n* Improve automatic unlocking\n* Remove unsourced and misattributed claims from comments\n* Require iOS 26 for the accessibility API\n* Fix network lockdown connections closing without a heartbeat\n* Extend Swiplet icon colors\n* Add the chart and data grid components\n* Remove the guards against bad values from Swiplets\n* Add stream actions and the process API\n* Fix lifecycle and concurrency bugs\n* Simplify loopback VPN setup\n* Fix cancellation and validation bugs\n* Follow the Apple Style Guide in the CLI strings\n* Allow sideload install to downgrade Swipt\n* Fix fetch crashing in Swiplet interfaces\n* Clean up legacy designs\n* Pause services and the API while the device is unavailable\n* Replace the background audio with the developer service\n* Fix slow detection of unsupported networks\n* Resolve DNS with the system configuration on iOS\n* Detect the foreground app right after connecting\n* Connect touch input before the first tap\n* Send input without checking the lock state\n* Split the CLI commands into one file each\n* Fix the detection of the foreground app\n* Download swiplet updates on demand and show progress\n* Number enumerations with iota\n* Skip unchanged builds in dev install\n* Reformat code\n* Fix the position of the repository loading indicator\n* Fix choosing VPN addresses that do not loop back\n* Generate the CLI's Protobuf code as TypeScript\n* Move the CLI to TypeScript\n* Generate Protobuf code with buf\n* Version releases automatically and publish packages on release\n* Use the stable official swiplets feed in stable builds\n* Replace outdated Developer Disk Images\n* Fix tunnel uploads stalling on large TLS records\n* Fix loopback setup not advancing after the tunnel is found\n* Merge the release workflow into the build workflow\n* Fix publishing when the new draft is not listed yet\n* Reject outdated swiplets\n* Add available() and minimum iOS versions for swiplets\n* Support iOS 17.4\n* Fix calls hanging when their results can't be converted\n* Fix accessibility snapshots failing on infinite frames\n* Refactor the screen API\n* Cancel Vision requests when the call is aborted\n* Accept only file handles as files\n* Track the foreground app without accessibility and close idle accessibility connections\n* Fix setup failing to open Swipt\n* Fix slow device list\n* Fix screen-viewing notification dismissal\n* Add CONTRIBUTING.md\n* Fix leaked accessibility connections\n* Check the API level against the last stable release\n* Improve accessibility reads and taps\n* Add HTTP APIs\n* Restore missing localizations\n* Detect loopback VPNs with IPv6 addresses\n* Add swiplet API levels and an updates sheet\n* Add Tailscale support\n* Improve Cloudflare tunnel setup\n* Preserve error causes\n* Show that cellular data is unsupported in setup\n* Recover automation from dropped device connections\n* Update outdated Developer Disk Images\n* Add basic vphone support\n* Separate the app intents API and match the system dialogs\n* Move graphics to Objective-C in cgo\n* Fix setup failing while Swipt relaunches\n* Share the install flow between sideload and dev\n* Fix missing Developer Disk Image in IPA\n* Share the bundle identifier between sideload and dev builds\n* Preserve the swiplet order in swiplets.json\n* Add sideload setup command\n* Persist the simulated location\n* Add the official swiplet repository\n* Move preferredLocalizations to @swipt/api/localization\n* Remove the expo-localization shim from extensions\n* Add place search to swiplets\n* Add expo-maps to swiplets\n* Fix database change events firing before commit\n* Close the screen feed sooner when idle\n* Fix the swiplet runtime without the dev menu\n* Fix element taps and their timeline events\n* Fix updating Swipt on a locked device\n* Print API URLs after sideloading\n* Cache sideload downloads\n* Re-provision when the signing certificate is revoked\n* Add skills update workflow\n* Build only what changed\n* Localize the CLI\n* Add CLI translations\n* Move documentation to swipt.io\n* Fix sideload masking device errors\n* Clean up documentation content\n* Imprve the pairing guide\n* Fix pairing expiring in the background\n* Fix swipt-server published to GitHub releases\n* Localize the documentation\n* Add initial documentation\n* Add documentation site\n* Open Settings when the developer is not trusted\n* Reuse the ExpoModulesJSI build in the app\n* Improve CI caching and reliability\n* Only list sideloaded devices for update and uninstall\n* Add sideload command\n* Add app icon\n* Update DeveloperDiskImage\n* Add CLI REPL server\n* Format with bun fmt\n* Move simple development commands back to the Makefile\n* Add golangci-lint and fix lint issues\n* Fix the Swipt package versions in new projects\n* Fix the missing installed build check\n* Fix the REPL output format\n* Fix expo-sqlite missing APIs\n* Fix per-iteration let bindings in Swiplet interfaces\n* Fix bad values from Swiplets crashing Swipt\n* Build ExpoModulesCore from source\n* Give Swiplet interfaces the web APIs of extensions\n* Isolate Swiplet interfaces from each other\n* Support import in the REPL\n* Fix crypto.subtle missing algorithms\n* Fix TextDecoder missing legacy encodings\n* Load parts of the runtime on demand\n* Fix web APIs that didn't follow their standards\n* Remove the network APIs\n* Remove expo-file-system\n* Give each Swiplet and the REPL a cache directory\n* Fix native bindings leaking to Swiplets\n* Reduce the memory used by ASCII scripts\n* Choose the install device by name or UDID\n* Rework networking for Swiplets\n* Update frontend dependencies\n* Add SQLite support for Swiplets\n* Fix the CI build\n* Build and install the app with one command\n* Organize the CLI by what each command operates on\n* Make the SDK usable without helper scripts\n* Refactor onboarding UI\n* Add swiplet info, reordering and database tables\n* Hold taps for a millisecond and drop the hold option and the rest after drags\n* Add accessibility.tap, which taps an element once a tap would reach it\n* Retry a launch when the previous process is still exiting\n* Reopen the swiplet behind an error notification and give interfaces reportError\n* Localize the App Shortcuts phrases with strings files\n* Skip screen probes while the region keeps changing and trace recording.find\n* Recognize text at the density its minimum height needs\n* Fix touch moves dropped by the device\n* Share one downscaled frame between screen comparisons\n* Keep the input connection when unlocking an unlocked device\n* Keep the screen geometry while its orientation holds\n* Tell the foreground app from the device's process states\n* Trace screen matching, input and the screen feed\n* Give the REPL a data directory\n* Find matches in screen recordings\n* Localize the app and swiplets\n* Add screen.find\n* Align recording frames with the event clock\n* Recognize text in the device languages by default\n* Use the Remote Desktop mode for the screen feed\n* Cache the lock state for input\n* Replace accessibility locators with find and element actions\n* Add README\n* Report swiplet interface errors and logs\n* Fix the swiplet archive layout\n* Use a standard alert to confirm swiplet deletion\n* Support worklets in swiplet interfaces\n* Rebuild the runtime bundle when shared sources change\n* Apply Metro transforms in swiplet builds\n* Improve CI caching\n* Show swiplet interfaces full screen and snapshot the front app by default\n* Fix the publish check ignoring the CLI\n* Refactor the CLI\n* Import swiplets only as .swiplet files and simplify the swiplet list\n* Merge the Go CLI into the npm CLI\n* Describe sources in package.json\n* Publish packages only when they change\n* Localize repository names\n* Align repository rows with the add row\n* Fix URL fields\n* Add repository icons\n* Put Add Repository first\n* Copy the license when publishing\n* List swiplets relative to the source by default\n* Add swiplet repositories\n* Fix nightly package publishing\n* Add .swiplet files and the npm API packages\n* Restructure swiplet SDK and add shared file system API\n* Fix loopback VPN prompt\n* Move protobuf to internal/proto\n* Add swiplet\n* Separate local and Cloudflare MCP servers\n* Fix setText not registering as an edit in text views\n* Add Cloudflare tunnel for MCP server\n* Replace slog with sing logger\n* Fix workflow file list paths\n* Move workflow editor bar to keyboard accessory\n* Advertise MCP server via Bonjour and show local host name\n* Move automatic unlock to its own page and apply changes live\n* Simplify server start and stop with MCP\n* Init commit",
+          "localizedDescription": "* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen streaming and recording\n* Share one atomic file write\n* Fix mDNS browsing and name conflict handling\n* Simplify the JavaScriptCore adapter\n* Add swipt driver to serve a device from the computer\n* Build the Linux and Windows driver with the WebKit of a Bun release\n* Port the driver and the CLI to Linux and Windows\n* Follow Apple's terms and style guides in the CLI translations\n* Improve automatic unlocking\n* Remove unsourced and misattributed claims from comments\n* Require iOS 26 for the accessibility API\n* Fix network lockdown connections closing without a heartbeat\n* Extend Swiplet icon colors\n* Add the chart and data grid components\n* Remove the guards against bad values from Swiplets\n* Add stream actions and the process API\n* Fix lifecycle and concurrency bugs\n* Simplify loopback VPN setup\n* Fix cancellation and validation bugs\n* Follow the Apple Style Guide in the CLI strings\n* Allow sideload install to downgrade Swipt\n* Fix fetch crashing in Swiplet interfaces\n* Clean up legacy designs\n* Pause services and the API while the device is unavailable\n* Replace the background audio with the developer service\n* Fix slow detection of unsupported networks\n* Resolve DNS with the system configuration on iOS\n* Detect the foreground app right after connecting\n* Connect touch input before the first tap\n* Send input without checking the lock state\n* Split the CLI commands into one file each\n* Fix the detection of the foreground app\n* Download swiplet updates on demand and show progress\n* Number enumerations with iota\n* Skip unchanged builds in dev install\n* Reformat code\n* Fix the position of the repository loading indicator\n* Fix choosing VPN addresses that do not loop back\n* Generate the CLI's Protobuf code as TypeScript\n* Move the CLI to TypeScript\n* Generate Protobuf code with buf\n* Version releases automatically and publish packages on release\n* Use the stable official swiplets feed in stable builds\n* Replace outdated Developer Disk Images\n* Fix tunnel uploads stalling on large TLS records\n* Fix loopback setup not advancing after the tunnel is found\n* Merge the release workflow into the build workflow\n* Fix publishing when the new draft is not listed yet\n* Reject outdated swiplets\n* Add available() and minimum iOS versions for swiplets\n* Support iOS 17.4\n* Fix calls hanging when their results can't be converted\n* Fix accessibility snapshots failing on infinite frames\n* Refactor the screen API\n* Cancel Vision requests when the call is aborted\n* Accept only file handles as files\n* Track the foreground app without accessibility and close idle accessibility connections\n* Fix setup failing to open Swipt\n* Fix slow device list\n* Fix screen-viewing notification dismissal\n* Add CONTRIBUTING.md\n* Fix leaked accessibility connections\n* Check the API level against the last stable release\n* Improve accessibility reads and taps\n* Add HTTP APIs\n* Restore missing localizations\n* Detect loopback VPNs with IPv6 addresses\n* Add swiplet API levels and an updates sheet\n* Add Tailscale support\n* Improve Cloudflare tunnel setup\n* Preserve error causes\n* Show that cellular data is unsupported in setup\n* Recover automation from dropped device connections\n* Update outdated Developer Disk Images\n* Add basic vphone support\n* Separate the app intents API and match the system dialogs\n* Move graphics to Objective-C in cgo\n* Fix setup failing while Swipt relaunches\n* Share the install flow between sideload and dev\n* Fix missing Developer Disk Image in IPA\n* Share the bundle identifier between sideload and dev builds\n* Preserve the swiplet order in swiplets.json\n* Add sideload setup command\n* Persist the simulated location\n* Add the official swiplet repository\n* Move preferredLocalizations to @swipt/api/localization\n* Remove the expo-localization shim from extensions\n* Add place search to swiplets\n* Add expo-maps to swiplets\n* Fix database change events firing before commit\n* Close the screen feed sooner when idle\n* Fix the swiplet runtime without the dev menu\n* Fix element taps and their timeline events\n* Fix updating Swipt on a locked device\n* Print API URLs after sideloading\n* Cache sideload downloads\n* Re-provision when the signing certificate is revoked\n* Add skills update workflow\n* Build only what changed\n* Localize the CLI\n* Add CLI translations\n* Move documentation to swipt.io\n* Fix sideload masking device errors\n* Clean up documentation content\n* Imprve the pairing guide\n* Fix pairing expiring in the background\n* Fix swipt-server published to GitHub releases\n* Localize the documentation\n* Add initial documentation\n* Add documentation site\n* Open Settings when the developer is not trusted\n* Reuse the ExpoModulesJSI build in the app\n* Improve CI caching and reliability\n* Only list sideloaded devices for update and uninstall\n* Add sideload command\n* Add app icon\n* Update DeveloperDiskImage\n* Add CLI REPL server\n* Format with bun fmt\n* Move simple development commands back to the Makefile\n* Add golangci-lint and fix lint issues\n* Fix the Swipt package versions in new projects\n* Fix the missing installed build check\n* Fix the REPL output format\n* Fix expo-sqlite missing APIs\n* Fix per-iteration let bindings in Swiplet interfaces\n* Fix bad values from Swiplets crashing Swipt\n* Build ExpoModulesCore from source\n* Give Swiplet interfaces the web APIs of extensions\n* Isolate Swiplet interfaces from each other\n* Support import in the REPL\n* Fix crypto.subtle missing algorithms\n* Fix TextDecoder missing legacy encodings\n* Load parts of the runtime on demand\n* Fix web APIs that didn't follow their standards\n* Remove the network APIs\n* Remove expo-file-system\n* Give each Swiplet and the REPL a cache directory\n* Fix native bindings leaking to Swiplets\n* Reduce the memory used by ASCII scripts\n* Choose the install device by name or UDID\n* Rework networking for Swiplets\n* Update frontend dependencies\n* Add SQLite support for Swiplets\n* Fix the CI build\n* Build and install the app with one command\n* Organize the CLI by what each command operates on\n* Make the SDK usable without helper scripts\n* Refactor onboarding UI\n* Add swiplet info, reordering and database tables\n* Hold taps for a millisecond and drop the hold option and the rest after drags\n* Add accessibility.tap, which taps an element once a tap would reach it\n* Retry a launch when the previous process is still exiting\n* Reopen the swiplet behind an error notification and give interfaces reportError\n* Localize the App Shortcuts phrases with strings files\n* Skip screen probes while the region keeps changing and trace recording.find\n* Recognize text at the density its minimum height needs\n* Fix touch moves dropped by the device\n* Share one downscaled frame between screen comparisons\n* Keep the input connection when unlocking an unlocked device\n* Keep the screen geometry while its orientation holds\n* Tell the foreground app from the device's process states\n* Trace screen matching, input and the screen feed\n* Give the REPL a data directory\n* Find matches in screen recordings\n* Localize the app and swiplets\n* Add screen.find\n* Align recording frames with the event clock\n* Recognize text in the device languages by default\n* Use the Remote Desktop mode for the screen feed\n* Cache the lock state for input\n* Replace accessibility locators with find and element actions\n* Add README\n* Report swiplet interface errors and logs\n* Fix the swiplet archive layout\n* Use a standard alert to confirm swiplet deletion\n* Support worklets in swiplet interfaces\n* Rebuild the runtime bundle when shared sources change\n* Apply Metro transforms in swiplet builds\n* Improve CI caching\n* Show swiplet interfaces full screen and snapshot the front app by default\n* Fix the publish check ignoring the CLI\n* Refactor the CLI\n* Import swiplets only as .swiplet files and simplify the swiplet list\n* Merge the Go CLI into the npm CLI\n* Describe sources in package.json\n* Publish packages only when they change\n* Localize repository names\n* Align repository rows with the add row\n* Fix URL fields\n* Add repository icons\n* Put Add Repository first\n* Copy the license when publishing\n* List swiplets relative to the source by default\n* Add swiplet repositories\n* Fix nightly package publishing\n* Add .swiplet files and the npm API packages\n* Restructure swiplet SDK and add shared file system API\n* Fix loopback VPN prompt\n* Move protobuf to internal/proto\n* Add swiplet\n* Separate local and Cloudflare MCP servers\n* Fix setText not registering as an edit in text views\n* Add Cloudflare tunnel for MCP server\n* Replace slog with sing logger\n* Fix workflow file list paths\n* Move workflow editor bar to keyboard accessory\n* Advertise MCP server via Bonjour and show local host name\n* Move automatic unlock to its own page and apply changes live\n* Simplify server start and stop with MCP\n* Init commit",
           "ipaBundleIdentifier": "io.nekohasekai.swipt"
         }
       ],
