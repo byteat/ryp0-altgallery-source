@@ -1,16 +1,16 @@
 {
-  "startedAt": "2026-12-13T06:25:03Z",
+  "startedAt": "2026-12-13T23:46:34Z",
   "finishedAt": null,
   "status": "ok",
   "counts": {
-    "primaryApps": 259,
+    "primaryApps": 260,
     "secondaryApps": 134,
     "matchedApps": 62,
     "importedApps": 72,
-    "totalApps": 331,
+    "totalApps": 332,
     "addedVersions": 58,
     "skippedIdenticalVersions": 5,
-    "totalVersions": 3919,
+    "totalVersions": 3962,
     "conflicts": 152,
     "duplicateBidGroups": 10,
     "duplicateBidEntries": 21,
@@ -19,14 +19,14 @@
     "preservePrimaryVerbatim": true,
     "strictRyP0Fields": true,
     "conflictPolicy": "merge",
-    "sha256": "4c9f8105fb8ff19e010ea9b07a92f1284f84180fc3c50d6fa045f0abccfa7b8e"
+    "sha256": "1d7eff926e7e289bdcef58695c50065c824a0a08198d5f53e6dd56a717c93fcf"
   },
   "sources": {
     "ryp0": {
       "url": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/repo.json",
       "type": "altstore-json",
       "status": "ok",
-      "apps": 259
+      "apps": 260
     },
     "altgallery": {
       "url": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json",
@@ -77,5 +77,5 @@
       "imported": 1
     }
   },
-  "feedSha256": "4c9f8105fb8ff19e010ea9b07a92f1284f84180fc3c50d6fa045f0abccfa7b8e"
+  "feedSha256": "1d7eff926e7e289bdcef58695c50065c824a0a08198d5f53e6dd56a717c93fcf"
 }
