@@ -1,16 +1,16 @@
 {
-  "startedAt": "2026-12-15T11:26:28Z",
+  "startedAt": "2026-12-16T05:56:19Z",
   "finishedAt": null,
   "status": "ok",
   "counts": {
     "primaryApps": 260,
-    "secondaryApps": 137,
+    "secondaryApps": 138,
     "matchedApps": 63,
-    "importedApps": 74,
-    "totalApps": 334,
+    "importedApps": 75,
+    "totalApps": 335,
     "addedVersions": 60,
     "skippedIdenticalVersions": 5,
-    "totalVersions": 4022,
+    "totalVersions": 4036,
     "conflicts": 155,
     "duplicateBidGroups": 10,
     "duplicateBidEntries": 21,
@@ -19,7 +19,7 @@
     "preservePrimaryVerbatim": true,
     "strictRyP0Fields": true,
     "conflictPolicy": "merge",
-    "sha256": "5d3356e372b45a4f8ecbb39df6bc31d094f9612ef23be8143e25674be436fe61"
+    "sha256": "896b18d7c0463d3a97304dad18dd8b23eeb0012a0f3f29a165fc6c679977594f"
   },
   "sources": {
     "ryp0": {
@@ -32,9 +32,9 @@
       "url": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json",
       "type": "altstore-json",
       "status": "ok",
-      "apps": 133,
+      "apps": 134,
       "matched": 62,
-      "imported": 71
+      "imported": 72
     },
     "one": {
       "url": "https://raw.githubusercontent.com/ios151/One-releases/main/altsource.json",
@@ -77,5 +77,5 @@
       "imported": 1
     }
   },
-  "feedSha256": "5d3356e372b45a4f8ecbb39df6bc31d094f9612ef23be8143e25674be436fe61"
+  "feedSha256": "896b18d7c0463d3a97304dad18dd8b23eeb0012a0f3f29a165fc6c679977594f"
 }
