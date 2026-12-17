@@ -32,6 +32,32 @@
       "category": "Ports",
       "versions": [
         {
+          "version": "2.0",
+          "date": "2026-12-17T20:38:00Z",
+          "downloadURL": "https://github.com/nayefss16/LegoMarveliOS/releases/download/2.0/LegoMarvel-iOS.ipa",
+          "upstreamAssetURL": "https://github.com/nayefss16/LegoMarveliOS/releases/download/2.0/LegoMarvel-iOS.ipa",
+          "size": 42123837,
+          "sha256": "8ffbe03a3f52088a178d5519972ff4407f297acb6bd83ee23263ad6641cb80b5",
+          "ipaBundleIdentifier": "org.legomarvelrecomp.ios",
+          "sourceAssetName": "LegoMarvel-iOS.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "1",
+          "sourceAppName": "LEGO Marvel"
+        },
+        {
+          "version": "1.0.1",
+          "date": "2026-12-17T19:04:40Z",
+          "downloadURL": "https://github.com/nayefss16/LegoMarveliOS/releases/download/1.0.1/LegoMarvel-iOS.ipa",
+          "upstreamAssetURL": "https://github.com/nayefss16/LegoMarveliOS/releases/download/1.0.1/LegoMarvel-iOS.ipa",
+          "size": 42104469,
+          "sha256": "c63fadbdacdf58096a82f70ff2a49cae153cf53278f1cd0ad0ce4968509bb438",
+          "ipaBundleIdentifier": "org.legomarvelrecomp.ios",
+          "sourceAssetName": "LegoMarvel-iOS.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "1",
+          "sourceAppName": "LEGO Marvel"
+        },
+        {
           "version": "0.1.0",
           "date": "2026-12-17T17:19:57Z",
           "downloadURL": "https://github.com/nayefss16/LegoMarveliOS/releases/download/v1.0.0/LegoMarvel-iOS.ipa",
@@ -51,9 +77,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/nayefss16/LegoMarveliOS/releases/download/v1.0.0/LegoMarvel-iOS.ipa",
-        "checkedAt": "2026-12-17T18:22:02Z",
-        "message": "Imported from verified upstream source"
+        "checkedAt": "2026-12-17T20:42:57Z",
+        "checkedDownloadURL": "https://github.com/nayefss16/LegoMarveliOS/releases/download/2.0/LegoMarvel-iOS.ipa",
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
@@ -69,6 +95,16 @@
         "configId": "project-85b0ba527adbb24e0e960c99552bc921",
         "sourceURL": "https://github.com/nayefss16/LegoMarveliOS",
         "workflowPath": ".github/workflows/update-app-project-85b0ba527adbb24e0e960c99552bc921.yml"
+      },
+      "bundleIdentifiers": [
+        "org.legomarvelrecomp.ios"
+      ],
+      "backup": {
+        "version": "2.0",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-656459e742936519af5632e0-8ffbe03a3f52088a178d5519972ff4407f297acb6bd83ee23263ad6641cb80b5.ipa",
+        "sha256": "8ffbe03a3f52088a178d5519972ff4407f297acb6bd83ee23263ad6641cb80b5",
+        "size": 42123837,
+        "week": "2026-12-18"
       }
     },
     {
@@ -139,6 +175,13 @@
         "configId": "project-39a9e22d0924f544ba21882ce57f21cf",
         "sourceURL": "https://github.com/copymuse/iReloc",
         "workflowPath": ".github/workflows/update-app-project-39a9e22d0924f544ba21882ce57f21cf.yml"
+      },
+      "backup": {
+        "version": "1.1.0",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-4faaee9f20a8d122f68963ff-4e2f6de6094b714fdfedfa8fe96e727113119e69827262a8657aa75ea6bff8b3.ipa",
+        "sha256": "4e2f6de6094b714fdfedfa8fe96e727113119e69827262a8657aa75ea6bff8b3",
+        "size": 6845016,
+        "week": "2026-12-18"
       }
     },
     {
@@ -216,7 +259,14 @@
       ],
       "bundleIdentifiers": [
         "app.harbor.ios"
-      ]
+      ],
+      "backup": {
+        "version": "harbor6.0",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-e5eda2959fe8bcffd88653f5-b1c0ea3db1e45cecd451aa7f163c475609fe7e7261b615401cdc51b2acda0e28.ipa",
+        "sha256": "b1c0ea3db1e45cecd451aa7f163c475609fe7e7261b615401cdc51b2acda0e28",
+        "size": 171951029,
+        "week": "2026-12-18"
+      }
     },
     {
       "appType": "Daily Update",
@@ -295,7 +345,14 @@
       ],
       "bundleIdentifiers": [
         "com.henge.app"
-      ]
+      ],
+      "backup": {
+        "version": "v0.0.3-nightly",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-0a1d26ec85657a38ef42dd87-9a9bd120f6e8a6be30957869053125c8d234766957553b0c95051b7acc92870c.ipa",
+        "sha256": "9a9bd120f6e8a6be30957869053125c8d234766957553b0c95051b7acc92870c",
+        "size": 17082329,
+        "week": "2026-12-18"
+      }
     },
     {
       "appType": "Daily Update",
@@ -400,7 +457,14 @@
           "upstreamAssetURL": "https://github.com/ahalotaibi/KeyReach-Releases/releases/download/v1.0.1/KeyReach-1.0.1-unsigned.ipa",
           "version": "1.0.1"
         }
-      ]
+      ],
+      "backup": {
+        "version": "v1.0.5",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-aad6b61f2f083d1023b54fcb-75bbe3dc7d99e107464ffda77d6b3a4070b637e413fe5e4946e4ee0e124e76e7.ipa",
+        "sha256": "75bbe3dc7d99e107464ffda77d6b3a4070b637e413fe5e4946e4ee0e124e76e7",
+        "size": 2795381,
+        "week": "2026-12-18"
+      }
     },
     {
       "appType": "Daily Update",
@@ -450,7 +514,14 @@
           "upstreamAssetURL": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.8.0/SimpMusic-2.8.0-d210293-unsigned.ipa",
           "version": "2.8.0"
         }
-      ]
+      ],
+      "backup": {
+        "version": "2.8.0",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-c1586908990da989a476726d-febd13a14e62648188767b30246319f07a8352ecc65c1e9cb3bbdd14ad82931c.ipa",
+        "sha256": "febd13a14e62648188767b30246319f07a8352ecc65c1e9cb3bbdd14ad82931c",
+        "size": 33894555,
+        "week": "2026-12-18"
+      }
     },
     {
       "appType": "Daily Update",
@@ -564,7 +635,14 @@
           "localizedDescription": "> [!WARNING]\n> No game, firmware or key is included or downloaded. Use iBuilder only with games you own and the `prod.keys` dumped from your own console. Not affiliated with Nintendo or Apple.\n\n**New**\n- **HDR on by default**: every game uses HDR on a screen that has it. You can turn it off for each game, and a game where you had already turned it off stays that way.\n- **iPad, the whole screen**: choose how the picture fits (fitted, filled or stretched), and a wide format that follows the shape of your screen.\n- **Updates and DLC on a NAS are found more often**: also when the file carries the id of the game itself, or an id without its first 0. They show as soon as the game is imported, without a refresh.\n\n**Fixed**\n- **Large games that stopped at their second launch**: after a first run, the app could wrongly limit a large game to 1 GB of address space, and the game then crashed at startup. Seen with Pokémon Violet on iOS 27. The app no longer does this, and removes the limit it had set by mistake.\n- **Build queue and resume**: many fixes for paused, resumed and deleted builds.\n- **Certificate import**: an invalid certificate is refused with a clear message.\n- Many fixes in export, NSZ and NAS reading, shader reading, and 32-bit games (still experimental).\n- Build buttons stay level on iPad.\n\n**Do I have to rebuild my games?**\n- **From 0.2.3 or 0.2.4**: no, a game already built should still start with the engine it was built with. Rebuild it to get HDR and the new iPad picture options. The shader chain is the same (`802d58183c87`).\n- **Games exported as their own app**: export and install them again to get the fixes. They carry their own copy of the code.\n- **From 0.2.2 or older**: yes, once. Saves are kept.\n\nInstall it **over the current app, without deleting it**: deleting the app would also erase your games and saves.\n\n**Known limits**\n- This build was opened in the simulator, also with the memory limit of an iPhone's main thread. It was not confirmed on a physical iPhone or iPad before publishing: HDR on a real screen, the iPad options in landscape and the Pokémon Violet fix still need that check.\n- NAS detection was tested on file names, not against a real NAS. An update whose file name has no game id at all is still not linked to its game.\n- This IPA was built on the maintainer's Mac (Xcode 27): the GitHub build job does not compile the app with the runner's Xcode 26.6 yet.\n\nAll the changes: #54.\n\n**Install**: SideStore source `https://raw.githubusercontent.com/Absenti/iBuilder/main/apps.json`, or the `.ipa` below. Bundle id `dev.ibuilder.app`, iOS 26+, A14 chip or newer (iPhone 12 or later). Assets: the `.ipa` and its `.sha256`.",
           "ipaBundleIdentifier": "dev.ibuilder.app"
         }
-      ]
+      ],
+      "backup": {
+        "version": "v0.2.5",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-901dfa0742510f1d5ad4e476-8ab133a155b3852aa31a59f663a15965028da1c5c7fcfc2b776f4dce12f8f367.ipa",
+        "sha256": "8ab133a155b3852aa31a59f663a15965028da1c5c7fcfc2b776f4dce12f8f367",
+        "size": 112600837,
+        "week": "2026-12-18"
+      }
     },
     {
       "appType": "Daily Update",
@@ -596,13 +674,26 @@
       "name": "alink-apps-plus",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.6-build255/ALink-Apps-Plus-1.2.6-build255.ipa",
-        "checkedAt": "2026-12-17T15:52:08Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-17T21:50:18Z",
+        "checkedDownloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.7-build271/ALink-Apps-Plus-1.2.7-build271.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: pcgger/alink-apps-plus.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.2.7-build271",
+          "date": "2026-12-17T21:42:37Z",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.7-build271/ALink-Apps-Plus-1.2.7-build271.ipa",
+          "upstreamAssetURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.7-build271/ALink-Apps-Plus-1.2.7-build271.ipa",
+          "size": 529361178,
+          "sha256": "83957eccc26083c90db2aac306190c7b30c7fee4ac4f6f110ba908257c80ac3f",
+          "ipaBundleIdentifier": "com.pcgger.alink.apps.plus",
+          "sourceAssetName": "ALink-Apps-Plus-1.2.7-build271.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "271",
+          "sourceAppName": "ALink Apps+"
+        },
         {
           "version": "v1.2.6-build255",
           "date": "2026-12-16T17:53:39Z",
@@ -721,7 +812,14 @@
           "upstreamAssetURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.2.0-build246/ALink-Apps-Plus-1.2.0-build246.ipa",
           "version": "1.2.0"
         }
-      ]
+      ],
+      "backup": {
+        "version": "v1.2.6-build255",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-62f44a1b1814e90e59adcb73-0aea74390eaf87bd851e94779df102d183307ac1a0fb86ac81c249a7c1ab3774.ipa",
+        "sha256": "0aea74390eaf87bd851e94779df102d183307ac1a0fb86ac81c249a7c1ab3774",
+        "size": 582445094,
+        "week": "2026-12-18"
+      }
     },
     {
       "appType": "Daily Update",
@@ -729,7 +827,7 @@
         "historySyncPending": false,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-c3280a565e64904b82daa079694428b3",
-        "sourceURL": "https://github.com/iamgasgass/iLoaderX/actions/runs/50113087950",
+        "sourceURL": "https://github.com/iamgasgass/iLoaderX/actions/runs/50166343159",
         "workflowPath": ".github/workflows/update-app-project-c3280a565e64904b82daa079694428b3.yml"
       },
       "bundleIdentifier": "com.iamgasgass.iloaderx",
@@ -753,13 +851,69 @@
       "name": "iLoaderX",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-f81f4417f14e087ab4441c63c6ab6b179d7494ee-1b3be4f3c2ed.tipa",
-        "checkedAt": "2026-12-17T18:00:32Z",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-736d81115d7b0c5e50ec3714375e535a90ce0bcd-6518554b5b1b.ipa",
+        "checkedAt": "2026-12-17T22:15:51Z",
         "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "736d81115d7b0c5e50ec3714375e535a90ce0bcd",
+          "date": "2026-12-17T21:51:55Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-736d81115d7b0c5e50ec3714375e535a90ce0bcd-6518554b5b1b.ipa",
+          "size": 20670469,
+          "sha256": "6518554b5b1bb9484acaa0389ea98fc94da91a86b9c4f4c1ea73079063153f7e",
+          "upstreamAssetURL": "https://api.github.com/repos/iamgasgass/iLoaderX/actions/artifacts/17168669767/zip",
+          "sourceAssetName": "iLoaderX.ipa",
+          "sourceArchiveEntry": "iLoaderX.ipa",
+          "sourceAppName": "iLoader X",
+          "ipaBundleIdentifier": "com.iamgasgass.iloaderx",
+          "releaseChannel": "actions",
+          "buildVersion": "65"
+        },
+        {
+          "version": "736d81115d7b0c5e50ec3714375e535a90ce0bcd",
+          "date": "2026-12-17T21:51:55Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-736d81115d7b0c5e50ec3714375e535a90ce0bcd-db1573926567.tipa",
+          "size": 20755712,
+          "sha256": "db1573926567a6358d05c0a2b9993b1d0abf6345fad5661a05cff3102e8afd4f",
+          "upstreamAssetURL": "https://api.github.com/repos/iamgasgass/iLoaderX/actions/artifacts/17168669767/zip",
+          "sourceAssetName": "iLoaderX.tipa",
+          "sourceArchiveEntry": "iLoaderX.tipa",
+          "sourceAppName": "iLoader X",
+          "ipaBundleIdentifier": "com.iamgasgass.iloaderx",
+          "releaseChannel": "actions",
+          "buildVersion": "65"
+        },
+        {
+          "version": "6b843eea0cc9d3b2c55c6d1fb172dd40301943ae",
+          "date": "2026-12-17T19:33:17Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-6b843eea0cc9d3b2c55c6d1fb172dd40301943ae-4e270fb4fb6a.tipa",
+          "size": 20763060,
+          "sha256": "4e270fb4fb6a89227b0ec6e6e43fa78aeee5b126532c5ee144eb4b6effac02b2",
+          "upstreamAssetURL": "https://api.github.com/repos/iamgasgass/iLoaderX/actions/artifacts/17156201255/zip",
+          "sourceAssetName": "iLoaderX.tipa",
+          "sourceArchiveEntry": "iLoaderX.tipa",
+          "sourceAppName": "iLoader X",
+          "ipaBundleIdentifier": "com.iamgasgass.iloaderx",
+          "releaseChannel": "actions",
+          "buildVersion": "64"
+        },
+        {
+          "version": "6b843eea0cc9d3b2c55c6d1fb172dd40301943ae",
+          "date": "2026-12-17T19:33:17Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-6b843eea0cc9d3b2c55c6d1fb172dd40301943ae-472feb633238.ipa",
+          "size": 20677501,
+          "sha256": "472feb633238302b0ba3a7d27f1cf43e891119e6c6addf51c7fa4094c90b78cc",
+          "upstreamAssetURL": "https://api.github.com/repos/iamgasgass/iLoaderX/actions/artifacts/17156201255/zip",
+          "sourceAssetName": "iLoaderX.ipa",
+          "sourceArchiveEntry": "iLoaderX.ipa",
+          "sourceAppName": "iLoader X",
+          "ipaBundleIdentifier": "com.iamgasgass.iloaderx",
+          "releaseChannel": "actions",
+          "buildVersion": "64"
+        },
         {
           "version": "f81f4417f14e087ab4441c63c6ab6b179d7494ee",
           "date": "2026-12-17T17:23:28Z",
@@ -897,7 +1051,14 @@
           "upstreamAssetURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.0/iLoaderX.ipa",
           "version": "1.7.0"
         }
-      ]
+      ],
+      "backup": {
+        "version": "6b843eea0cc9d3b2c55c6d1fb172dd40301943ae",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-d76ec1198a907945265f9552-4e270fb4fb6a89227b0ec6e6e43fa78aeee5b126532c5ee144eb4b6effac02b2.ipa",
+        "sha256": "4e270fb4fb6a89227b0ec6e6e43fa78aeee5b126532c5ee144eb4b6effac02b2",
+        "size": 20763060,
+        "week": "2026-12-18"
+      }
     },
     {
       "appType": "Daily Update",
@@ -947,7 +1108,14 @@
           "upstreamAssetURL": "https://github.com/DevZer0D4Y/JoJoASBR-iOS/releases/download/v1.0/JoJoASBR-iOS.ipa",
           "version": "2.3.3"
         }
-      ]
+      ],
+      "backup": {
+        "version": "2.3.3",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-db5148c33cd8267e36fbe77e-5f358b9eb749b5a49dbbcc8a8e52479c0d639aa2fc67994f2e992188649df7f5.ipa",
+        "sha256": "5f358b9eb749b5a49dbbcc8a8e52479c0d639aa2fc67994f2e992188649df7f5",
+        "size": 65859652,
+        "week": "2026-12-18"
+      }
     },
     {
       "appType": "Daily Update",
@@ -997,7 +1165,14 @@
           "upstreamAssetURL": "https://github.com/Amar-D3V/Ounce/releases/download/v0.3-alpha/Ounce-v0.3.ipa",
           "version": "0.3"
         }
-      ]
+      ],
+      "backup": {
+        "version": "0.3",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-a7a9b52cbac7bac6d57a3888-831d5b5e936c151197cc76ed3bd466a699f280370ebd5cc2df929349f3466a4c.ipa",
+        "sha256": "831d5b5e936c151197cc76ed3bd466a699f280370ebd5cc2df929349f3466a4c",
+        "size": 186721922,
+        "week": "2026-12-18"
+      }
     },
     {
       "appType": "Daily Update",
@@ -1047,7 +1222,14 @@
           "upstreamAssetURL": "https://github.com/DevZer0D4Y/Berserk-iOS/releases/download/v1.0.0/Berserk-iOS-1.0.0.ipa",
           "version": "1.0.0"
         }
-      ]
+      ],
+      "backup": {
+        "version": "1.0.0",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-6cec8a0e72ba74e317c4dbf3-f7d19385ce833b7e5bcd60aebfbc5f85e248b7477420d21cb176d599776a4a00.ipa",
+        "sha256": "f7d19385ce833b7e5bcd60aebfbc5f85e248b7477420d21cb176d599776a4a00",
+        "size": 22557049,
+        "week": "2026-12-18"
+      }
     },
     {
       "appType": "Daily Update",
@@ -1097,7 +1279,14 @@
           "upstreamAssetURL": "https://github.com/DevZer0D4Y/Halo3-iOS/releases/download/ios-v0.1.0/Halo3.ipa",
           "version": "0.1.0"
         }
-      ]
+      ],
+      "backup": {
+        "version": "0.1.0",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-9b9eb40c6562778a6d0460c1-e0bce37f5c155feb815b3bf258608065769b3c78cb5a20cd17f0383d2b7b3b0b.ipa",
+        "sha256": "e0bce37f5c155feb815b3bf258608065769b3c78cb5a20cd17f0383d2b7b3b0b",
+        "size": 15250976,
+        "week": "2026-12-18"
+      }
     },
     {
       "appType": "Daily Update",
@@ -1147,7 +1336,14 @@
           "upstreamAssetURL": "https://github.com/DevZer0D4Y/MCXONE-iOS/releases/download/v0.1/MCXONE.ipa",
           "version": "0.1"
         }
-      ]
+      ],
+      "backup": {
+        "version": "0.1",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-29db84a4fec5b43db0182e9d-ac71990b12700fb090716cf3e33766b58fd8ffa1f6af806372bd473d37f38fa0.ipa",
+        "sha256": "ac71990b12700fb090716cf3e33766b58fd8ffa1f6af806372bd473d37f38fa0",
+        "size": 34867894,
+        "week": "2026-12-18"
+      }
     },
     {
       "appType": "Daily Update",
@@ -1197,7 +1393,14 @@
           "upstreamAssetURL": "https://github.com/DevZer0D4Y/inFAMOUS2-iOS/releases/download/v0.1.0/inFAMOUS2-iOS.ipa",
           "version": "0.1.0"
         }
-      ]
+      ],
+      "backup": {
+        "version": "0.1.0",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-fb5410db6b0555572ea78f8f-60b55d5eb54ed28f744c14d8029f64e1d6940ecefefbe26e8775c00bb9b122f9.ipa",
+        "sha256": "60b55d5eb54ed28f744c14d8029f64e1d6940ecefefbe26e8775c00bb9b122f9",
+        "size": 32796293,
+        "week": "2026-12-18"
+      }
     },
     {
       "appType": "Daily Update",
@@ -1209,11 +1412,11 @@
         "workflowPath": ".github/workflows/update-app-project-45dde411c4bc5c6d83201b13500ff8ab.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-98084e85a48c69d1d1f84d96-2634b83249f8edc06e6b0c2768842851853934b7484c2cb4056ce523d1a10ab4.ipa",
-        "sha256": "2634b83249f8edc06e6b0c2768842851853934b7484c2cb4056ce523d1a10ab4",
-        "size": 54059742,
-        "version": "0.1",
-        "week": "2026-12-11"
+        "version": "v0.2",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-98084e85a48c69d1d1f84d96-76b09261c2c762fe25d205cf63e00eb260e8089a0b376503130e5b63f075c506.ipa",
+        "sha256": "76b09261c2c762fe25d205cf63e00eb260e8089a0b376503130e5b63f075c506",
+        "size": 54400455,
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "dev.fnvshim.game",
       "catalogID": "project-45dde411c4bc5c6d83201b13500ff8ab",
@@ -1282,11 +1485,11 @@
         "workflowPath": ".github/workflows/update-app-project-00a5904b3df4a2a8596065f1f2a8f11f.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-7bef8f2cf4ae238661f2db6d-702a0fb7d488d0b33b68e5148c5f1a59fcca2075654755354de1c870b3fe24e6.ipa",
-        "sha256": "702a0fb7d488d0b33b68e5148c5f1a59fcca2075654755354de1c870b3fe24e6",
-        "size": 5438806,
-        "version": "1.0.6",
-        "week": "2026-12-11"
+        "version": "v1.0.7",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-7bef8f2cf4ae238661f2db6d-4bfd8aaf7e13da807623829cd3dec2fdf46e181278c48c87b6530278d3f9ad6b.ipa",
+        "sha256": "4bfd8aaf7e13da807623829cd3dec2fdf46e181278c48c87b6530278d3f9ad6b",
+        "size": 5439450,
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.github.infifunk.SAVEFORGE",
       "catalogID": "project-00a5904b3df4a2a8596065f1f2a8f11f",
@@ -1356,11 +1559,11 @@
         "workflowPath": ".github/workflows/update-app-project-adec8a11877e19d0780d314883319771.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-37a98f6b461230c63ae448a8-969561d283e87f29c38c63322728688d60b574508ca67271f2a7a1348e4176bb.ipa",
-        "sha256": "969561d283e87f29c38c63322728688d60b574508ca67271f2a7a1348e4176bb",
-        "size": 6416438,
-        "version": "v1.3.1",
-        "week": "2026-12-11"
+        "version": "v1.3.6",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-37a98f6b461230c63ae448a8-454313c79addb7a8236c3734863b10a402e1148301c8ba05d42e8b2ca2d38fd1.ipa",
+        "sha256": "454313c79addb7a8236c3734863b10a402e1148301c8ba05d42e8b2ca2d38fd1",
+        "size": 6921220,
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "org.ipawatch.app",
       "bundleIdentifiers": [
@@ -1507,11 +1710,11 @@
         "workflowPath": ".github/workflows/update-app-project-6dc275c0e08d99c1b7cb90c058d53b67.yml"
       },
       "backup": {
+        "version": "2.5.7",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-760278624732fc28da4f9ed1-f1c53933f5421548d6b653b8745638e7426b565859b14c83bb2d5ce68ac473a1.ipa",
         "sha256": "f1c53933f5421548d6b653b8745638e7426b565859b14c83bb2d5ce68ac473a1",
         "size": 13088465,
-        "version": "2.5.7",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.tiki.TikiDownload",
       "catalogID": "project-6dc275c0e08d99c1b7cb90c058d53b67",
@@ -1564,11 +1767,11 @@
         "workflowPath": ".github/workflows/update-app-project-7cfd5432fa3f538562ddcede981120c6.yml"
       },
       "backup": {
+        "version": "1.5",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-2a87cf420046d3dfe0b7defe-c39f563e7c1c4bd83a45ad76584890ab1bc7f1e92ff4b7d86a2f370f6521486e.ipa",
         "sha256": "c39f563e7c1c4bd83a45ad76584890ab1bc7f1e92ff4b7d86a2f370f6521486e",
         "size": 5930058,
-        "version": "1.5",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.kc.ibuhs.ubuntuios",
       "catalogID": "project-7cfd5432fa3f538562ddcede981120c6",
@@ -1620,11 +1823,11 @@
         "workflowPath": ".github/workflows/update-app-app-65667c55da934e8aaa2965daa6b7b7fa.yml"
       },
       "backup": {
+        "version": "1.0.8",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-4103637e77f244dc80461fc2-44186817c66b8d6be18530ca47107408337f0c3c60ffa6d6e7d7c435272ac3c6.ipa",
         "sha256": "44186817c66b8d6be18530ca47107408337f0c3c60ffa6d6e7d7c435272ac3c6",
         "size": 7081576,
-        "version": "1.0.8",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "catalogID": "app-65667c55da934e8aaa2965daa6b7b7fa",
@@ -1694,11 +1897,11 @@
         "workflowPath": ".github/workflows/update-app-app-b44308ad7b1345fc8e3ca661834e5d25.yml"
       },
       "backup": {
+        "version": "1.6.6",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-88907f19f74827c524b82a24-8b8dda2a2c1fd337f14cc5b73e35cd130b8168be4e2523559d96de09456bb10c.ipa",
         "sha256": "8b8dda2a2c1fd337f14cc5b73e35cd130b8168be4e2523559d96de09456bb10c",
         "size": 8761833,
-        "version": "1.6.6",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.beans.app",
       "catalogID": "app-b44308ad7b1345fc8e3ca661834e5d25",
@@ -1821,11 +2024,11 @@
         "workflowPath": ".github/workflows/update-app-project-1c7d60ae103aa817cd51557a684bee28.yml"
       },
       "backup": {
+        "version": "v1.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-be78c1562ed62120ac657f1d-a97094d6b45cdfd8dcbba27e97afe10fc1c208cab051ce18ebca698869f6b15e.ipa",
         "sha256": "a97094d6b45cdfd8dcbba27e97afe10fc1c208cab051ce18ebca698869f6b15e",
         "size": 1462076,
-        "version": "v1.0",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.iosdm.downloader",
       "bundleIdentifiers": [
@@ -1894,11 +2097,11 @@
         "workflowPath": ".github/workflows/update-app-project-6cfa4c0ae9c4455632f727090d953f33.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-132515267986bb525cf9ca08-3b2c6044bde648d14bd46c70ed5b4be255a322e7c78b25430cb9096daa7237a8.ipa",
-        "sha256": "3b2c6044bde648d14bd46c70ed5b4be255a322e7c78b25430cb9096daa7237a8",
-        "size": 1501595,
-        "version": "v7.2",
-        "week": "2026-12-11"
+        "version": "v8.0",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-132515267986bb525cf9ca08-6f2fae4c7149025751ffb9db7c33a3bdbf30fe2bb99afb2699d523d118a2b9f6.ipa",
+        "sha256": "6f2fae4c7149025751ffb9db7c33a3bdbf30fe2bb99afb2699d523d118a2b9f6",
+        "size": 1502380,
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.broguece.ios-zh",
       "bundleIdentifiers": [
@@ -1980,11 +2183,11 @@
         "workflowPath": ".github/workflows/update-app-project-85bc460350593d1dfbe37cb9b46998eb.yml"
       },
       "backup": {
+        "version": "1.2.2",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-79f64ad9e911f39cb4a806e1-80dd29fe4222b03b060c2a11ce0448654f3d904b167040598c1b34ae6ff7603c.ipa",
         "sha256": "80dd29fe4222b03b060c2a11ce0448654f3d904b167040598c1b34ae6ff7603c",
         "size": 32596138,
-        "version": "1.2.2",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "app.stremioorigin.ios",
       "catalogID": "project-85bc460350593d1dfbe37cb9b46998eb",
@@ -2036,11 +2239,11 @@
         "workflowPath": ".github/workflows/update-app-app-9e66d5e3c9354c4ea224ff7e8648baa0.yml"
       },
       "backup": {
+        "version": "1.3.0-3",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-f68d51ea630eed908ad3efd1-630ab14af707331e81275194d663abe847b8032c3fc362fa649143d9798784e5.ipa",
         "sha256": "630ab14af707331e81275194d663abe847b8032c3fc362fa649143d9798784e5",
         "size": 8144665,
-        "version": "1.3.0-3",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.marcuszhou.NineAnimator",
       "catalogID": "app-9e66d5e3c9354c4ea224ff7e8648baa0",
@@ -2100,11 +2303,11 @@
         "workflowPath": ".github/workflows/update-app-project-7ae20af5da8432899649ee217eff918c.yml"
       },
       "backup": {
+        "version": "v1.1.4",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-d50582e4a08ffcab1e427fde-36c5b722c5e0c1edbcfaeb29953fdb35fa3d78875816163abc019fe128e692cb.ipa",
         "sha256": "36c5b722c5e0c1edbcfaeb29953fdb35fa3d78875816163abc019fe128e692cb",
         "size": 55629460,
-        "version": "v1.1.4",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "dev.horizon.pocketedition",
       "bundleIdentifiers": [
@@ -2304,11 +2507,11 @@
         "workflowPath": ".github/workflows/update-app-project-9452be9542b601f10cb20703c887b1e7.yml"
       },
       "backup": {
+        "version": "0e405cbffda16b5d176ee51b2f626d503b219d82",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-2e522f6907e08534e8190fd6-d324455a74361f2a7d05adf97c4e198b8b87fb113a55e850ce2095e726b2ef3d.ipa",
         "sha256": "d324455a74361f2a7d05adf97c4e198b8b87fb113a55e850ce2095e726b2ef3d",
         "size": 32804596,
-        "version": "0e405cbffda16b5d176ee51b2f626d503b219d82",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.chrissotraidis.openttdpad",
       "bundleIdentifiers": [
@@ -2391,11 +2594,11 @@
         "workflowPath": ".github/workflows/update-app-project-6c0ce3bc80494221a3621d235febb44c.yml"
       },
       "backup": {
+        "version": "v0.1.1",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-76ffb81e14af8eb61d842900-27a2ea69ada90d2e5d154fa4eae393d2e9986f44e65b229733fdd7e00b66b1e1.ipa",
         "sha256": "27a2ea69ada90d2e5d154fa4eae393d2e9986f44e65b229733fdd7e00b66b1e1",
         "size": 47353169,
-        "version": "v0.1.1",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.chrissotraidis.etpad",
       "bundleIdentifiers": [
@@ -2464,11 +2667,11 @@
         "workflowPath": ".github/workflows/update-app-project-2e39df89f97a2f6b3ceef070e3cd2d8f.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-61c97bfa2154f0fd85f1e6a7-e5134adb3d3cefb85b133a266da7f4d7ccf8e19dabce1b64a59a7d396a1bcaa9.ipa",
-        "sha256": "e5134adb3d3cefb85b133a266da7f4d7ccf8e19dabce1b64a59a7d396a1bcaa9",
-        "size": 1106349,
-        "version": "v0.6.15",
-        "week": "2026-12-11"
+        "version": "v0.6.17",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-61c97bfa2154f0fd85f1e6a7-df72b87aa2d3e17e12e799cb25d923a60b92825947c2075558ab5ffcecc25f00.ipa",
+        "sha256": "df72b87aa2d3e17e12e799cb25d923a60b92825947c2075558ab5ffcecc25f00",
+        "size": 1137548,
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.chrissotraidis.padmintlibrary",
       "bundleIdentifiers": [
@@ -2615,11 +2818,11 @@
         "workflowPath": ".github/workflows/update-app-project-636e230c817980083e7fe0b07e93fb05.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-d4f8f3e76a46e44109898471-85accee38e065dab4e78ae969665ae774ee1475b4f623c003b1a10ea7c9082bb.ipa",
-        "sha256": "85accee38e065dab4e78ae969665ae774ee1475b4f623c003b1a10ea7c9082bb",
-        "size": 11600073,
-        "version": "NusaNX-0.3.1",
-        "week": "2026-12-11"
+        "version": "NusaNX-0.4",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-d4f8f3e76a46e44109898471-ce431fefe99f7510782cba56c26f7f2ed176804e20cad7847e0c297e259ce8b8.ipa",
+        "sha256": "ce431fefe99f7510782cba56c26f7f2ed176804e20cad7847e0c297e259ce8b8",
+        "size": 12293158,
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.nusanx.studio",
       "bundleIdentifiers": [
@@ -2723,11 +2926,11 @@
         "workflowPath": ".github/workflows/update-app-project-b781558809afdd11e35bee268dbd3d9d.yml"
       },
       "backup": {
+        "version": "c1c1ff79ab282ae74964238f8dc7dfdf579fe8d7",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-fca39745999a8279bd76f6e2-d9f7da6142a564971e2faf085acb12ddc9f8f6e3bc481efbc9fb43be8801a24f.ipa",
         "sha256": "d9f7da6142a564971e2faf085acb12ddc9f8f6e3bc481efbc9fb43be8801a24f",
         "size": 12495850,
-        "version": "c1c1ff79ab282ae74964238f8dc7dfdf579fe8d7",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "org.jmillz269.neroli",
       "bundleIdentifiers": [
@@ -3114,11 +3317,11 @@
         "workflowPath": ".github/workflows/update-app-app-488ca4dd8f8447869b7d23549aca0ca2.yml"
       },
       "backup": {
+        "version": "12.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-3f1cbc3393f42906ef7e78a8-3f54890e077093ecf2321a4a9a70886959afd61d1bd9eff098cd1e4b58a519c2.ipa",
         "sha256": "3f54890e077093ecf2321a4a9a70886959afd61d1bd9eff098cd1e4b58a519c2",
         "size": 136873801,
-        "version": "12.0",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.lemon.lvoverseas",
       "catalogID": "app-488ca4dd8f8447869b7d23549aca0ca2",
@@ -3165,11 +3368,11 @@
         "workflowPath": ".github/workflows/update-app-project-823b4411514b057c4884578cb1cbd917.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-4fe09c01aff48ddb25323aed-c5dbe460852767aa62a228da3f39a04d50cabef6289044a1136fc2ffda7dc859.ipa",
-        "sha256": "c5dbe460852767aa62a228da3f39a04d50cabef6289044a1136fc2ffda7dc859",
-        "size": 68125948,
-        "version": "3.1.1",
-        "week": "2026-12-11"
+        "version": "3.2.1",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-4fe09c01aff48ddb25323aed-145b2739a81dede01af87117ad2a074f96983395b7a8431addae7792d445d2bc.ipa",
+        "sha256": "145b2739a81dede01af87117ad2a074f96983395b7a8431addae7792d445d2bc",
+        "size": 75207197,
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.pxx917144686.App",
       "bundleIdentifiers": [
@@ -3842,11 +4045,11 @@
         "workflowPath": ".github/workflows/update-app-project-991b364976db4cfc60b3969d47ac9ef6.yml"
       },
       "backup": {
+        "version": "2.3.1",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-0804d6ccd45f17fb95dcc03a-e87e73c9383cf70aad976275cb47fe9cd1eec8e701f2b91e73397e172eaa5790.ipa",
         "sha256": "e87e73c9383cf70aad976275cb47fe9cd1eec8e701f2b91e73397e172eaa5790",
         "size": 7261456,
-        "version": "2.3.1",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "me.ssus.gestaltedit",
       "catalogID": "project-991b364976db4cfc60b3969d47ac9ef6",
@@ -3899,11 +4102,11 @@
         "workflowPath": ".github/workflows/update-app-project-b6e24ffa0df6ba5373f788b0e2e2ac87.yml"
       },
       "backup": {
+        "version": "v0.5.4",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-b879b5919632e11c38e1378a-4f91dd7d4ae2fd3cabd5d086bdf4c76423da3514cbf163267fd0f8111aa26bae.ipa",
         "sha256": "4f91dd7d4ae2fd3cabd5d086bdf4c76423da3514cbf163267fd0f8111aa26bae",
         "size": 15884030,
-        "version": "v0.5.4",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "app.vesper",
       "bundleIdentifiers": [
@@ -3972,11 +4175,11 @@
         "workflowPath": ".github/workflows/update-app-project-47ca9a6fc1ab0906ced6630d697b72fb.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-682bf0efba01d78533b86d6b-a254306109b09bcf4d3ba4de80592f7a89b3932e7484f41f570c4a81913141d1.ipa",
-        "sha256": "a254306109b09bcf4d3ba4de80592f7a89b3932e7484f41f570c4a81913141d1",
-        "size": 6685919,
-        "version": "1.12.0",
-        "week": "2026-12-11"
+        "version": "1.13.0",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-682bf0efba01d78533b86d6b-ebad9ba6260dd435131e98e17e986ade937e5f9e4b75c769e8e843d013529e23.ipa",
+        "sha256": "ebad9ba6260dd435131e98e17e986ade937e5f9e4b75c769e8e843d013529e23",
+        "size": 6760457,
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.verback.YTLite",
       "catalogID": "project-47ca9a6fc1ab0906ced6630d697b72fb",
@@ -4031,12 +4234,12 @@
           "version": "1.12.0"
         },
         {
-          "version": "1.12.0",
-          "date": "2026-09-10T02:02:27Z",
-          "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.12.0/Opaline_1.12.0.ipa",
-          "size": 6685919,
+          "version": "1.13.0",
+          "date": "2026-12-17T15:44:58Z",
+          "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.13.0/Opaline_1.13.0.ipa",
+          "size": 6760457,
           "releaseChannel": "release",
-          "localizedDescription": "**New**\n\n- Hold anywhere on the video to seek ([#116](https://github.com/verback2308/Opaline/issues/116)). Press and hold on the picture, then drag sideways. The seek bar follows your finger and the video jumps where you let go, so you no longer have to hit the thin bar at the bottom. The taps you already know still work: the sides seek, the middle pauses.\n- Search inside a channel ([#117](https://github.com/verback2308/Opaline/issues/117)). Channel pages have a magnifier now, and whatever you type there searches that channel only. YouTube serves no filters for this kind of search, so there are none in the app either.\n- Get a downloaded video out of the app ([#115](https://github.com/verback2308/Opaline/issues/115)). The menu on a downloaded video has a new \"Save to Files\" row that hands the file to the usual iOS share sheet, so it can go to Files, Photos, AirDrop or another app. It is named after the video, and only the video leaves: subtitles, comments and the saved page stay where they were.\n- Clear the whole search history at once ([#121](https://github.com/verback2308/Opaline/issues/121)). The last row under Recent searches wipes the list, and it asks first.\n\n**Fixes**\n\n- The mini player no longer sits on top of the tab bar ([#118](https://github.com/verback2308/Opaline/issues/118)). Tapping a tab behind the collapsed player switches to that tab instead of reopening the video.\n- Stereo no longer gets spatialized on AirPods ([#119](https://github.com/verback2308/Opaline/issues/119)). Ordinary two-channel sound was being turned into a fake surround field that moved when you turned your head. Video that really is multichannel still spatializes.\n- The \"...\" menu stops closing on its own ([#128](https://github.com/verback2308/Opaline/issues/128)). It was reacting to the device being tilted or put down, which made it look random when you held the phone in your hand.\n\n**Also**\n\n- If your device is older than Opaline supports, the README now points at [a downport for iOS 9](https://github.com/Joeviocoe/Opaline) by another developer, which runs on the iPad 2, iPad 3, iPad mini and iPhone 4S ([#125](https://github.com/verback2308/Opaline/issues/125)).",
+          "localizedDescription": "**New**\n\n- Switch off the parts of the interface you don't use. Settings → Appearance → Interface has a switch each for the category chips on Home, the row of channels over Subscriptions, the new video dots, and the channel avatars next to videos. All of them cost extra requests, so on an older device turning them off makes the app noticeably lighter. Everything is on by default.\n- More room on the watch screen. The bar with the title is gone, since the title is right under the video anyway. The arrow that collapses the player sits on the video with the other controls now, and swiping down works as before.\n- Hide rows you don't want on Home ([#122](https://github.com/verback2308/Opaline/issues/122)). Hold a category at the top of Home and choose \"Hide this shelf\"; this works for the standard ones such as Sports and News too. To bring one back, open Settings → Appearance → Hidden shelves.\n- Downloads play one after another ([#120](https://github.com/verback2308/Opaline/issues/120)). Open one from the Downloads list and the rest queue up behind it in the same order, with or without a connection.\n- Choose the subtitle size ([#131](https://github.com/verback2308/Opaline/issues/131)). The default is in Settings → Playback, and the CC menu in the player changes it for the current video only.\n- Auto-translated subtitles ([#133](https://github.com/verback2308/Opaline/issues/133)). The CC menu has an \"Auto-translate\" row with the languages YouTube offers. YouTube does the translating and sometimes refuses; the app tells you when that happens.\n- Arabic, with the whole interface running right to left ([#132](https://github.com/verback2308/Opaline/issues/132)). If you speak it and something reads wrong, please open an issue.\n\n**Fixes**\n\n- The picture no longer freezes while the sound plays on ([#111](https://github.com/verback2308/Opaline/issues/111)). The player could be handed the same piece of video twice, and now it takes only the piece it asked for.\n- Fewer videos cut out after about a minute. YouTube limits some of the anonymous ids it gives the app, which showed up most often right after installing. The app now asks for a new id before it falls back to another video source.\n- Opening a video no longer freezes the screen for the first seconds ([#127](https://github.com/verback2308/Opaline/issues/127)). Playback goes first, and likes and comments load after it.\n- The speed you picked stays after a pause or an interruption ([#126](https://github.com/verback2308/Opaline/issues/126)). It used to drop back to normal.\n- Lists stay where you left them after fullscreen or rotation ([#129](https://github.com/verback2308/Opaline/issues/129)).\n- A channel leaves Subscriptions as soon as you unsubscribe ([#130](https://github.com/verback2308/Opaline/issues/130)).\n- The description opens as text again, not as the word \"...more\" ([#134](https://github.com/verback2308/Opaline/issues/134)).\n- Channel avatars, \"Not interested\" and \"Don't recommend channel\" are back on Home ([#135](https://github.com/verback2308/Opaline/issues/135)).\n- The clock and battery are readable on the launch screen on iOS 12 ([#142](https://github.com/verback2308/Opaline/issues/142)).\n- Subtitles from the previous video no longer show over the next one.\n- A video opened from a link without signing in shows its title, views and date.\n- Comments open wherever you tap the preview. Taps on the comment text itself used to do nothing.\n\n**Also**\n\n- The server that the TV video source relies on kept restarting from December 14 to 17, which made some videos slow to start or fail. That is fixed for every version, so there is nothing to update for it.",
           "ipaBundleIdentifier": "com.verback.YTLite"
         }
       ],
@@ -4054,11 +4257,11 @@
         "workflowPath": ".github/workflows/update-app-project-6e39f9ca856674c3733a8dcff541845c.yml"
       },
       "backup": {
+        "version": "2.4.1",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-1b10e9fe8b57dc7c3883ec6d-015ebb367cfbd1fb45e21667212906fbcd77039de6dc81a13a5ae250139a2830.ipa",
         "sha256": "015ebb367cfbd1fb45e21667212906fbcd77039de6dc81a13a5ae250139a2830",
         "size": 4322369,
-        "version": "2.4.1",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.kamui.escape",
       "catalogID": "project-6e39f9ca856674c3733a8dcff541845c",
@@ -4110,11 +4313,11 @@
         "workflowPath": ".github/workflows/update-app-project-d44ad98df105558305796b0bac2b10ed.yml"
       },
       "backup": {
+        "version": "12.1.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-8e7940aa0c43257783119d43-5eb8dfbc0a1f395bfb8070b8f29cdeb9177d5576c642cae55558a418b5f0ef6e.ipa",
         "sha256": "5eb8dfbc0a1f395bfb8070b8f29cdeb9177d5576c642cae55558a418b5f0ef6e",
         "size": 21938257,
-        "version": "12.1.0",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.noopapp.noop",
       "catalogID": "project-d44ad98df105558305796b0bac2b10ed",
@@ -4163,15 +4366,15 @@
         "historySyncPending": false,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-7e91e4c7a3133592f51ad806522e9424",
-        "sourceURL": "https://github.com/ITZproVenom/Arcveil/releases/tag/ios-beta-20261217-1419-123ac24",
+        "sourceURL": "https://github.com/ITZproVenom/Arcveil/releases/tag/ios-beta-20261217-2206-7d093fd",
         "workflowPath": ".github/workflows/update-app-project-7e91e4c7a3133592f51ad806522e9424.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-c3fe61375eede3ff92565840-86a33e22c5fb3e78c7d3662d3f18095cfafdfd158062f0f7ed6a46cd19e9067e.ipa",
-        "sha256": "86a33e22c5fb3e78c7d3662d3f18095cfafdfd158062f0f7ed6a46cd19e9067e",
-        "size": 24900794,
-        "version": "ios-beta-20261209-1052-a31b801",
-        "week": "2026-12-11"
+        "version": "ios-beta-20261217-2138-9bc2096",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-c3fe61375eede3ff92565840-59ad1661797d3ddffbc8f1b86a2aa1c765f9e73f9f0d35a769151e0acc9f7427.ipa",
+        "sha256": "59ad1661797d3ddffbc8f1b86a2aa1c765f9e73f9f0d35a769151e0acc9f7427",
+        "size": 25564725,
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.gamestream.app",
       "bundleIdentifiers": [
@@ -4196,13 +4399,65 @@
       "name": "GameStream",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261217-1419-123ac24/Arcveil-unsigned.ipa",
-        "checkedAt": "2026-12-17T15:52:08Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261217-2206-7d093fd/Arcveil-unsigned.ipa",
+        "checkedAt": "2026-12-17T22:08:30Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "GitHub project request: ITZproVenom/Gamestream.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "ios-beta-20261217-2206-7d093fd",
+          "date": "2026-12-17T22:07:00Z",
+          "downloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261217-2206-7d093fd/Arcveil-unsigned.ipa",
+          "size": 25629892,
+          "sha256": "9ea2e836c10b4df30beffd96994aaa4df5c07224e517b9b0012f7469802ba63d",
+          "upstreamAssetURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261217-2206-7d093fd/Arcveil-unsigned.ipa",
+          "sourceAssetName": "Arcveil-unsigned.ipa",
+          "sourceAppName": "Arcveil",
+          "ipaBundleIdentifier": "com.arcveil.app",
+          "releaseChannel": "beta",
+          "buildVersion": "1029"
+        },
+        {
+          "version": "ios-beta-20261217-2138-9bc2096",
+          "date": "2026-12-17T21:38:15Z",
+          "downloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261217-2138-9bc2096/Arcveil-unsigned.ipa",
+          "size": 25564725,
+          "sha256": "59ad1661797d3ddffbc8f1b86a2aa1c765f9e73f9f0d35a769151e0acc9f7427",
+          "upstreamAssetURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261217-2138-9bc2096/Arcveil-unsigned.ipa",
+          "sourceAssetName": "Arcveil-unsigned.ipa",
+          "sourceAppName": "Arcveil",
+          "ipaBundleIdentifier": "com.arcveil.app",
+          "releaseChannel": "beta",
+          "buildVersion": "1027"
+        },
+        {
+          "version": "ios-beta-20261217-2112-61aa435",
+          "date": "2026-12-17T21:12:08Z",
+          "downloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261217-2112-61aa435/Arcveil-unsigned.ipa",
+          "size": 25493273,
+          "sha256": "f03994423816f13c50d105bf9ed762d9e5d85bf9d419b67b90b20c1ece52652d",
+          "upstreamAssetURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261217-2112-61aa435/Arcveil-unsigned.ipa",
+          "sourceAssetName": "Arcveil-unsigned.ipa",
+          "sourceAppName": "Arcveil",
+          "ipaBundleIdentifier": "com.arcveil.app",
+          "releaseChannel": "beta",
+          "buildVersion": "1024"
+        },
+        {
+          "version": "ios-beta-20261217-1902-40ee444",
+          "date": "2026-12-17T19:02:48Z",
+          "downloadURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261217-1902-40ee444/Arcveil-unsigned.ipa",
+          "size": 25492642,
+          "sha256": "ec5fccfe0e186e0247e076d4a64c655574fd0b9b7aad90d63e2a77a06b8eae0b",
+          "upstreamAssetURL": "https://github.com/ITZproVenom/Arcveil/releases/download/ios-beta-20261217-1902-40ee444/Arcveil-unsigned.ipa",
+          "sourceAssetName": "Arcveil-unsigned.ipa",
+          "sourceAppName": "Arcveil",
+          "ipaBundleIdentifier": "com.arcveil.app",
+          "releaseChannel": "beta",
+          "buildVersion": "1022"
+        },
         {
           "version": "ios-beta-20261217-1419-123ac24",
           "date": "2026-12-17T14:19:51Z",
@@ -4515,11 +4770,11 @@
         "workflowPath": ".github/workflows/update-app-project-b1264593a520c6e5e0519f0d59a5edab.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-170a91c3a2b8f4f5836e8014-bd0dcd10490250105df7cfe711f9079a6b9e7359610ae74e0b8d01c7bab5e218.ipa",
-        "sha256": "bd0dcd10490250105df7cfe711f9079a6b9e7359610ae74e0b8d01c7bab5e218",
-        "size": 448051,
-        "version": "1.0",
-        "week": "2026-12-11"
+        "version": "2.1",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-170a91c3a2b8f4f5836e8014-11d8cfb16e0d31b62dd092ac964807b9c4ee5651273b5ebd055b8e582ac2f24c.ipa",
+        "sha256": "11d8cfb16e0d31b62dd092ac964807b9c4ee5651273b5ebd055b8e582ac2f24c",
+        "size": 534724,
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.34306.forceDuo",
       "catalogID": "project-b1264593a520c6e5e0519f0d59a5edab",
@@ -4601,11 +4856,11 @@
         "workflowPath": ".github/workflows/update-app-project-182fdbc7eaa10055eeb95222351509a8.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-5c06cfd3c206baead8a2c3a8-fac896f2bbd4db1f8fc4a40140fa8876e235c6b13f501f9042737e4f8d907fae.ipa",
-        "sha256": "fac896f2bbd4db1f8fc4a40140fa8876e235c6b13f501f9042737e4f8d907fae",
-        "size": 44498514,
-        "version": "v1.4.0",
-        "week": "2026-12-11"
+        "version": "ios-native-latest",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-5c06cfd3c206baead8a2c3a8-7a04abec22b160680a129d1794fbf76e624fc580dd21d70a2aab667586877f8e.ipa",
+        "sha256": "7a04abec22b160680a129d1794fbf76e624fc580dd21d70a2aab667586877f8e",
+        "size": 2812286,
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.henrywizzrd.zyx",
       "bundleIdentifiers": [
@@ -4631,24 +4886,24 @@
       "name": "ZYX",
       "status": {
         "state": "healthy",
+        "checkedAt": "2026-12-17T20:17:32Z",
         "checkedDownloadURL": "https://github.com/henrywizzrd/zyx/releases/download/ios-native-latest/ZYX-iOS-native-unsigned.ipa",
-        "checkedAt": "2026-12-17T15:52:08Z",
-        "message": "Download is available"
+        "message": "Updated after package verification"
       },
       "subtitle": "ZYX music which change your way listening and using music app",
       "updatePolicy": "daily",
       "versions": [
         {
           "version": "ios-native-latest",
-          "date": "2026-12-17T14:21:40Z",
+          "date": "2026-12-17T20:12:16Z",
           "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/ios-native-latest/ZYX-iOS-native-unsigned.ipa",
           "upstreamAssetURL": "https://github.com/henrywizzrd/zyx/releases/download/ios-native-latest/ZYX-iOS-native-unsigned.ipa",
-          "size": 2719440,
-          "sha256": "5018a8b9634e34f45e06bfb2bbefd14be2f216ad27301b0c11ea6389f1565dc4",
+          "size": 2812286,
+          "sha256": "7a04abec22b160680a129d1794fbf76e624fc580dd21d70a2aab667586877f8e",
           "ipaBundleIdentifier": "com.henrywizzrd.zyx.ios",
           "sourceAssetName": "ZYX-iOS-native-unsigned.ipa",
           "releaseChannel": "prerelease",
-          "buildVersion": "123",
+          "buildVersion": "125",
           "sourceAppName": "ZYX iOS"
         },
         {
@@ -4793,11 +5048,11 @@
         "workflowPath": ".github/workflows/update-app-app-d90dd88d29704caaa325f28b2e318151.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-29aa3705eaa705233d6b9527-0f1507ec9e1cbb707ef589e4ea2c75d06a845442e22cf6e1fae92279796626da.ipa",
-        "sha256": "0f1507ec9e1cbb707ef589e4ea2c75d06a845442e22cf6e1fae92279796626da",
-        "size": 29762308,
-        "version": "2.7.1",
-        "week": "2026-12-11"
+        "version": "2.8.0",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-29aa3705eaa705233d6b9527-a59ebea6cee17af839d7501738d39bb0027914ace4c7ed8544fa76b9a3941844.ipa",
+        "sha256": "a59ebea6cee17af839d7501738d39bb0027914ace4c7ed8544fa76b9a3941844",
+        "size": 40010764,
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.ligg.animeflow",
       "catalogID": "app-d90dd88d29704caaa325f28b2e318151",
@@ -4863,11 +5118,11 @@
         "workflowPath": ".github/workflows/update-app-project-eb593032d3b5e37f93fee400ad29611b.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-78def1cb5c5100bbb5f1949e-b49b6e26ec77453fba3b249116b66f3bd9cafdcbc60fc214420ade688a17c6af.ipa",
-        "sha256": "b49b6e26ec77453fba3b249116b66f3bd9cafdcbc60fc214420ade688a17c6af",
-        "size": 1036546,
-        "version": "2.1.2",
-        "week": "2026-12-11"
+        "version": "v3.0.3",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-78def1cb5c5100bbb5f1949e-08d6b76a1e1d98d53a8bed3019262e85a84cd32482b2002527f23d410c76e19f.ipa",
+        "sha256": "08d6b76a1e1d98d53a8bed3019262e85a84cd32482b2002527f23d410c76e19f",
+        "size": 871922,
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.carcanvas.wq",
       "bundleIdentifiers": [
@@ -5039,11 +5294,11 @@
         "workflowPath": ".github/workflows/update-app-project-43fbc4d7fe1d9ee233436bec78a4c38a.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-3415dc434285bdabe5d5f8af-3ffef54731f9147cb0af8c9b13b3ce86e11a98a1df954d2fbd66fdb1e3dde0db.ipa",
-        "sha256": "3ffef54731f9147cb0af8c9b13b3ce86e11a98a1df954d2fbd66fdb1e3dde0db",
-        "size": 191505944,
-        "version": "v1.7",
-        "week": "2026-12-11"
+        "version": "v1.8",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-3415dc434285bdabe5d5f8af-70d04c2fb538dcd2485a1b2bcc6f2aa1f8da7c2feac649439b2ce8d48d4b011f.ipa",
+        "sha256": "70d04c2fb538dcd2485a1b2bcc6f2aa1f8da7c2feac649439b2ce8d48d4b011f",
+        "size": 191539069,
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.example.cyport",
       "bundleIdentifiers": [
@@ -5230,11 +5485,11 @@
         "workflowPath": ".github/workflows/update-app-project-f229bf312a5fcd61bf1d0be3919085ff.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-c36c96214d81255934c6e076-2913cc366d72e11330e9c54fad6c04179118f0d2a82f2031cceed56f4190d315.ipa",
-        "sha256": "2913cc366d72e11330e9c54fad6c04179118f0d2a82f2031cceed56f4190d315",
-        "size": 129737677,
-        "version": "v1.4.0",
-        "week": "2026-12-11"
+        "version": "v1.5.0",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-c36c96214d81255934c6e076-2825a9fd564d39c670d7f313ca98a37ead46df3144dfb3f9e464cee221ca0496.ipa",
+        "sha256": "2825a9fd564d39c670d7f313ca98a37ead46df3144dfb3f9e464cee221ca0496",
+        "size": 130571364,
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "io.github.mikemikerson.sts2mobile",
       "bundleIdentifiers": [
@@ -5367,11 +5622,11 @@
         "workflowPath": ".github/workflows/update-app-project-c91ea04f31a3f72bc4670b2e4899837c.yml"
       },
       "backup": {
+        "version": "0.5.1",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-aa15c34a22f692150df36b63-7399019711ff9808ed72a248cf6759f967d9230c19a6c5487a8779c58768294f.ipa",
         "sha256": "7399019711ff9808ed72a248cf6759f967d9230c19a6c5487a8779c58768294f",
         "size": 6728350,
-        "version": "0.5.1",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.enermaxfr.maxps4",
       "bundleIdentifiers": [
@@ -5463,11 +5718,11 @@
         "workflowPath": ".github/workflows/update-app-project-89b3469310d84696450242e02fa33d5b.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-9c1b8b9976b5a05b188f5ef3-6c14744df1c9749ff62cfe64f31ddffb45252da3b225cb6398b04b2b49c8e913.ipa",
-        "sha256": "6c14744df1c9749ff62cfe64f31ddffb45252da3b225cb6398b04b2b49c8e913",
-        "size": 32146615,
-        "version": "v0.21.1",
-        "week": "2026-12-11"
+        "version": "v0.23.0",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-9c1b8b9976b5a05b188f5ef3-7e4e7b5abe8de206430fbd26da4340fbb694bfdf33eb149522f354f1345db278.ipa",
+        "sha256": "7e4e7b5abe8de206430fbd26da4340fbb694bfdf33eb149522f354f1345db278",
+        "size": 32238082,
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "io.github.clabeuhtegrite.cartouche",
       "bundleIdentifiers": [
@@ -6341,11 +6596,11 @@
         "workflowPath": ".github/workflows/update-app-project-9d950f8b8ef8864f4813ba3ed6e2c7f2.yml"
       },
       "backup": {
+        "version": "1.0.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-bab1fb3be0efb52d4b06fb29-d98bdc6776471132b9d2aebc78fcfa7c142ed5d7b29e818bf284d07cf4fc875f.ipa",
         "sha256": "d98bdc6776471132b9d2aebc78fcfa7c142ed5d7b29e818bf284d07cf4fc875f",
         "size": 1181218,
-        "version": "1.0.0",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.ankergamebridge.app",
       "bundleIdentifiers": [
@@ -6413,11 +6668,11 @@
         "workflowPath": ".github/workflows/update-app-project-701ce6514b778ad85fcc016572691c65.yml"
       },
       "backup": {
+        "version": "1.6.6",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-e61ab10d2d3ff39c4b7c4e0e-50afd920e0bd9e3599c4529429d93482bd619a165677967d746174cae4cd5e3a.ipa",
         "sha256": "50afd920e0bd9e3599c4529429d93482bd619a165677967d746174cae4cd5e3a",
         "size": 964996,
-        "version": "1.6.6",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.example.HermesEnabler",
       "bundleIdentifiers": [
@@ -6700,11 +6955,11 @@
         "workflowPath": ".github/workflows/update-app-project-e55e366c38404e73d21057b45c06c115.yml"
       },
       "backup": {
+        "version": "v1.0.1",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-fa9e4e8b85d4fd8cc76e79c1-015032f75b0151fddc937bc70b483a75383e649d41fbd6dd9ec87c60ed1e0eb9.ipa",
         "sha256": "015032f75b0151fddc937bc70b483a75383e649d41fbd6dd9ec87c60ed1e0eb9",
         "size": 344589937,
-        "version": "v1.0.1",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "io.github.grechucia.gwentreimagined",
       "bundleIdentifiers": [
@@ -6772,11 +7027,11 @@
         "workflowPath": ".github/workflows/update-app-project-35ebcd49e65bb56b06ac9b7e5f248e60.yml"
       },
       "backup": {
+        "version": "4.2.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-bdbb37210492eae650df2e1b-a51a06be4f79ac1d1283701da87b45e2228f9fcc39ef4f88599f4abca986f388.ipa",
         "sha256": "a51a06be4f79ac1d1283701da87b45e2228f9fcc39ef4f88599f4abca986f388",
         "size": 16458246,
-        "version": "4.2.0",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "wiki.qaq.Asspp",
       "bundleIdentifiers": [
@@ -6944,11 +7199,11 @@
         "workflowPath": ".github/workflows/update-app-project-5d61f1a6be07e71d9199a6fbc4774a96.yml"
       },
       "backup": {
+        "version": "v0.2.1",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-9397df05369e30f4762f342d-0e8ef75eedf3d1d59c7fa848ec50b4523002e3d767d421fe6b6571c902056079.ipa",
         "sha256": "0e8ef75eedf3d1d59c7fa848ec50b4523002e3d767d421fe6b6571c902056079",
         "size": 16387842,
-        "version": "v0.2.1",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.amendez.crate",
       "bundleIdentifiers": [
@@ -7094,11 +7349,11 @@
         "workflowPath": ".github/workflows/update-app-project-4f3259077336ebfddc2921d315780b31.yml"
       },
       "backup": {
+        "version": "0.1.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-38f44830d1bd448454030243-d3a870fb7f65cbd7b26abbfaff9f0f799d39994277d08f6e426cf94552f90c7f.ipa",
         "sha256": "d3a870fb7f65cbd7b26abbfaff9f0f799d39994277d08f6e426cf94552f90c7f",
         "size": 47939681,
-        "version": "0.1.0",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.devz.ut04",
       "catalogID": "project-4f3259077336ebfddc2921d315780b31",
@@ -7151,11 +7406,11 @@
         "workflowPath": ".github/workflows/update-app-project-818e559755ab46670561406358c079a8.yml"
       },
       "backup": {
+        "version": "1.29.1",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-48288ac8742003254d72873b-3bbeaa64a4556ffbb441f055414972adad391b699e4dcb5896a74aa37a2674dc.ipa",
         "sha256": "3bbeaa64a4556ffbb441f055414972adad391b699e4dcb5896a74aa37a2674dc",
         "size": 24245891,
-        "version": "1.29.1",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.devz.beatsaber",
       "catalogID": "project-818e559755ab46670561406358c079a8",
@@ -7207,11 +7462,11 @@
         "workflowPath": ".github/workflows/update-app-project-d306177a917999755a3428ad8c955448.yml"
       },
       "backup": {
+        "version": "0.1.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-e85e0642590bba33e39b6e09-74c324d6101ed6f640f97480a27ff63a61f1ccd816ed5310dbae4a16a6660216.ipa",
         "sha256": "74c324d6101ed6f640f97480a27ff63a61f1ccd816ed5310dbae4a16a6660216",
         "size": 17903749,
-        "version": "0.1.0",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.devz.mcsm",
       "catalogID": "project-d306177a917999755a3428ad8c955448",
@@ -7263,11 +7518,11 @@
         "workflowPath": ".github/workflows/update-app-project-98f4779b4e57a1105b4e7d053a62fbd4.yml"
       },
       "backup": {
+        "version": "1.0.3",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-567de7e8cabb77a72db76036-c7e20067192ab99d7c0a87cd1c11bd61ff04079f908cbb4bcf705b9ad0426058.ipa",
         "sha256": "c7e20067192ab99d7c0a87cd1c11bd61ff04079f908cbb4bcf705b9ad0426058",
         "size": 14218232,
-        "version": "1.0.3",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.cesargarza.nxhorizon",
       "bundleIdentifiers": [
@@ -7361,11 +7616,11 @@
         "workflowPath": ".github/workflows/update-app-project-32f827fec61de964a90c7947c1f3041e.yml"
       },
       "backup": {
+        "version": "v2.0.1",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-fd9cdb92d6df20be4c111b97-bde131ff226a72e8517a3f3cfeb7bcb6fe88257c3b8836fee5f29fbc178a0281.ipa",
         "sha256": "bde131ff226a72e8517a3f3cfeb7bcb6fe88257c3b8836fee5f29fbc178a0281",
         "size": 28253477,
-        "version": "v2.0.1",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "org.vita3k.ios",
       "bundleIdentifiers": [
@@ -7654,11 +7909,11 @@
         "workflowPath": ".github/workflows/update-app-project-7901eebf7990acbf9fc66aacf0000f11.yml"
       },
       "backup": {
+        "version": "v1.2.7",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-e3df0e9968250ca78ef5847f-fe40ce1aeadbb89d1eecf34f3ad764c1706cd3fc32ce992f277aa7b61c2e9744.ipa",
         "sha256": "fe40ce1aeadbb89d1eecf34f3ad764c1706cd3fc32ce992f277aa7b61c2e9744",
         "size": 7227462,
-        "version": "v1.2.7",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.ipaside.tetherless",
       "bundleIdentifiers": [
@@ -7960,11 +8215,11 @@
         "workflowPath": ".github/workflows/update-app-project-9f0e28b80d39fb8d31db92c7f207617d.yml"
       },
       "backup": {
+        "version": "v1.1.1",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-7b15663ccd4fb3658630df95-0621b070cafacb2f1f83fad459697d02263e513b04d77b462da333c5b0a4e708.ipa",
         "sha256": "0621b070cafacb2f1f83fad459697d02263e513b04d77b462da333c5b0a4e708",
         "size": 6774794,
-        "version": "v1.1.1",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.huami.gestultx",
       "bundleIdentifiers": [
@@ -8159,11 +8414,11 @@
         "workflowPath": ".github/workflows/update-app-project-76531d085ecd427832b29dd6e51f8fcd.yml"
       },
       "backup": {
+        "version": "0.7.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-56c98128979eed254cd34c1c-d47d3b0912f3f878a56f93b19153af62225eff4a25db5279f706103a2ebcf5cd.ipa",
         "sha256": "d47d3b0912f3f878a56f93b19153af62225eff4a25db5279f706103a2ebcf5cd",
         "size": 23505258,
-        "version": "0.7.0",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "io.github.hubzzzgr.SideStoreTV",
       "catalogID": "project-76531d085ecd427832b29dd6e51f8fcd",
@@ -8215,11 +8470,11 @@
         "workflowPath": ".github/workflows/update-app-project-51bc6155b60927a15755d82e9f254668.yml"
       },
       "backup": {
+        "version": "1.0.6",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-8eafd4b35c69e1ef4ca553da-3afb362576b9d213dea35f389e9de82c26ca0aa9aa1278fd0f4495601853dc1b.ipa",
         "sha256": "3afb362576b9d213dea35f389e9de82c26ca0aa9aa1278fd0f4495601853dc1b",
         "size": 5323157,
-        "version": "1.0.6",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.hubzzzgr.tvcontainer",
       "catalogID": "project-51bc6155b60927a15755d82e9f254668",
@@ -8271,11 +8526,11 @@
         "workflowPath": ".github/workflows/update-app-project-18e7e885130f05e735e2a8e2922b4f40.yml"
       },
       "backup": {
+        "version": "v1.1",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-5043fee9433a5f0d7ee0d9a6-68fa1f5fcf0c51579a640c792c787349e10ecc7c00d78d80740b9614bb8369a0.ipa",
         "sha256": "68fa1f5fcf0c51579a640c792c787349e10ecc7c00d78d80740b9614bb8369a0",
         "size": 2277193,
-        "version": "v1.1",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.sytsu.caterpillar",
       "bundleIdentifiers": [
@@ -8341,11 +8596,11 @@
         "workflowPath": ".github/workflows/update-app-project-8626e5db6200db4e70c0ff2cdbd9a479.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-af244381408cd217a32c050b-fa701759ad5f56357648ffa6e76694a4f64078daa558f066b4d57e9ea2e1101a.ipa",
-        "sha256": "fa701759ad5f56357648ffa6e76694a4f64078daa558f066b4d57e9ea2e1101a",
-        "size": 47306776,
-        "version": "4a50dc205d889c4fb47dd3b9f9b494d9efeda92f",
-        "week": "2026-12-11"
+        "version": "6e2d86b9efcfe60fbea345ced7c42441883f01c8",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-af244381408cd217a32c050b-7847b415eb723f8c4b88938b34ef520b0e2039c4c506db5c687f3cb580f6a102.ipa",
+        "sha256": "7847b415eb723f8c4b88938b34ef520b0e2039c4c506db5c687f3cb580f6a102",
+        "size": 47324453,
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.armsx3.ARMSX3",
       "bundleIdentifiers": [
@@ -8970,11 +9225,11 @@
         "workflowPath": ".github/workflows/update-app-project-29d92f7b86ebd4ff32822865229ab68d.yml"
       },
       "backup": {
+        "version": "261.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-b38a205d7df9e2fb38259a7c-6b56bd39183ce20ec216bbc508c308d7eaa185eeea07032bddaa6659281ae0a1.ipa",
         "sha256": "6b56bd39183ce20ec216bbc508c308d7eaa185eeea07032bddaa6659281ae0a1",
         "size": 101315549,
-        "version": "261.0",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.hammerandchisel.discord",
       "bundleIdentifiers": [
@@ -9146,11 +9401,11 @@
         "workflowPath": ".github/workflows/update-app-project-3153cc2da075e43d72dd968b4666af9e.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-0bf5bebaf5f91c7166275eb7-cffbbb9ff8fb041c3f644f69a0883c9325d2f94d8ef2cdf020084b151d7e6f05.ipa",
-        "sha256": "cffbbb9ff8fb041c3f644f69a0883c9325d2f94d8ef2cdf020084b151d7e6f05",
-        "size": 124759278,
-        "version": "v1.15.11_4.2.0",
-        "week": "2026-12-11"
+        "version": "v1.15.11_4.2.1",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-0bf5bebaf5f91c7166275eb7-1cb144bf776c25b3ae633779f184144e12dc63ec32ebfd030d91e29f75d11203.ipa",
+        "sha256": "1cb144bf776c25b3ae633779f184144e12dc63ec32ebfd030d91e29f75d11203",
+        "size": 125751994,
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.christianselig.Apollo",
       "bundleIdentifiers": [
@@ -10774,11 +11029,11 @@
         "workflowPath": ".github/workflows/update-app-project-c7fdddc3a6a09f6108c53a8e24baca8f.yml"
       },
       "backup": {
+        "version": "0.5.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-ced470cbd7b60c45ae70694d-7dec6b73422d45da1d1f21cd6c509acad498a5d41e0a71bf643d2ec6c6b32713.ipa",
         "sha256": "7dec6b73422d45da1d1f21cd6c509acad498a5d41e0a71bf643d2ec6c6b32713",
         "size": 22297063,
-        "version": "0.5.0",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "Mohammed.Xanite.ios",
       "catalogID": "project-c7fdddc3a6a09f6108c53a8e24baca8f",
@@ -10830,11 +11085,11 @@
         "workflowPath": ".github/workflows/update-app-project-6e3b501eda8639d373c241f55239fd24.yml"
       },
       "backup": {
+        "version": "v2.0.3",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-4bb403086b7da2b6f0d143b7-eeec5ab5063477d1f65b3835eb4ebabb2186ad766d84ae7f5e610b50dcc23f83.ipa",
         "sha256": "eeec5ab5063477d1f65b3835eb4ebabb2186ad766d84ae7f5e610b50dcc23f83",
         "size": 6699817,
-        "version": "v2.0.3",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "me.ssus.placard",
       "bundleIdentifiers": [
@@ -11149,11 +11404,11 @@
         "workflowPath": ".github/workflows/update-app-project-eb8693c29e8cdd9b67d8037c6d804d85.yml"
       },
       "backup": {
+        "version": "0.3.2",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-031250a223c5239d2c2005c9-49edbca809d4b07c8863971ba40a2551537d433872f03cedd1c13ce2e0975e1e.ipa",
         "sha256": "49edbca809d4b07c8863971ba40a2551537d433872f03cedd1c13ce2e0975e1e",
         "size": 7683406,
-        "version": "0.3.2",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.ipaside.escapeos",
       "bundleIdentifiers": [
@@ -11360,11 +11615,11 @@
         "workflowPath": ".github/workflows/update-app-project-02d2c406169b768fd334a4259f37e72c.yml"
       },
       "backup": {
+        "version": "v1.0.3",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-14222342828c84f199531b09-2af370f6222b00509a89cb8d6db409753b805644d0e5bede8cade9ef6e673b8c.ipa",
         "sha256": "2af370f6222b00509a89cb8d6db409753b805644d0e5bede8cade9ef6e673b8c",
         "size": 7152965,
-        "version": "v1.0.3",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.chrismack.locus",
       "bundleIdentifiers": [
@@ -11454,11 +11709,11 @@
         "workflowPath": ".github/workflows/update-app-project-624d7bd9a3d15e6d25479afcc1f79b98.yml"
       },
       "backup": {
+        "version": "2.0.3",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-d4dba257b1e62e91930f56a9-33991d29234c990085689af61528722248becfffd4b9abd5d0cdd550ce68360b.ipa",
         "sha256": "33991d29234c990085689af61528722248becfffd4b9abd5d0cdd550ce68360b",
         "size": 37056541,
-        "version": "2.0.3",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "dev.twilitrealm.dusk",
       "bundleIdentifiers": [
@@ -11678,11 +11933,11 @@
         "workflowPath": ".github/workflows/update-app-project-cd0b11937a5e41edc2331916087efcd2.yml"
       },
       "backup": {
+        "version": "0.3.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-4ab3da84d4b74f36c8793798-f940443822d008e92ef4ae667110c4903df488b4a73566c62d29affa216468de.ipa",
         "sha256": "f940443822d008e92ef4ae667110c4903df488b4a73566c62d29affa216468de",
         "size": 33712050,
-        "version": "0.3.0",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.monolith.app",
       "catalogID": "project-cd0b11937a5e41edc2331916087efcd2",
@@ -11734,11 +11989,11 @@
         "workflowPath": ".github/workflows/update-app-project-6359b3051da77e26101ac702c8347ad0.yml"
       },
       "backup": {
+        "version": "1.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-a0a79bca65fe9ba13e6c1aa9-ba0d271ee7040037c797cc41337f3a80a5a59c3c5cefbd6674295f887801fdd5.ipa",
         "sha256": "ba0d271ee7040037c797cc41337f3a80a5a59c3c5cefbd6674295f887801fdd5",
         "size": 4819436,
-        "version": "1.0",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.zhangfuhao.wqtoolkit",
       "catalogID": "project-6359b3051da77e26101ac702c8347ad0",
@@ -11799,11 +12054,11 @@
         "workflowPath": ".github/workflows/update-app-project-42154439eba81cf446dc3e6962890b38.yml"
       },
       "backup": {
+        "version": "v0.7.1",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-e02356d23a4194d9ce257412-30d7df06d6ed6f0270fd9fda59fc52395df2d73ecaa62aa88926066d9b374e63.ipa",
         "sha256": "30d7df06d6ed6f0270fd9fda59fc52395df2d73ecaa62aa88926066d9b374e63",
         "size": 1725248,
-        "version": "v0.7.1",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "mumu.pduola.WQManager",
       "bundleIdentifiers": [
@@ -12062,11 +12317,11 @@
         "workflowPath": ".github/workflows/update-app-project-d4cdf928f12756d365350e205a558b9a.yml"
       },
       "backup": {
+        "version": "v11.8",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-684eb922245b00ca5db6e11a-44b73afd308ba1661c416dd664a1927d4831dccb5ed15c1eb4547c4ed3cfcc9e.ipa",
         "sha256": "44b73afd308ba1661c416dd664a1927d4831dccb5ed15c1eb4547c4ed3cfcc9e",
         "size": 133502712,
-        "version": "v11.8",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.void.muffinemu",
       "bundleIdentifiers": [
@@ -16323,11 +16578,11 @@
         "workflowPath": ".github/workflows/update-app-project-c69c6c05bdcd217b8386c79515b480f9.yml"
       },
       "backup": {
+        "version": "1.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-4f519f5959024bd3817e84be-4120b2b4de178996dfadfe3220c6613dd5704c2c5fe88f0d10fa35695fe8e160.ipa",
         "sha256": "4120b2b4de178996dfadfe3220c6613dd5704c2c5fe88f0d10fa35695fe8e160",
         "size": 2464766,
-        "version": "1.0",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.jbdotparty.Erosion",
       "bundleIdentifiers": [
@@ -16445,11 +16700,11 @@
         "workflowPath": ".github/workflows/update-app-project-06dcba719612f123fd7117a9a03e5163.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-6c1fb77912e1a27a2dc95071-4a32d52025732024cfe92b3e701a816359c1a9c93da2b293c7c11565c3b850bd.ipa",
-        "sha256": "4a32d52025732024cfe92b3e701a816359c1a9c93da2b293c7c11565c3b850bd",
-        "size": 3863425,
-        "version": "v1.0.9",
-        "week": "2026-12-11"
+        "version": "v1.1.0",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-6c1fb77912e1a27a2dc95071-316e0a2344a75d7b63cc61ff5373bfb00745934bee302485d848ee1724bab60e.ipa",
+        "sha256": "316e0a2344a75d7b63cc61ff5373bfb00745934bee302485d848ee1724bab60e",
+        "size": 4098466,
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.ichitaso.regitela",
       "bundleIdentifiers": [
@@ -16632,11 +16887,11 @@
         "workflowPath": ".github/workflows/update-app-project-e6004df326c134a43236d5ccbfc1cb05.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-9a6dcf9ab521707f022ba86a-c15d8135aad2e93c397937fca03adb19c67a17e72ffbc9d1d44f7c1d3a0a43d7.ipa",
-        "sha256": "c15d8135aad2e93c397937fca03adb19c67a17e72ffbc9d1d44f7c1d3a0a43d7",
-        "size": 1269242800,
-        "version": "andarium-1.2",
-        "week": "2026-12-11"
+        "version": "andarium-1.3",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-9a6dcf9ab521707f022ba86a-d0dfe93f82909da7b3f108f9f07d0291e7c38641b8fa7be595ee626ca5663b0e.ipa",
+        "sha256": "d0dfe93f82909da7b3f108f9f07d0291e7c38641b8fa7be595ee626ca5663b0e",
+        "size": 1274099672,
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.imxieyi.andarium",
       "bundleIdentifiers": [
@@ -16753,11 +17008,11 @@
         "workflowPath": ".github/workflows/update-app-project-4585a0a43e66bef44edd8300c82c7692.yml"
       },
       "backup": {
+        "version": "2.3.2",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-cc2f12c7e802a55f7a2b7c52-7fb3fdfb551132a9bd406e1b645262b173b43fa0d8dc8f74fa05036971809597.ipa",
         "sha256": "7fb3fdfb551132a9bd406e1b645262b173b43fa0d8dc8f74fa05036971809597",
         "size": 16554800,
-        "version": "2.3.2",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.ry0.ryP0",
       "bundleIdentifiers": [
@@ -16863,11 +17118,11 @@
         "workflowPath": ".github/workflows/update-app-project-015d31cebbdc030c3f7fdd1fa742bc36.yml"
       },
       "backup": {
+        "version": "v2.3.5",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-ab8c9eca23ce0aed577315f4-87fbae3a85be6a9dfea945e6697a19de87c18cb73f04aa2bad358986bdb9d7a3.ipa",
         "sha256": "87fbae3a85be6a9dfea945e6697a19de87c18cb73f04aa2bad358986bdb9d7a3",
         "size": 50052300,
-        "version": "v2.3.5",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "app.local.iPadn",
       "bundleIdentifiers": [
@@ -17438,11 +17693,11 @@
         "workflowPath": ".github/workflows/update-app-project-9988f0913fd0c2436e68d10087bf1f84.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-37744ed63862374f65f6e259-59de5f197f64d1722a728ae3a9de118f4d3f5822a3d872f33889e28f5e2b9d59.ipa",
-        "sha256": "59de5f197f64d1722a728ae3a9de118f4d3f5822a3d872f33889e28f5e2b9d59",
-        "size": 3678660,
-        "version": "v0.9.51",
-        "week": "2026-12-11"
+        "version": "v0.9.74-preview-114",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-37744ed63862374f65f6e259-09082c3cd2e8ee0197ef136878798359e4753395b047d049e629cf03ef3af43e.ipa",
+        "sha256": "09082c3cd2e8ee0197ef136878798359e4753395b047d049e629cf03ef3af43e",
+        "size": 4040482,
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "bundleIdentifiers": [
@@ -18397,11 +18652,11 @@
         "workflowPath": ".github/workflows/update-app-app-bf1715e2d2094244beadaa02a2893f18.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-a5c0b2a5ccd6fc742dad6a61-574b241ff075041c744847dc62eb70a550dcc264ff70dfb360cb99103b1593b0.ipa",
-        "sha256": "574b241ff075041c744847dc62eb70a550dcc264ff70dfb360cb99103b1593b0",
-        "size": 23563780,
-        "version": "5.2.5",
-        "week": "2026-12-11"
+        "version": "5.3.0",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-a5c0b2a5ccd6fc742dad6a61-2e87159a81fd1185219917bf9a24c4afb3c0b9c91ddad186f2bb5f4991d38e3d.ipa",
+        "sha256": "2e87159a81fd1185219917bf9a24c4afb3c0b9c91ddad186f2bb5f4991d38e3d",
+        "size": 23663604,
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "ani.baka",
       "catalogID": "app-bf1715e2d2094244beadaa02a2893f18",
@@ -18467,11 +18722,11 @@
         "workflowPath": ".github/workflows/update-app-project-4ffe862ea88c50c3fcea4f3cef1d7f44.yml"
       },
       "backup": {
+        "version": "1.3.6c",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-77a4782f5aaa386635625ea6-7cdc7addecc73a99b1e19127df55a174c63cec2dfc1a6b8d1de81d673c5f8499.ipa",
         "sha256": "7cdc7addecc73a99b1e19127df55a174c63cec2dfc1a6b8d1de81d673c5f8499",
         "size": 31242447,
-        "version": "1.3.6c",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.t4mag0.vidgrab",
       "bundleIdentifiers": [
@@ -18800,11 +19055,11 @@
         "workflowPath": ".github/workflows/update-app-project-5d156168c6b33a676c5c77bd681b06b0.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-e99cb2fb9233193182adf2d2-350ea5e424f944f4f6c7dcd01cff633e17aea53f465f9724ca9579915b8c69be.ipa",
-        "sha256": "350ea5e424f944f4f6c7dcd01cff633e17aea53f465f9724ca9579915b8c69be",
-        "size": 83643625,
-        "version": "v1.9.8",
-        "week": "2026-12-11"
+        "version": "v1.9.9",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-e99cb2fb9233193182adf2d2-6e01a3912e73e81e47f96482c1fdb989e0f0f772e4d15c9b46fc1d364d1d4482.ipa",
+        "sha256": "6e01a3912e73e81e47f96482c1fdb989e0f0f772e4d15c9b46fc1d364d1d4482",
+        "size": 57678605,
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.music.laya",
       "bundleIdentifiers": [
@@ -18976,11 +19231,11 @@
         "workflowPath": ".github/workflows/update-app-project-8b19cf9e7c8ed135b47aadd35f6d0296.yml"
       },
       "backup": {
+        "version": "1.0.7",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-a2ebd5bf0e277f5da4e29c58-365719741e552ff4ee031e33e8602308fc09b0ea1c283491f0f9241f6982e3d9.ipa",
         "sha256": "365719741e552ff4ee031e33e8602308fc09b0ea1c283491f0f9241f6982e3d9",
         "size": 14336488,
-        "version": "1.0.7",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.leonardobaptiste.laracustom",
       "bundleIdentifiers": [
@@ -19256,11 +19511,11 @@
         "workflowPath": ".github/workflows/update-app-project-b7664cc2d66d73c81f2f25f011ef5116.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-86a08bddb517c17510322b1d-a395736047a77679f31dd80da678f720489c1fb7cd1f79d6dc2e200368cf61cb.ipa",
-        "sha256": "a395736047a77679f31dd80da678f720489c1fb7cd1f79d6dc2e200368cf61cb",
-        "size": 115490665,
-        "version": "0.24.3",
-        "week": "2026-12-11"
+        "version": "0.25.1",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-86a08bddb517c17510322b1d-22fcd42b75f0c56db703ed8b078febb44bbe9d32ab49f307f4655242ea51a510.ipa",
+        "sha256": "22fcd42b75f0c56db703ed8b078febb44bbe9d32ab49f307f4655242ea51a510",
+        "size": 111193083,
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.minh-ton.Reynard",
       "bundleIdentifiers": [
@@ -20655,11 +20910,11 @@
         "workflowPath": ".github/workflows/update-app-project-cda5f46dc6edad929f142d13a5cab512.yml"
       },
       "backup": {
+        "version": "1.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-7603656d480b066382d03ffa-baa866da1ca684c809519c76f658c52123ea3d2aadc810ee8851e0347e0d1f0c.ipa",
         "sha256": "baa866da1ca684c809519c76f658c52123ea3d2aadc810ee8851e0347e0d1f0c",
         "size": 296930,
-        "version": "1.0",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.mody.ramchecker",
       "catalogID": "project-cda5f46dc6edad929f142d13a5cab512",
@@ -20711,11 +20966,11 @@
         "workflowPath": ".github/workflows/update-app-project-f898930d3389c29be00602fe5365a1ac.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-c3bf58c9257cf5271af6482e-a17b1ecbd63263e67b34a61b94ad206d27dbc3a05c1f71c3ace933c431e2f791.ipa",
-        "sha256": "a17b1ecbd63263e67b34a61b94ad206d27dbc3a05c1f71c3ace933c431e2f791",
-        "size": 21430046,
-        "version": "v3.1.9",
-        "week": "2026-12-11"
+        "version": "v3.2.0",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-c3bf58c9257cf5271af6482e-fb9ef50b906c636dc4e39d1263f18b85772fdef31963fa88a06178c53a2a1ed6.ipa",
+        "sha256": "fb9ef50b906c636dc4e39d1263f18b85772fdef31963fa88a06178c53a2a1ed6",
+        "size": 20629713,
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.example.kazumi",
       "bundleIdentifiers": [
@@ -21218,11 +21473,11 @@
         "workflowPath": ".github/workflows/update-app-project-9912d5e2d8ad8cbebbd2aefd084ebc88.yml"
       },
       "backup": {
+        "version": "v1.4.1",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-2153267fcf3458bddb1f5527-c3ec8dc9507b078023c9e135d80359afabb65cc362159a092dfa1f1adb8ba5f8.ipa",
         "sha256": "c3ec8dc9507b078023c9e135d80359afabb65cc362159a092dfa1f1adb8ba5f8",
         "size": 227942759,
-        "version": "v1.4.1",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "site.portholehq.app",
       "bundleIdentifiers": [
@@ -21381,11 +21636,11 @@
         "workflowPath": ".github/workflows/update-app-project-713f4cdc36162e2464f8f7265c298b5b.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-ce85ed4359dadfada5b77215-d24673f76f5e1d501ac6bcac2b2a73122a4b1354443054c17a56fbcb251b18ef.ipa",
-        "sha256": "d24673f76f5e1d501ac6bcac2b2a73122a4b1354443054c17a56fbcb251b18ef",
-        "size": 26478028,
-        "version": "v0.6.0",
-        "week": "2026-12-11"
+        "version": "v0.7.0",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-ce85ed4359dadfada5b77215-b9bba50956f5d17c46043711397c1155ec7518128dc2026ddf23610c738fb961.ipa",
+        "sha256": "b9bba50956f5d17c46043711397c1155ec7518128dc2026ddf23610c738fb961",
+        "size": 180393,
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "io.github.ttyd-port.us",
       "bundleIdentifiers": [
@@ -21806,11 +22061,11 @@
         "workflowPath": ".github/workflows/update-app-project-e1ef1160ce76e7a5f3393e7fa6c0cc21.yml"
       },
       "backup": {
+        "version": "ios-v0.2.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-016d7bd08d2db3e17f194049-44d9e98a7451d9ce960d92c8c1ce95c0214e789722938f010401486cfe4b37f9.ipa",
         "sha256": "44d9e98a7451d9ce960d92c8c1ce95c0214e789722938f010401486cfe4b37f9",
         "size": 5565206,
-        "version": "ios-v0.2.0",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "org.openjk.ios.mp",
       "bundleIdentifiers": [
@@ -21905,11 +22160,11 @@
         "workflowPath": ".github/workflows/update-app-project-3aefb6f6f45e6dc69251567730fcb858.yml"
       },
       "backup": {
+        "version": "v0.46.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-f0109aa8f391f797d5156a0a-4f55a4c7842740c0f1240dfc8655141dd1404859b9db85169c0e1c592fe9eeaf.ipa",
         "sha256": "4f55a4c7842740c0f1240dfc8655141dd1404859b9db85169c0e1c592fe9eeaf",
         "size": 15616164,
-        "version": "v0.46.0",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "io.github.odrannnn.metroidprimeport",
       "bundleIdentifiers": [
@@ -22134,11 +22389,11 @@
         "workflowPath": ".github/workflows/update-app-project-00e5f4f498f00dd96b6f3ed5b2af7b80.yml"
       },
       "backup": {
+        "version": "1.0.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-bc622c328a3b3821526595c5-2b566b78bda7e0c4ba7c54e5e6707b4e4cfa07a5b65a22e78189c2e28dc7c49d.ipa",
         "sha256": "2b566b78bda7e0c4ba7c54e5e6707b4e4cfa07a5b65a22e78189c2e28dc7c49d",
         "size": 17474473,
-        "version": "1.0.0",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.flyngmt.nookery",
       "catalogID": "project-00e5f4f498f00dd96b6f3ed5b2af7b80",
@@ -22190,11 +22445,11 @@
         "workflowPath": ".github/workflows/update-app-project-1b056cbfab137c0e22c4f70d98ead2b0.yml"
       },
       "backup": {
+        "version": "v0.1.1",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-0b99dba66f228a48c1943fb3-302d5b0583c80d01b8deb011b7b7ab3fcaed547a2604d936ed4b51e201682086.ipa",
         "sha256": "302d5b0583c80d01b8deb011b7b7ab3fcaed547a2604d936ed4b51e201682086",
         "size": 29137796,
-        "version": "v0.1.1",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "dev.openrac.rac1-ntsc",
       "catalogID": "project-1b056cbfab137c0e22c4f70d98ead2b0",
@@ -22257,11 +22512,11 @@
         "workflowPath": ".github/workflows/update-app-project-7aeb1e2a39f95400bbebad658f12bc37.yml"
       },
       "backup": {
+        "version": "0.1",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-29a799989d583d6c84043e7d-393fb9d96034bfe60e10e5f241cee030bea4c745b9b68e2bf5fe24adfc2fac40.ipa",
         "sha256": "393fb9d96034bfe60e10e5f241cee030bea4c745b9b68e2bf5fe24adfc2fac40",
         "size": 44731178,
-        "version": "0.1",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "dev.fnvshim.game",
       "bundleIdentifiers": [
@@ -22373,11 +22628,11 @@
         "workflowPath": ".github/workflows/update-app-project-a5b1869123f197a5d1af02004b4edd96.yml"
       },
       "backup": {
+        "version": "1.0.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-af135524b2da2697bf8b99c0-3093e42f18d260c2975c7be0d93a01e23454fdedca59b300c299eda3131c5aae.ipa",
         "sha256": "3093e42f18d260c2975c7be0d93a01e23454fdedca59b300c299eda3131c5aae",
         "size": 36168167,
-        "version": "1.0.0",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.wisemanchris.mhgurecomp",
       "catalogID": "project-a5b1869123f197a5d1af02004b4edd96",
@@ -22429,11 +22684,11 @@
         "workflowPath": ".github/workflows/update-app-project-c9c7fbab9f7764f2432d012e429b2384.yml"
       },
       "backup": {
+        "version": "0.3.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-5151b307a42fdd2d72d3dd97-b86afa682d98cea0a628dd3ef81a5532c1635ca8c0b654d6749bc4e7dd40cd0c.ipa",
         "sha256": "b86afa682d98cea0a628dd3ef81a5532c1635ca8c0b654d6749bc4e7dd40cd0c",
         "size": 9036911,
-        "version": "0.3.0",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.henge.app",
       "bundleIdentifiers": [
@@ -22723,11 +22978,11 @@
         "workflowPath": ".github/workflows/update-app-project-d6831408c2df682989d2a0379497597e.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-1effe1c59f5b8c417c3ae605-0fe8c024709b0db75f3f0947467abd884a2552a8a4d1f522ed021a0f6c41a29f.ipa",
-        "sha256": "0fe8c024709b0db75f3f0947467abd884a2552a8a4d1f522ed021a0f6c41a29f",
-        "size": 20422762,
-        "version": "v2.0",
-        "week": "2026-12-11"
+        "version": "v2.0.1",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-1effe1c59f5b8c417c3ae605-3cec72b35df2833e43ec3ca657dad85cccdc17dfe6d0820b2d5bb27270255489.ipa",
+        "sha256": "3cec72b35df2833e43ec3ca657dad85cccdc17dfe6d0820b2d5bb27270255489",
+        "size": 20507061,
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "org.ppsspp.ppsspp",
       "bundleIdentifiers": [
@@ -22873,11 +23128,11 @@
         "workflowPath": ".github/workflows/update-app-project-a1255b6935dfb53d078e4968cad0b510.yml"
       },
       "backup": {
+        "version": "350e5c33886946707912d23804814d51e235d648",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-edcae94d17ae9fe7276837a5-57587937800b761b4a1ecca0f33b98ed2bd9ba47693744954f3d2c3378b88658.ipa",
         "sha256": "57587937800b761b4a1ecca0f33b98ed2bd9ba47693744954f3d2c3378b88658",
         "size": 1517822,
-        "version": "350e5c33886946707912d23804814d51e235d648",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "dev.dios.dishonored",
       "bundleIdentifiers": [
@@ -23084,11 +23339,11 @@
         "workflowPath": ".github/workflows/update-app-project-8ed085db26c2e1c1543e4527b0f8ee1a.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-b1b22945917537c71ae13fa0-db09912d80437f977af16e618f0a4fed768d14c790da19e4099e2c344ea46ca2.ipa",
-        "sha256": "db09912d80437f977af16e618f0a4fed768d14c790da19e4099e2c344ea46ca2",
-        "size": 4562979,
-        "version": "1.3.1",
-        "week": "2026-12-11"
+        "version": "v1.3.2",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-b1b22945917537c71ae13fa0-d10535f25e762cf3851818789abe8839d9e6c4c3c57913b8e3cdd907cf2fc6e1.ipa",
+        "sha256": "d10535f25e762cf3851818789abe8839d9e6c4c3c57913b8e3cdd907cf2fc6e1",
+        "size": 4678509,
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "novadev.iram-plus",
       "bundleIdentifiers": [
@@ -23537,11 +23792,11 @@
         "workflowPath": ".github/workflows/update-app-project-83b07021643b9ed0bd00b972e2fca6f6.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-094e2d1c7f10f66d8e8873b4-a3b92d8433647df43152727397ed852da637f6831ee9f882bd6f64b6f7b67b2d.ipa",
-        "sha256": "a3b92d8433647df43152727397ed852da637f6831ee9f882bd6f64b6f7b67b2d",
-        "size": 12394782,
-        "version": "v2.1.0",
-        "week": "2026-12-11"
+        "version": "v2.5.0-beta.1",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-094e2d1c7f10f66d8e8873b4-3f483572aae43d093cadb8b80c95c44720fbf378620f90595ae9157da11b60aa.ipa",
+        "sha256": "3f483572aae43d093cadb8b80c95c44720fbf378620f90595ae9157da11b60aa",
+        "size": 13199004,
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.mirazbakis.altload",
       "bundleIdentifiers": [
@@ -23968,11 +24223,11 @@
         "workflowPath": ".github/workflows/update-app-app-ba192a3bc30d4ad880b1d16cfd7aa733.yml"
       },
       "backup": {
+        "version": "6.4.1",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-5920d51111ad91756c52b2c3-ec279f53792f827d203f33daf59a2969b60eec6b7a3d919005a76e9ca65fd069.ipa",
         "sha256": "ec279f53792f827d203f33daf59a2969b60eec6b7a3d919005a76e9ca65fd069",
         "size": 48615556,
-        "version": "6.4.1",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "org.animeko.animeko",
       "catalogID": "app-ba192a3bc30d4ad880b1d16cfd7aa733",
@@ -24022,11 +24277,11 @@
         "workflowPath": ".github/workflows/update-app-project-d2b372b8cdc3db0c68349a8d5147eae4.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-f02447e6d5035157d5d68ddc-0f08ae3657b0338ae1ab49c8d029068556b39c2e9500680bb463e42e788a8fca.ipa",
-        "sha256": "0f08ae3657b0338ae1ab49c8d029068556b39c2e9500680bb463e42e788a8fca",
-        "size": 28853719,
-        "version": "v3.1.3",
-        "week": "2026-12-11"
+        "version": "v3.1.4",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-f02447e6d5035157d5d68ddc-c39629475018685e1100ba2c4ae430728ce85b554d644e116426412306551dba.ipa",
+        "sha256": "c39629475018685e1100ba2c4ae430728ce85b554d644e116426412306551dba",
+        "size": 29177806,
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.zephyr.breeze",
       "bundleIdentifiers": [
@@ -25494,11 +25749,11 @@
     {
       "appType": "Static",
       "backup": {
+        "version": "1.2.1",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-06266bc8dac47e86e3bb38e8-2d2374796cd8168e3bbb90dd9f496e616a17528448533647906ccfd10e94110f.ipa",
         "sha256": "2d2374796cd8168e3bbb90dd9f496e616a17528448533647906ccfd10e94110f",
         "size": 9222773,
-        "version": "1.2.1",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "xyz.cypwn.sm64ios-60fps",
       "catalogID": "app-c38b031da3634b479d744890e854500d",
@@ -25544,11 +25799,11 @@
         "workflowPath": ".github/workflows/update-app-project-190db1661397120e3e77eef33b5688f6.yml"
       },
       "backup": {
+        "version": "0.1.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-996880a4d8d6a5db8fa1c4ea-e03892003b15e9920b56570b9e772a3fa0ea30d1e483c1ed76bd6451240b0328.ipa",
         "sha256": "e03892003b15e9920b56570b9e772a3fa0ea30d1e483c1ed76bd6451240b0328",
         "size": 5422866,
-        "version": "0.1.0",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.utsuro.app",
       "bundleIdentifiers": [
@@ -25642,11 +25897,11 @@
         "workflowPath": ".github/workflows/update-app-project-4a1a129c09874263ac2e03acc0269a61.yml"
       },
       "backup": {
+        "version": "v0.4.3",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-86ae5f4e99639f83fb90e11b-6fc82df9a8cbe51ebda4322c7c80d1e0166837e9e3fbc0be0219e3ecb4c25631.ipa",
         "sha256": "6fc82df9a8cbe51ebda4322c7c80d1e0166837e9e3fbc0be0219e3ecb4c25631",
         "size": 10768794,
-        "version": "v0.4.3",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "io.github.jmillz269.ymir",
       "bundleIdentifiers": [
@@ -27758,11 +28013,11 @@
         "workflowPath": ".github/workflows/update-app-project-3c27f9223659f404df544efbe467a17a.yml"
       },
       "backup": {
+        "version": "v2.0.1",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-560ab92b88312f5196b8e5d5-bde131ff226a72e8517a3f3cfeb7bcb6fe88257c3b8836fee5f29fbc178a0281.ipa",
         "sha256": "bde131ff226a72e8517a3f3cfeb7bcb6fe88257c3b8836fee5f29fbc178a0281",
         "size": 28253477,
-        "version": "v2.0.1",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "org.vita3k.ios",
       "bundleIdentifiers": [
@@ -28054,11 +28309,11 @@
         "workflowPath": ".github/workflows/update-app-project-2080023ed46dc8c95d091f9c6d0673cb.yml"
       },
       "backup": {
+        "version": "v0.11.3-alpha.1",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-23b7a05ab2849e80eba7b432-a0ef4d1c6319259d9b16f428516959738b973036ca117575f5e790f7d6261823.ipa",
         "sha256": "a0ef4d1c6319259d9b16f428516959738b973036ca117575f5e790f7d6261823",
         "size": 63091400,
-        "version": "v0.11.3-alpha.1",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.varunsalian.debrifytv",
       "bundleIdentifiers": [
@@ -29451,11 +29706,11 @@
         "workflowPath": ".github/workflows/update-app-project-b416d05023df784e700b8ecc6bde8ca7.yml"
       },
       "backup": {
+        "version": "0.2",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-418a4cbba2857ec958fd4d4a-449173643ae67c926886c5320a279d8829603228c4085cef49af2f2db1d67869.ipa",
         "sha256": "449173643ae67c926886c5320a279d8829603228c4085cef49af2f2db1d67869",
         "size": 6928809,
-        "version": "0.2",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.roooot.lara",
       "bundleIdentifiers": [
@@ -29548,11 +29803,11 @@
         "workflowPath": ".github/workflows/update-app-project-659ed21b715288931fb5cb23b0d1033c.yml"
       },
       "backup": {
+        "version": "nightly",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-8c232848b2ed022d64823c79-69e0c9f2f302be9555c9f30a0c4cd1d367bf930d6743f3b138e6d6723192b903.ipa",
         "sha256": "69e0c9f2f302be9555c9f30a0c4cd1d367bf930d6743f3b138e6d6723192b903",
         "size": 2449921,
-        "version": "nightly",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.aigch.getMoreRam",
       "bundleIdentifiers": [
@@ -29649,11 +29904,11 @@
         "workflowPath": ".github/workflows/update-app-project-e033407c47c8b0e28c042be5a0e0e06c.yml"
       },
       "backup": {
+        "version": "dd1f8c58a171ac59c5813ba851df57364371498b",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-c6b92ea1991264c1cf139f25-be208fa3404f6e0335ac37d144f4e48b76039dd82fc7bbb14dc3826717991aff.ipa",
         "sha256": "be208fa3404f6e0335ac37d144f4e48b76039dd82fc7bbb14dc3826717991aff",
         "size": 56894772,
-        "version": "dd1f8c58a171ac59c5813ba851df57364371498b",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "dev.horizon.game",
       "bundleIdentifiers": [
@@ -30363,11 +30618,11 @@
         "workflowPath": ".github/workflows/update-app-project-d2dff9789ad212c53a39e57f69ebab7a.yml"
       },
       "backup": {
+        "version": "1.1",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-0671d1268079c6d481be5fdf-595c8c307206c789e607836e670a9290dbacc0c51a224934fd2fde002b190fce.ipa",
         "sha256": "595c8c307206c789e607836e670a9290dbacc0c51a224934fd2fde002b190fce",
         "size": 23558287,
-        "version": "1.1",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.stossy11.MeloCafe",
       "bundleIdentifiers": [
@@ -30435,11 +30690,11 @@
         "workflowPath": ".github/workflows/update-app-project-456cc1d171877aa5e7676440f0397fa9.yml"
       },
       "backup": {
+        "version": "1.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-31e997b22a2607325277ec5b-74175db269210374fb759bb231f49577fc73eade65d0c924c9f404601007615c.ipa",
         "sha256": "74175db269210374fb759bb231f49577fc73eade65d0c924c9f404601007615c",
         "size": 1286097,
-        "version": "1.0",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.betterxcloud.ios",
       "catalogID": "project-456cc1d171877aa5e7676440f0397fa9",
@@ -30491,11 +30746,11 @@
         "workflowPath": ".github/workflows/update-app-project-fdc77a241aad3c330e9604a96beb7f03.yml"
       },
       "backup": {
+        "version": "v1.1.3",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-1a1f33b6c73dac5374393797-db08c6ea79be0616e98fbb943e68442690be6bdf5b1c205697db0675c455aa9f.ipa",
         "sha256": "db08c6ea79be0616e98fbb943e68442690be6bdf5b1c205697db0675c455aa9f",
         "size": 5004856,
-        "version": "v1.1.3",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.shplash.modshelf",
       "bundleIdentifiers": [
@@ -30602,11 +30857,11 @@
         "workflowPath": ".github/workflows/update-app-project-8c7a4bebefdaead56d8a3e04f72fd3e4.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-fbcef85bf40836a3bda34fac-442c3238fc1e2de3eb5977461871ae5efedcdf3a4085890cfbddd6029b5f4224.ipa",
-        "sha256": "442c3238fc1e2de3eb5977461871ae5efedcdf3a4085890cfbddd6029b5f4224",
-        "size": 88985079,
-        "version": "46438e9",
-        "week": "2026-12-11"
+        "version": "0e2d7ab",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-fbcef85bf40836a3bda34fac-cb4fa2722da231d79949ece57531bed5dd92e0e3768384cff47865e66502f536.ipa",
+        "sha256": "cb4fa2722da231d79949ece57531bed5dd92e0e3768384cff47865e66502f536",
+        "size": 89069719,
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "ani.aayush262.dartotsu",
       "bundleIdentifiers": [
@@ -33045,11 +33300,11 @@
         "workflowPath": ".github/workflows/update-app-app-9ead8fb39fdc4c9786b9d435b49d668f.yml"
       },
       "backup": {
+        "version": "8.1.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-bcad383866f21c6b6da0402a-c7c68d0b74de3b91633f63f39f140f41bb1c5f28bef475d6066ee5af380ea649.ipa",
         "sha256": "c7c68d0b74de3b91633f63f39f140f41bb1c5f28bef475d6066ee5af380ea649",
         "size": 54475719,
-        "version": "8.1.0",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "science.xnu.undecimus",
       "catalogID": "app-9ead8fb39fdc4c9786b9d435b49d668f",
@@ -33206,11 +33461,11 @@
         "workflowPath": ".github/workflows/update-app-app-6b439c47dccf4e119eb3830467128a8e.yml"
       },
       "backup": {
+        "version": "2.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-27bf2a8853d6e237bbe58426-125d04684b1e15f5a562f5a4bfa18d79451af22bec475034df2c7c8538b2283f.ipa",
         "sha256": "125d04684b1e15f5a562f5a4bfa18d79451af22bec475034df2c7c8538b2283f",
         "size": 55929904,
-        "version": "2.0",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "app.reiko.zcontainer",
       "bundleIdentifiers": [
@@ -33345,11 +33600,11 @@
         "workflowPath": ".github/workflows/update-app-app-81207336549b4d02acc44d8b64148966.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-6f1e2a8b71dc6f3d6957a1a1-b52bd09be834638f8eb31ac236cd58bc415f9d5f586ba33c414e21bc734c716a.ipa",
-        "sha256": "b52bd09be834638f8eb31ac236cd58bc415f9d5f586ba33c414e21bc734c716a",
-        "size": 35180620,
-        "version": "3.7.1",
-        "week": "2026-12-11"
+        "version": "3.7.2",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-6f1e2a8b71dc6f3d6957a1a1-474b6245e75e4108d7b56e5b09170c82d10d50a92af3ee29bef9c6a457a156bf.ipa",
+        "sha256": "474b6245e75e4108d7b56e5b09170c82d10d50a92af3ee29bef9c6a457a156bf",
+        "size": 35310911,
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "app.reiko.zeus",
       "catalogID": "app-81207336549b4d02acc44d8b64148966",
@@ -33578,11 +33833,11 @@
         "workflowPath": ".github/workflows/update-app-app-8389198671814987a844a22f4cb16d67.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-0ac12e3d8cd43b840f60e59b-84d1e21ed870114a813f236065110bc0725454eb9613f1619e4e3dfc34d2ed13.ipa",
-        "sha256": "84d1e21ed870114a813f236065110bc0725454eb9613f1619e4e3dfc34d2ed13",
-        "size": 148645407,
-        "version": "0.441.0",
-        "week": "2026-12-11"
+        "version": "0.441.2",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-0ac12e3d8cd43b840f60e59b-dbb6314073bb00cd4d95b823be5920a54b547dc6f5772831b5b3b6b65da94281.ipa",
+        "sha256": "dbb6314073bb00cd4d95b823be5920a54b547dc6f5772831b5b3b6b65da94281",
+        "size": 148606630,
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.nianticlabs.pokemongo",
       "bundleIdentifiers": [
@@ -33664,11 +33919,11 @@
         "workflowPath": ".github/workflows/update-app-app-a8ad2e974fd443059d1c3b5625af66b1.yml"
       },
       "backup": {
+        "version": "2026.12.8",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-a1be94bf216401f3b65a66dd-c7b9e20efaae448548b427843296380bced7421e87790ff54409df26e8c83193.ipa",
         "sha256": "c7b9e20efaae448548b427843296380bced7421e87790ff54409df26e8c83193",
         "size": 110457692,
-        "version": "2026.12.8",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.ltchipotle.LemoNX",
       "bundleIdentifiers": [
@@ -33746,11 +34001,11 @@
         "workflowPath": ".github/workflows/update-app-project-3c42063e133e94a6a6927dd2f640d8cb.yml"
       },
       "backup": {
+        "version": "v26.70",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-3140a3c3bb717eb58bfdffc9-3209278c4fa89267a0233552c865998d4294c62f1fe0cd0f4b50036f3e27775a.ipa",
         "sha256": "3209278c4fa89267a0233552c865998d4294c62f1fe0cd0f4b50036f3e27775a",
         "size": 391962076,
-        "version": "v26.70",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.mojang.minecraftpe.hynis",
       "bundleIdentifiers": [
@@ -33881,11 +34136,11 @@
         "workflowPath": ".github/workflows/update-app-project-c73203d762aece296d92b42fa84683c7.yml"
       },
       "backup": {
+        "version": "build2_1",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-97dcc5bc141f961cf7c62c37-482310577e3a80c78222cbab3cf72264531394e01bb82605309daffef77f40e4.ipa",
         "sha256": "482310577e3a80c78222cbab3cf72264531394e01bb82605309daffef77f40e4",
         "size": 17250693,
-        "version": "build2_1",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.devz.persona4golden",
       "bundleIdentifiers": [
@@ -33966,11 +34221,11 @@
         "workflowPath": ".github/workflows/update-app-project-2b683ab30368a9600fd53fe715fbcda5.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-dabf3ee629f0c5b2b191d117-ce5e6d8e3a0f5e223d95b2b712006cda009c9d4cbd95a621a8e3b9e45f3b0ac3.ipa",
-        "sha256": "ce5e6d8e3a0f5e223d95b2b712006cda009c9d4cbd95a621a8e3b9e45f3b0ac3",
-        "size": 11537410,
-        "version": "v0.12.3",
-        "week": "2026-12-11"
+        "version": "v0.12.5",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-dabf3ee629f0c5b2b191d117-711f762e40f1604a981695e1bf00119d6668076bc5fa9ba3636c70c960a7c949.ipa",
+        "sha256": "711f762e40f1604a981695e1bf00119d6668076bc5fa9ba3636c70c960a7c949",
+        "size": 11639890,
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.defnf.icopc",
       "bundleIdentifiers": [
@@ -35038,11 +35293,11 @@
         "workflowPath": ".github/workflows/update-app-project-81c58f3fc13cfa78e87236712261c8e5.yml"
       },
       "backup": {
+        "version": "v0.1.0-beta.3",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-21026935dfafb9e83290beb1-739e5275adad7c2f3dc1bfee870c985c2c1982aad91b2b43013f37e929a753c4.ipa",
         "sha256": "739e5275adad7c2f3dc1bfee870c985c2c1982aad91b2b43013f37e929a753c4",
         "size": 30225537,
-        "version": "v0.1.0-beta.3",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "77emul.beta2",
       "bundleIdentifiers": [
@@ -35124,11 +35379,11 @@
         "workflowPath": ".github/workflows/update-app-project-e9243c37fc5b9e67692666a44209ed85.yml"
       },
       "backup": {
+        "version": "v0.1.3-alpha.6",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-dc81b240929f198edbe667c7-caf3be231ec7968ca337287d603d90b2674179a362715292d2ddb302d5cacb65.ipa",
         "sha256": "caf3be231ec7968ca337287d603d90b2674179a362715292d2ddb302d5cacb65",
         "size": 173835258,
-        "version": "v0.1.3-alpha.6",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.kuschqin.madeira.steamui",
       "bundleIdentifiers": [
@@ -35256,11 +35511,11 @@
         "workflowPath": ".github/workflows/update-app-project-a96370eac0527f527e8707a94666765a.yml"
       },
       "backup": {
+        "version": "1.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-704f0ea58e377778ea7f6446-8372ec8885f5510dd258b8201f180660975a7c86d2017eb1f61e25062e4e2d79.ipa",
         "sha256": "8372ec8885f5510dd258b8201f180660975a7c86d2017eb1f61e25062e4e2d79",
         "size": 1828906,
-        "version": "1.0",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.iSVG4.Bai",
       "catalogID": "project-a96370eac0527f527e8707a94666765a",
@@ -35312,11 +35567,11 @@
         "workflowPath": ".github/workflows/update-app-project-89132ca96fefd86ded3d81da828fffa6.yml"
       },
       "backup": {
+        "version": "65c7f75de0638ed3cf6eafccbede356e024644c3",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-490dfd2d1c5f738968f4b507-eed51337ae78ce8a174a16b0b78330e2286854c5bf80da125badf68d3cbfb6be.ipa",
         "sha256": "eed51337ae78ce8a174a16b0b78330e2286854c5bf80da125badf68d3cbfb6be",
         "size": 174221205,
-        "version": "65c7f75de0638ed3cf6eafccbede356e024644c3",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.gow3ios.app",
       "bundleIdentifiers": [
@@ -35539,11 +35794,11 @@
         "workflowPath": ".github/workflows/update-app-project-e065272d5820d1562f93989df1329bf3.yml"
       },
       "backup": {
+        "version": "v1.1.3",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-cb53f20ddc26d4814fe06b0d-905b5492001b3e7c1cf425a75d2cd3206e3c278612c2f6c02b1f3a9f69feffc0.ipa",
         "sha256": "905b5492001b3e7c1cf425a75d2cd3206e3c278612c2f6c02b1f3a9f69feffc0",
         "size": 31815793,
-        "version": "v1.1.3",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "dev.linuxrunner.app",
       "bundleIdentifiers": [
@@ -35672,11 +35927,11 @@
         "workflowPath": ".github/workflows/update-app-project-a3509749fdbe8400cd67bd26d7c7b890.yml"
       },
       "backup": {
+        "version": "v4.0.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-8a8b09966b3873bdc9395164-8444f3e0736ce0f5b665ed0d188289e705f2deb6779b907143e1e519db0c1695.ipa",
         "sha256": "8444f3e0736ce0f5b665ed0d188289e705f2deb6779b907143e1e519db0c1695",
         "size": 64758458,
-        "version": "v4.0.0",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.kdt.livecontainer",
       "bundleIdentifiers": [
@@ -35779,11 +36034,11 @@
         "workflowPath": ".github/workflows/update-app-project-61b334bea77b5be039d895edce897ab8.yml"
       },
       "backup": {
+        "version": "1.0.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-b18366b71f3013032915ea7d-ce56ddba3e471f41a2d5d0b99956aacc3c5f8caa733aa5ddbc2c8f3d634c5d93.ipa",
         "sha256": "ce56ddba3e471f41a2d5d0b99956aacc3c5f8caa733aa5ddbc2c8f3d634c5d93",
         "size": 29098040,
-        "version": "1.0.0",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.devz.skate2",
       "catalogID": "project-61b334bea77b5be039d895edce897ab8",
@@ -35835,11 +36090,11 @@
         "workflowPath": ".github/workflows/update-app-project-022a76d64292cbea88b32fd75a7f3451.yml"
       },
       "backup": {
+        "version": "1.0.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-95fbdfe429cc595a64a2866c-95191959ad44ade508e7f3d0017976f95cf1a4d44ce8e60c29fe5dcbf59f6220.ipa",
         "sha256": "95191959ad44ade508e7f3d0017976f95cf1a4d44ce8e60c29fe5dcbf59f6220",
         "size": 43488206,
-        "version": "1.0.0",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.devz.sonicgenerations",
       "catalogID": "project-022a76d64292cbea88b32fd75a7f3451",
@@ -35891,11 +36146,11 @@
         "workflowPath": ".github/workflows/update-app-project-e77446e3cb1fc908363cb7c5d877b8a8.yml"
       },
       "backup": {
+        "version": "30",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-61ceea8acb1b207bde534339-98bc39c88161da1671eda56bd4139c85507b9089a8fdae80b333e975b88438f9.ipa",
         "sha256": "98bc39c88161da1671eda56bd4139c85507b9089a8fdae80b333e975b88438f9",
         "size": 55348740,
-        "version": "30",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.opa334.Dopamine-roothide",
       "bundleIdentifiers": [
@@ -36344,11 +36599,11 @@
         "workflowPath": ".github/workflows/update-app-project-83d98e759e50eaec64a233689e3f9aef.yml"
       },
       "backup": {
+        "version": "ios-jit-128.9955",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-683644b98e28ed1ebcca6b85-162b0f13f12ddd1faff4186178ebdf06fe8b50119c435ec60f518e3666328757.ipa",
         "sha256": "162b0f13f12ddd1faff4186178ebdf06fe8b50119c435ec60f518e3666328757",
         "size": 77587720,
-        "version": "ios-jit-128.9955",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.llayerlinux.LSX4RuntimeProbe",
       "bundleIdentifiers": [
@@ -36630,11 +36885,11 @@
         "workflowPath": ".github/workflows/update-app-project-2f6459366580662a6ad0edd66b89cd63.yml"
       },
       "backup": {
+        "version": "1.0.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-712cfb1c79bc461761bfedf8-b64947df0aadc9aa00322ae74039f045f07c11a848feab44bde4380e4335da6d.ipa",
         "sha256": "b64947df0aadc9aa00322ae74039f045f07c11a848feab44bde4380e4335da6d",
         "size": 28855977,
-        "version": "1.0.0",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.devz.freeridersrecompiled",
       "catalogID": "project-2f6459366580662a6ad0edd66b89cd63",
@@ -36686,11 +36941,11 @@
         "workflowPath": ".github/workflows/update-app-project-627f0920df1c66e518f4a2180c5e46a9.yml"
       },
       "backup": {
+        "version": "0.0.11",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-4ccccb85f745ef57098c241f-bc640a83a01de8a623c16fb0b5977edf16ac6010b61c9c2489ae334d3db3c0d7.ipa",
         "sha256": "bc640a83a01de8a623c16fb0b5977edf16ac6010b61c9c2489ae334d3db3c0d7",
         "size": 267033667,
-        "version": "0.0.11",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.neogamelab.neostation",
       "bundleIdentifiers": [
@@ -36897,11 +37152,11 @@
         "workflowPath": ".github/workflows/update-app-project-067687253ada6abecedacc3f9faf730d.yml"
       },
       "backup": {
+        "version": "1.0.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-dd4661882b86ff2528ddfbec-a4eaa970bee587ffa1ca4dbbe9752b80cb4d9f638cecad4c855a6f91a0a5d522.ipa",
         "sha256": "a4eaa970bee587ffa1ca4dbbe9752b80cb4d9f638cecad4c855a6f91a0a5d522",
         "size": 35806088,
-        "version": "1.0.0",
-        "week": "2026-12-11"
+        "week": "2026-12-18"
       },
       "bundleIdentifier": "com.devz.sonic2006",
       "catalogID": "project-067687253ada6abecedacc3f9faf730d",
@@ -43438,12 +43693,12 @@
           "version": "v6.8.1"
         },
         {
-          "version": "12.51",
-          "date": "2026-12-10T22:04:15Z",
-          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.2/NeoFreeBird-sideloaded-Twitter_7.4.2_12.51.ipa",
-          "size": 295337284,
+          "version": "12.53",
+          "date": "2026-12-17T18:54:31Z",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.12.0/NeoFreeBird-sideloaded-Twitter_6.12.0_12.53.ipa",
+          "size": 307178053,
           "releaseChannel": "release",
-          "localizedDescription": "# Version 7.4.2\r\n\r\n## Fixes\r\n- Fixed tweets and replies being unable to be sent\r\n- Fixed extremely slow loading times by @tristanpinto in https://github.com/NeoFreeBird/app/pull/369\r\n\r\n## New Contributors\r\n* @tristanpinto made their first contribution in https://github.com/NeoFreeBird/app/pull/369\r\n\r\n**Full Changelog**: https://github.com/NeoFreeBird/app/compare/v7.4.1...v7.4.2",
+          "localizedDescription": "# Version 6.12.0\r\n\r\n## New Features\r\n- Updated X to 12.53\r\n- Updated the “Copy Profile Details” menu to use the newer menu design\r\n- Added an option to download only audio from a video\r\n- Added an option to change the format of the date and time a user joined by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/409\r\n- Added an option to open the app to the “Following” tab by default\r\n\r\n## Fixes\r\n- Fixed an Apple Account sign-in prompt showing up during some launches by @imkrin in https://github.com/NeoFreeBird/app/pull/384\r\n- Fixed share sheets showing up in the wrong places on iPads\r\n- Fixed the Tenor module not replacing GIPHY results\r\n- Fixed tracking params not being stripped from share sheet shares to other apps\r\n- Fixed the Twitter logo changing size when the startup zoom animation plays\r\n- Fixed Liquid Glass tab labels not hiding when the bar minimizes by @ph1leas-f0gg in https://github.com/NeoFreeBird/app/pull/403\r\n\r\n## Localizations\r\n* Update French translations [2026-12-12] by @jleroy in https://github.com/NeoFreeBird/app/pull/381\r\n* i18n(ar): translate custom refresh sound strings by @ipapplus in https://github.com/NeoFreeBird/app/pull/382\r\n* Update login title and add retry message in Japanese by @so-5699 in https://github.com/NeoFreeBird/app/pull/391\r\n* l10n(de): add missing German translations by @ph1leas-f0gg in https://github.com/NeoFreeBird/app/pull/407\r\n* Update Brazilian and European Portuguese localizations by @Lucas25Pedrosa in https://github.com/NeoFreeBird/app/pull/410\r\n* L10n/ja cda435b v2 by @so-5699 in https://github.com/NeoFreeBird/app/pull/413\r\n* zh-Hant by @mumuisdog in https://github.com/NeoFreeBird/app/pull/415\r\n\r\n## New Contributors\r\n* @imkrin made their first contribution in https://github.com/NeoFreeBird/app/pull/384\r\n* @nonenoobgamer-lab made their first contribution in https://github.com/NeoFreeBird/app/pull/386\r\n* @ph1leas-f0gg made their first contribution in https://github.com/NeoFreeBird/app/pull/387\r\n\r\n**Full Changelog**: https://github.com/NeoFreeBird/app/compare/v6.11.1...v6.12.0",
           "ipaBundleIdentifier": "com.atebits.Tweetie2"
         }
       ]
@@ -43482,12 +43737,24 @@
       "name": "NeoFreeBird-sideloaded-Twitter",
       "status": {
         "state": "healthy",
-        "checkedAt": "2026-12-17T18:54:54Z",
-        "checkedDownloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.5.0/NeoFreeBird-sideloaded-Twitter_7.5.0_12.53.ipa",
+        "checkedAt": "2026-12-17T18:59:58Z",
+        "checkedDownloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.12.0/NeoFreeBird-sideloaded-Twitter_6.12.0_12.53.ipa",
         "message": "Updated after package verification"
       },
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v6.12.0",
+          "date": "2026-12-17T18:54:31Z",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.12.0/NeoFreeBird-sideloaded-Twitter_6.12.0_12.53.ipa",
+          "upstreamAssetURL": "https://github.com/NeoFreeBird/app/releases/download/v6.12.0/NeoFreeBird-sideloaded-Twitter_6.12.0_12.53.ipa",
+          "size": 307178053,
+          "sha256": "6b543610bad9c2796377a6e1843788184629c4e10d2f9cfd7f7fd7d35eceb417",
+          "ipaBundleIdentifier": "com.atebits.Tweetie2",
+          "sourceAssetName": "NeoFreeBird-sideloaded-Twitter_6.12.0_12.53.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "29"
+        },
         {
           "version": "v7.5.0",
           "date": "2026-12-17T18:53:24Z",
@@ -60091,12 +60358,12 @@
       "versions": [
         {
           "version": "1.3.3",
-          "date": "2026-12-13T17:02:43Z",
-          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B3/BiliSail-1.3.3%2B3-ios-arm64-unsigned.ipa",
-          "size": 48758536,
-          "buildVersion": "3",
+          "date": "2026-12-17T14:51:11Z",
+          "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B7/BiliSail-1.3.3%2B7-ios-arm64-unsigned.ipa",
+          "size": 48892563,
+          "buildVersion": "7",
           "releaseChannel": "release",
-          "localizedDescription": "> **⚠️ 重要提醒**\r\n>\r\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\r\n>\r\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\r\n\r\n**BiliSail 1.3.3+3 · 追番时间表与影视筛选 ⛵**\r\n\r\n本次汇总自 1.3.3+2 以来的更新。番剧、国创和放映厅新增筛选与最近追看，番剧和国创可按日期查看更新。播放方面修复部分在线分轨视频缓冲后失声的问题，Windows 新增自动切换系统 HDR 的选项。\r\n\r\n**🎬 番剧、国创与放映厅**\r\n\r\n- **筛选与排序** 在推荐、索引及放映厅各分类中，可按页面提供的地区、风格、年份、付费类型等条件筛选。切换筛选或排序时保留当前位置，方便继续浏览。\r\n- **追番时间表** 番剧与国创各有独立排期，默认显示今天。有集号的排期可直达对应集。\r\n- **最近追看与海报角标** 登录后可在推荐页继续最近追番或追剧，点「查看全部」可按想看、在看、看过筛选。海报右上角显示服务端提供的角标。\r\n\r\n**🛠️ 播放与窗口**\r\n\r\n- **缓冲后失声恢复** 当在线 DASH 视频已经继续播放而音轨仍无数据时，确认音轨异常后自动尝试恢复，并保留当前倍速与播放位置。\r\n- **Windows 自动切换系统 HDR** 在「设置 → 播放 → 视频编解码 → 自动切换系统 HDR」可选「仅全屏」或「始终自动」，默认关闭。退出对应播放状态后，会还原本次由 BiliSail 开启的系统 HDR。\r\n- **独立播放窗口** Windows 和 macOS 的独立播放窗采用与主窗相同的最小尺寸。macOS 双标签页模式下，播放窗恢复按系统偏好与主窗合并为原生标签。\r\n\r\n**💬 动态、历史与界面**\r\n\r\n- **动态 UP 主列表** 动态和视频动态可在「最近更新」与「全部关注」之间切换，保留当前选中的 UP 主。\r\n- **观看历史与收藏刷新** 返回历史记录、稍后再看或我的收藏时，会刷新当前列表并保留筛选。历史卡片直接显示云端观看进度，省去逐条补查详情。影视和课程卡片可点击具体集名继续观看。\r\n- **稍后再看队列** 从稍后再看进入播放后，把相关推荐加入稍后再看会同步更新当前播放与投屏列表。按顺序浏览时，新加入的视频排在最前。\r\n- **导航与全文提示** 各平台默认使用单标签页，升级时保留已保存的导航模式。应用方向设置中标明「自动」为推荐选项。「设置 → 外观 → 显示全文提示」可控制悬停或长按时的全文提示，Android 和 iOS 默认关闭，其他平台默认开启。修复宽屏顶栏切换标签时短暂闪黑。\r\n\r\n**📦 下载与平台**\r\n\r\n- **桌面下载目录** Windows、macOS 和 Linux 可在「下载 → 下载设置 → 自定义下载目录」通过系统选择器选择文件夹。新目录用于后续任务，已有任务仍可从原位置继续下载和播放。\r\n- **应用图标** Android 8.0 及以上使用自适应桌面图标，减少不同形状的遮罩裁切。调整 iOS、iPadOS 和 macOS 图标留白。\r\n\r\n完整更新范围：[v1.3.3+2 → v1.3.3+3](https://github.com/CKopoer/BiliSail/compare/v1.3.3%2B2...1fdd181ef6ea8c2a0374151a9d9266790c727dea)\r\n\r\n国内下载：[夸克网盘](https://pan.quark.cn/s/ffceda8afc83)\r\n\r\n**📦 构建与安装说明**\r\n\r\n- 源码提交：1fdd181ef6ea8c2a0374151a9d9266790c727dea\r\n- Flutter stable；各平台 SDK、签名信息及 mux 源码归档见 [Actions 构建记录](https://github.com/CKopoer/BiliSail/actions/runs/49137057761) 中所列的来源构建产物。\r\n- BiliSail-1.3.3+3-release-bundle.zip 汇总本次所选平台的安装包、签名公钥证书、构建信息、mux 源码归档、SHA-256 校验文件与第三方说明，可一次下载。\r\n- Windows 同时提供 MSIX、MSI 和 EXE 安装包；EXE 内嵌同一 MSI，任选一种安装。MSI 向导可选择安装目录，EXE 通过 Options → Browse 选择，升级默认沿用原目录。三者复用同一签名证书，测试签名需先信任包旁的 .cer。\r\n- Android 复用仓库配置的固定 release keystore；macOS 仅 ad-hoc 签名，未 notarize。\r\n- macOS 分别提供 Apple Silicon arm64 与 Intel x64 DMG，按芯片选择；打开后将 BiliSail.app 拖到 Applications 安装。\r\n- iOS 提供 arm64 未签名 IPA，安装前须使用自己的 Apple 证书及 provisioning profile 签名。\r\n- Linux x64 提供 AppImage、DEB 和 Flatpak。AppImage 和 DEB 以 Ubuntu 24.04 为基线，可在下载目录运行 sudo apt install ./BiliSail-1.3.3+3-linux-x64.deb 安装 DEB。Flatpak 使用 Freedesktop 25.08 runtime。优先使用原生 Wayland，兼容 X11 桌面。登录需可用的系统 Secret Service。\r\n- 构建成功不等于各平台播放验收；正式分发前仍需完成签名、资源许可和设备验证。",
+          "localizedDescription": "> **⚠️ 重要提醒**\r\n>\r\n> **默认界面字体已从 HarmonyOS Sans 改为抖音美好体。** 从旧版升级时，原先保存为 HarmonyOS Sans 的界面字体会自动切换一次。想继续使用原字体，可在「设置 → 外观 → 界面字体」选回 **HarmonyOS Sans**，后续启动和升级都会保留这项选择。\r\n>\r\n> **从 1.3.0 及更早版本升级后，需要重新登录哔哩哔哩账号才能正常使用 App 推荐。** 登录后，请前往「设置 → 推荐流 → 推荐来源」选择 **App 推荐**。\r\n\r\n**BiliSail 1.3.3+7 · 移动端播放器、消息与下载 ⛵**\r\n\r\n本次汇总自 1.3.3+2 以来的更新。Android 和 iOS 播放器新增全屏锁定与视频截帧，番剧和国创新增追番时间表。消息中心调整了未读角标与已读操作，新下载按视频标题命名。\r\n\r\n**📱 移动端播放器**\r\n\r\n- **自适应播放控件** Android 和 iOS 的标准界面会按横竖屏和可用空间排布控件。全屏可显示标题、时间和电量，长标题可滚动查看。上下布局中的 4:3 和近方形视频也能下拉展开，直到画面铺满宽度或达到页面高度上限。\r\n- **全屏锁定与视频截帧** 全屏可用左侧按钮锁定播放控件。锁定后轻点画面可唤出解锁键，按一次返回也可解锁。支持的 SDR 视频可截取当前画面并保存到系统相册，自动排除弹幕、字幕和控件。紧凑布局的截帧入口在「更多」里。\r\n- **iOS 亮度与音量手势** 滑动亮度直接调节屏幕亮度，可在控制中心看到变化。修复冷启动后首次滑动调节系统音量可能失败的问题。\r\n\r\n**🎬 番剧、国创与放映厅**\r\n\r\n- **筛选与排序** 推荐、索引和放映厅各分类可按页面提供的地区、风格、年份、付费类型等条件筛选。切换筛选或排序时保留浏览位置。\r\n- **追番时间表** 番剧与国创各有独立排期，默认显示今天。有集号的排期可直达对应集。\r\n- **最近追看与海报角标** 登录后可在推荐页继续最近追番或追剧，点「查看全部」可按想看、在看、看过筛选。海报显示服务端提供的角标。\r\n\r\n**🛠️ 播放与窗口**\r\n\r\n- **播放失声恢复** 部分在线 DASH 视频缓冲后若画面已继续播放而音轨仍无数据，播放器会尝试恢复音频并保留位置与倍速。iOS 修复连续滑动精选视频时，旧播放器关闭可能打断当前声音的问题。\r\n- **Windows 自动切换系统 HDR** 在「设置 → 播放 → 视频编解码 → 自动切换系统 HDR」可选「仅全屏」或「始终自动」，默认关闭。离开相应播放状态后，会还原本次由 BiliSail 开启的系统 HDR。\r\n- **独立播放窗口** Windows 和 macOS 的独立播放窗采用与主窗相同的最小尺寸。macOS 双标签页模式下，播放窗恢复按系统偏好与主窗合并为原生标签。\r\n\r\n**💬 消息与私信**\r\n\r\n- **未读角标** 首页头像和账号菜单汇总私信、回复、提及、赞和系统通知。进入消息页会清除首页提示，页面内继续显示各类通知和会话自己的未读状态。\r\n- **会话与助手入口** App 会话可打开未关注人、陌生人、粉丝团、客服、AI 等折叠列表。创作助手和新增粉丝等受支持的官方页面可在应用内查看。\r\n- **已读与会话管理** 打开通知或会话后会按类型同步已读。可单独标记私聊为已读，支持整页已读的列表会在操作前确认。置顶、免打扰和移除会话的成功提示会自动消失。\r\n\r\n**🧭 动态、历史与界面**\r\n\r\n- **动态 UP 主列表** 动态和视频动态可在「最近更新」与「全部关注」间切换，并保留当前选中的 UP 主。\r\n- **观看历史、稍后再看与收藏** 返回列表时会刷新并保留筛选。历史卡片直接显示云端进度，影视和课程可点击集名继续观看。从稍后再看进入播放后，把相关推荐加入稍后再看会同步更新播放与投屏队列，顺序模式下新加入的视频排在最前。\r\n- **导航与全文提示** 各平台默认使用单标签页，升级时保留已选模式。应用方向设置将「自动」标为推荐选项。「设置 → 外观 → 显示全文提示」可控制悬停或长按时的全文提示，Android 和 iOS 默认关闭，其他平台默认开启。\r\n- **宽屏顶栏与推荐卡片** 修复宽屏顶栏切换标签时的短暂闪黑。推荐角标会利用 UP 主名称旁的空余宽度，减少文字截断。\r\n\r\n**📦 下载与平台**\r\n\r\n- **按标题保存下载** 新任务使用视频标题命名文件夹和媒体文件，多 P 与影视会带上对应分 P 或集名。同名任务会使用带编号的独立文件夹。已有任务沿用原路径，仍可续传和离线播放。\r\n- **桌面下载目录** Windows、macOS 和 Linux 可在「下载 → 下载设置 → 自定义下载目录」通过系统选择器指定后续任务的位置。\r\n- **Linux VA-API 兼容性** Flatpak 使用 Freedesktop Runtime 的 VA-API 库，DEB 使用系统库，AppImage 优先使用宿主库并带有备用库，以改善显卡驱动兼容性。[反馈 #237](https://github.com/CKopoer/BiliSail/issues/237)\r\n- **应用图标** Android 8.0 及以上使用自适应图标，减少不同形状的桌面遮罩裁切。iOS、iPadOS 和 macOS 调整了图标留白。\r\n\r\n完整更新范围见 [v1.3.3+2 → v1.3.3+7](https://github.com/CKopoer/BiliSail/compare/v1.3.3%2B2...cd73ba0de0b6057f980686686d16dbce45c432ae)\r\n\r\n国内下载见 [夸克网盘](https://pan.quark.cn/s/ffceda8afc83)\r\n\r\n**📦 构建与安装说明**\r\n\r\n- 源码提交：cd73ba0de0b6057f980686686d16dbce45c432ae\r\n- Flutter stable；各平台 SDK、签名信息及 mux 源码归档见 [Actions 构建记录](https://github.com/CKopoer/BiliSail/actions/runs/50039906195) 中所列的来源构建产物。\r\n- BiliSail-1.3.3+7-release-bundle.zip 汇总本次所选平台的安装包、签名公钥证书、构建信息、mux 源码归档、SHA-256 校验文件与第三方说明，可一次下载。\r\n- Windows 同时提供 MSIX、MSI 和 EXE 安装包；EXE 内嵌同一 MSI，任选一种安装。MSI 向导可选择安装目录，EXE 通过 Options → Browse 选择，升级默认沿用原目录。三者复用同一签名证书，测试签名需先信任包旁的 .cer。\r\n- Android 复用仓库配置的固定 release keystore；macOS 仅 ad-hoc 签名，未 notarize。\r\n- macOS 分别提供 Apple Silicon arm64 与 Intel x64 DMG，按芯片选择；打开后将 BiliSail.app 拖到 Applications 安装。\r\n- iOS 提供 arm64 未签名 IPA，安装前须使用自己的 Apple 证书及 provisioning profile 签名。\r\n- Linux x64 提供 AppImage、DEB 和 Flatpak。AppImage 和 DEB 以 Ubuntu 24.04 为基线，可在下载目录运行 sudo apt install ./BiliSail-1.3.3+7-linux-x64.deb 安装 DEB。Flatpak 使用 Freedesktop 25.08 runtime。优先使用原生 Wayland，兼容 X11 桌面。登录需可用的系统 Secret Service。\r\n- 正式分发前仍需完成各平台签名、资源许可和设备验证。",
           "ipaBundleIdentifier": "dev.bilisail.bilisail"
         }
       ],
@@ -60541,12 +60808,12 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.3.1",
-          "date": "2026-12-17T05:09:58Z",
-          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.3.1/Getipa-unsigned.ipa",
-          "size": 1805174,
+          "version": "1.3.3",
+          "date": "2026-12-17T16:28:16Z",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.3.3/Getipa-unsigned.ipa",
+          "size": 2082516,
           "releaseChannel": "release",
-          "localizedDescription": "Getipa v1.3.1 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
+          "localizedDescription": "Getipa v1.3.3 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
           "ipaBundleIdentifier": "com.sngx.getipa"
         }
       ],
