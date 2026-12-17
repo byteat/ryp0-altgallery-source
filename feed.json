@@ -53,6 +53,17 @@
           "releaseChannel": "release",
           "localizedDescription": "- **Anti-Reselling & Disclaimer**: Added clear anti-reselling notices and legal disclaimers.\r\n- **Fixed Plaintext MFi-v3 Credential Exposure in IPA**: Removed plaintext `MFi/` files from the `.ipa` bundle and switched to encrypted embedded credential protection.\r\n- **Comprehensive AI-Assisted UI & UX Polish**: Refined the UI and interaction experience across all screens with AI assistance for a cleaner interface and smoother, friendlier interactions.\r\n- **Anti-Snapback & Background Keep-Alive Enhancements**: Eliminated void-fix gaps during live updates and soft reconnects, added high-authority distant NMEA output, smooth micro-drift, `CLBackgroundActivitySession` authorization guards, and expanded `gs-loc` anti-snapback rules.\r\n- **Copy & Localization Refinements**: Polished user-facing copy across all 6 languages into clear, plain guidance and added Settings navigation hints to the PiP refresh overlay.",
           "ipaBundleIdentifier": "com.ireloc.ios"
+        },
+        {
+          "version": "1.1.0",
+          "date": "2026-12-10T12:55:50Z",
+          "downloadURL": "https://dl.ireloc.com/iReloc-v1.1.0.ipa",
+          "size": 6845016,
+          "buildVersion": "10",
+          "releaseChannel": "release",
+          "localizedDescription": "- 优化所有页面的 UI 与交互体验\n- 优化定位防回弹与后台保活稳定性\n- 优化多语言文案与悬浮窗路径提示",
+          "sha256": "4e2f6de6094b714fdfedfa8fe96e727113119e69827262a8657aa75ea6bff8b3",
+          "ipaBundleIdentifier": "com.ireloc.ios"
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.ireloc.ios-4e2f6de6094b.png",
@@ -47584,9 +47595,9 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "org-zhaohe-miniwatts-c828cf18",
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/ResistanceTo/MiniWatts/actions/runs/42352947828",
+        "configId": "org-zhaohe-miniwatts-c828cf18",
+        "sourceURL": "https://github.com/ResistanceTo/MiniWatts/actions/runs/49987100735",
         "workflowPath": ".github/workflows/update-app-org-zhaohe-miniwatts-c828cf18.yml"
       },
       "backup": {
@@ -47613,13 +47624,25 @@
       "name": "MiniWatts",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.1/MiniWatts-unsigned.ipa",
-        "checkedAt": "2026-12-17T03:23:51Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-zhaohe-miniwatts-c828cf18-43773f8df8cf6b4774c45b437cdeb81168cdf91a-98d756d8b51a.ipa",
+        "checkedAt": "2026-12-17T06:01:03Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "GitHub project request: ResistanceTo/MiniWatts.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "43773f8df8cf6b4774c45b437cdeb81168cdf91a",
+          "date": "2026-12-17T05:51:52Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-zhaohe-miniwatts-c828cf18-43773f8df8cf6b4774c45b437cdeb81168cdf91a-98d756d8b51a.ipa",
+          "size": 3517705,
+          "sha256": "98d756d8b51ac3a748475148fbc0cf99fedb1a6bc3153a87b9dfa98cb60e6776",
+          "upstreamAssetURL": "https://api.github.com/repos/ResistanceTo/MiniWatts/actions/artifacts/17085877226/zip",
+          "sourceAssetName": "MiniWatts-unsigned.ipa",
+          "ipaBundleIdentifier": "org.zhaohe.MiniWatts",
+          "releaseChannel": "actions",
+          "buildVersion": "25"
+        },
         {
           "buildVersion": "23",
           "date": "2026-12-06T05:02:49Z",
@@ -47639,7 +47662,8 @@
           "size": 3374224,
           "sourceAssetName": "MiniWatts-unsigned.ipa",
           "upstreamAssetURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.7.0/MiniWatts-unsigned.ipa",
-          "version": "v1.7.0"
+          "version": "v1.7.0",
+          "ipaBundleIdentifier": "org.zhaohe.MiniWatts"
         },
         {
           "buildVersion": "22",
@@ -56799,9 +56823,9 @@
         ]
       },
       "automation": {
-        "configId": "xenios",
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/xenios-jp/XeniOS/releases/tag/release-v2.3.5-build-12326",
+        "configId": "xenios",
+        "sourceURL": "https://github.com/xenios-jp/XeniOS/releases/tag/release-v2.4.0-build-12426",
         "workflowPath": ".github/workflows/update-app-xenios.yml"
       },
       "backup": {
@@ -56827,13 +56851,25 @@
       "name": "Xenios",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.3.5-build-12326-d5f30d9cf8d7.ipa",
-        "checkedAt": "2026-12-17T03:23:51Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.0-build-12426-07e884ae17fe.ipa",
+        "checkedAt": "2026-12-17T06:47:01Z",
+        "message": "Updated by private automation"
       },
       "tintColor": "#FF5733",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "release-v2.4.0-build-12426",
+          "date": "2026-12-17T06:45:00Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.0-build-12426-07e884ae17fe.ipa",
+          "size": 46116679,
+          "sha256": "07e884ae17fe1f1594d1252994e5201840e7307be33d1ba2195a48641a0b0ebf",
+          "upstreamAssetURL": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.0-build-12426/xenios_ios_iphone_ipad.ipa",
+          "sourceAssetName": "xenios_ios_iphone_ipad.ipa",
+          "ipaBundleIdentifier": "com.xenios.jp",
+          "releaseChannel": "release",
+          "buildVersion": "12426"
+        },
         {
           "buildVersion": "12326",
           "date": "2026-11-26T14:30:13Z",

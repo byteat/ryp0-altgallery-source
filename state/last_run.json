@@ -1,17 +1,17 @@
 {
-  "startedAt": "2026-12-17T05:50:02Z",
+  "startedAt": "2026-12-17T07:57:43Z",
   "finishedAt": null,
   "status": "ok",
   "counts": {
     "primaryApps": 260,
-    "secondaryApps": 138,
-    "matchedApps": 63,
+    "secondaryApps": 139,
+    "matchedApps": 64,
     "importedApps": 75,
     "totalApps": 335,
-    "addedVersions": 60,
+    "addedVersions": 61,
     "skippedIdenticalVersions": 5,
-    "totalVersions": 4051,
-    "conflicts": 155,
+    "totalVersions": 4054,
+    "conflicts": 159,
     "duplicateBidGroups": 10,
     "duplicateBidEntries": 21,
     "primaryDuplicateBidGroups": 10,
@@ -19,7 +19,7 @@
     "preservePrimaryVerbatim": true,
     "strictRyP0Fields": true,
     "conflictPolicy": "merge",
-    "sha256": "c331ab079e6afdc599c6d8717af9ede22d30e72a11c5336f335229b4a4ab7f13"
+    "sha256": "87d65cd813632f3bebc0ecb7b34b43464ab611871321b3739709a133f8177810"
   },
   "sources": {
     "ryp0": {
@@ -52,6 +52,14 @@
       "matched": 0,
       "imported": 1
     },
+    "ireloc": {
+      "url": "https://ireloc.com/api/source.json",
+      "type": "altstore-json",
+      "status": "ok",
+      "apps": 1,
+      "matched": 1,
+      "imported": 0
+    },
     "wqguard": {
       "url": "https://github.com/Kianuni/WQGuard",
       "type": "github-releases",
@@ -77,5 +85,5 @@
       "imported": 1
     }
   },
-  "feedSha256": "c331ab079e6afdc599c6d8717af9ede22d30e72a11c5336f335229b4a4ab7f13"
+  "feedSha256": "87d65cd813632f3bebc0ecb7b34b43464ab611871321b3739709a133f8177810"
 }
