@@ -29,6 +29,12 @@
       "required": false
     },
     {
+      "name": "ireloc",
+      "url": "https://ireloc.com/api/source.json",
+      "schema": "altstore",
+      "required": false
+    },
+    {
       "name": "wqguard",
       "type": "github-releases",
       "repo": "Kianuni/WQGuard",

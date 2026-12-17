@@ -57,9 +57,10 @@ DolphiniOS `5.0.0b6`：主源该版本有两条记录，一条 `buildVersion` �
 | 2 | `altgallery` | `https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json` | 68 应用 / 69 版本 | MIT |
 | 3 | `one` | `https://raw.githubusercontent.com/ios151/One-releases/main/altsource.json` | 1 应用 / 18 版本 | 未声明 |
 | 4 | `insav` | `https://raw.githubusercontent.com/ios151/Insav-releases/main/altsource.json` | 1 应用 / 6 版本 | 未声明 |
-| 5 | `wqguard` | `https://github.com/Kianuni/WQGuard` | 1 应用 / 1 版本（v1.2.1） | MIT |
-| 6 | `reloc` | `https://github.com/Reukix/Reloc` | 1 应用 / 1 版本（v1.0.0） | AGPL-3.0 |
-| 7 | `dshgo` | `https://github.com/ccch1mneyyy/dsh-Go` | 1 应用 / 5 版本（v1.2.0–v1.5.0） | AGPL-3.0 |
+| 5 | `ireloc` | `https://ireloc.com/api/source.json` | 1 应用 / 1 版本（v1.1.0） | 未声明 |
+| 6 | `wqguard` | `https://github.com/Kianuni/WQGuard` | 1 应用 / 1 版本（v1.2.1） | MIT |
+| 7 | `reloc` | `https://github.com/Reukix/Reloc` | 1 应用 / 1 版本（v1.0.0） | AGPL-3.0 |
+| 8 | `dshgo` | `https://github.com/ccch1mneyyy/dsh-Go` | 1 应用 / 5 版本（v1.2.0–v1.5.0） | AGPL-3.0 |
 
 许可证取自 GitHub API `license` 字段。
 
@@ -283,6 +284,7 @@ appsource-sync/
 | `Sami-Wali/ryP0` | 未声明 |
 | `ios151/One-releases` | 未声明 |
 | `ios151/Insav-releases` | 未声明 |
+| `ireloc.com` | 未声明 |
 
 `feed.json` 内容构成：
 
@@ -304,6 +306,8 @@ appsource-sync/
 "Sami-Wali/ryP0: ryP0 Is a Modern iOS App Library for Discovering, Downloading, and Managing IPA Files." *GitHub*, https://github.com/Sami-Wali/ryP0. Accessed 13 Nov. 2026.
 
 *AltGallery all-apps.json*, https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json. Accessed 13 Nov. 2026.
+
+*iReloc source.json*, https://ireloc.com/api/source.json. Accessed 17 Dec. 2026.
 
 *Insav-releases altsource.json*, https://raw.githubusercontent.com/ios151/Insav-releases/main/altsource.json. Accessed 13 Nov. 2026.
 
