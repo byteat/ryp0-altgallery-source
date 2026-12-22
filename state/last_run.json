@@ -1,16 +1,16 @@
 {
-  "startedAt": "2026-12-22T15:52:22Z",
+  "startedAt": "2026-12-22T17:13:44Z",
   "finishedAt": null,
   "status": "ok",
   "counts": {
     "primaryApps": 270,
-    "secondaryApps": 149,
+    "secondaryApps": 150,
     "matchedApps": 65,
-    "importedApps": 84,
-    "totalApps": 354,
+    "importedApps": 85,
+    "totalApps": 355,
     "addedVersions": 62,
     "skippedIdenticalVersions": 5,
-    "totalVersions": 4257,
+    "totalVersions": 4266,
     "conflicts": 162,
     "duplicateBidGroups": 11,
     "duplicateBidEntries": 23,
@@ -19,7 +19,7 @@
     "preservePrimaryVerbatim": true,
     "strictRyP0Fields": true,
     "conflictPolicy": "merge",
-    "sha256": "b03f1c5ce2a6da3930c78ccafc829f45d36619cadfe5299112c7e8d37e9cca97"
+    "sha256": "8ebd663ec7a636b9a5878355e0837cdb07fbab3cf8304ed5b6f3a006e437cb7a"
   },
   "sources": {
     "ryp0": {
@@ -83,7 +83,15 @@
       "apps": 1,
       "matched": 0,
       "imported": 1
+    },
+    "biliplus": {
+      "url": "https://github.com/byteat/BiliPlus",
+      "type": "github-releases",
+      "status": "ok",
+      "apps": 1,
+      "matched": 0,
+      "imported": 1
     }
   },
-  "feedSha256": "b03f1c5ce2a6da3930c78ccafc829f45d36619cadfe5299112c7e8d37e9cca97"
+  "feedSha256": "8ebd663ec7a636b9a5878355e0837cdb07fbab3cf8304ed5b6f3a006e437cb7a"
 }
