@@ -9700,7 +9700,7 @@
         "historySyncPending": false,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-9f0e28b80d39fb8d31db92c7f207617d",
-        "sourceURL": "https://github.com/huami1314/GestaltX/releases/tag/v1.2.3",
+        "sourceURL": "https://github.com/huami1314/GestaltX/releases/tag/v1.2.4",
         "workflowPath": ".github/workflows/update-app-project-9f0e28b80d39fb8d31db92c7f207617d.yml"
       },
       "backup": {
@@ -9732,13 +9732,26 @@
       "name": "GestaltX",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.3/GestaltX_1.2.3.ipa",
-        "checkedAt": "2026-12-22T16:43:33Z",
+        "checkedDownloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+        "checkedAt": "2026-12-22T17:28:22Z",
         "message": "Updated by private automation"
       },
       "subtitle": "GitHub project request: huamidev/GestaltX.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.2.4",
+          "date": "2026-12-22T17:24:12Z",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+          "size": 7142403,
+          "sha256": "2caf0bba9ecd9a8ae87b4b58f1f985398efcf00108b3e419da47bf7068d5128a",
+          "upstreamAssetURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+          "sourceAssetName": "GestaltX_1.2.4.ipa",
+          "sourceAppName": "GestaltX",
+          "ipaBundleIdentifier": "com.huami.gestultx",
+          "releaseChannel": "release",
+          "buildVersion": "12230121"
+        },
         {
           "version": "v1.2.3",
           "date": "2026-12-22T16:37:39Z",
@@ -24716,13 +24729,26 @@
       "name": "PPSSPP",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa",
-        "checkedAt": "2026-12-22T16:05:55Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-22T18:27:44Z",
+        "checkedDownloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.2/PPSSPP-iOS-v2.0.2.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v2.0.2",
+          "date": "2026-12-22T18:26:10Z",
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.2/PPSSPP-iOS-v2.0.2.ipa",
+          "upstreamAssetURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.2/PPSSPP-iOS-v2.0.2.ipa",
+          "size": 20556282,
+          "sha256": "01e05af4df05fe720560fd1de9c3044daaac49a4dd2cb26a4556805d6e5d0c11",
+          "ipaBundleIdentifier": "org.ppsspp.ppsspp",
+          "sourceAssetName": "PPSSPP-iOS-v2.0.2.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "20000.2.0",
+          "sourceAppName": "PPSSPP"
+        },
         {
           "buildVersion": "20000.1.0",
           "date": "2026-12-16T21:12:14Z",
@@ -25531,13 +25557,26 @@
       "name": "AltLoad",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v2.9.0/AltLoad.ipa",
-        "checkedAt": "2026-12-22T16:05:55Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-22T17:18:02Z",
+        "checkedDownloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.0.0/AltLoad.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v3.0.0",
+          "date": "2026-12-22T17:13:29Z",
+          "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.0.0/AltLoad.ipa",
+          "upstreamAssetURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.0.0/AltLoad.ipa",
+          "size": 17076506,
+          "sha256": "003c5572712d113def1041a8170ea40231c04c38e3feab1c43a57fd3d157b007",
+          "ipaBundleIdentifier": "com.mirazbakis.altload",
+          "sourceAssetName": "AltLoad.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "29",
+          "sourceAppName": "AltLoad"
+        },
         {
           "buildVersion": "28",
           "date": "2026-12-21T18:15:22Z",
@@ -35412,13 +35451,19 @@
       "name": "Zeus",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.2-31.ipa",
-        "checkedAt": "2026-12-22T16:05:55Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.3-32.ipa",
+        "checkedAt": "2026-12-22T18:38:32Z",
+        "message": "Updated from upstream source"
       },
       "subtitle": "Zeus signs apps with your Apple Account and installs them on this iPhone, then keeps them going: a countdown shows when each one runs out, and Refresh All renews every app, and Zeus itself, in one go.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "3.7.3",
+          "date": "2026-12-22T00:00:00Z",
+          "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.3-32.ipa",
+          "size": 35566091
+        },
         {
           "date": "2026-12-14T00:00:00Z",
           "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.2-31.ipa",
@@ -39471,12 +39516,25 @@
       "name": "tendiemaker",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.1/TendieMaker-1.1.1.ipa",
-        "checkedAt": "2026-12-22T16:05:55Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-22T17:18:57Z",
+        "checkedDownloadURL": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.2/TendieMaker-1.1.2.ipa",
+        "message": "Updated after package verification"
       },
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.1.2",
+          "date": "2026-12-22T17:15:41Z",
+          "downloadURL": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.2/TendieMaker-1.1.2.ipa",
+          "upstreamAssetURL": "https://github.com/mikevillarroel/tendiemaker/releases/download/v1.1.2/TendieMaker-1.1.2.ipa",
+          "size": 108613970,
+          "sha256": "74bf173f7676e9706fb1c54e7e18c6400a7f9bcfb43d25e70b160c893daae9c7",
+          "ipaBundleIdentifier": "com.tendiemaker.app",
+          "sourceAssetName": "TendieMaker-1.1.2.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "60",
+          "sourceAppName": "TendieMaker"
+        },
         {
           "buildVersion": "21",
           "date": "2026-11-28T14:31:31Z",
@@ -43097,13 +43155,39 @@
       "name": "ytkace",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.0/YTKACE_1.3.0_YouTube_21.51.1.ipa",
-        "checkedAt": "2026-12-22T16:05:55Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-22T18:55:43Z",
+        "checkedDownloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.1/YTKACE_1.3.1_YouTube_21.51.1.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: itzzace/ytkace.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.3.1",
+          "date": "2026-12-22T18:51:28Z",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.1/YTKACE_1.3.1_YouTube_21.51.1.ipa",
+          "upstreamAssetURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.1/YTKACE_1.3.1_YouTube_21.51.1.ipa",
+          "size": 146940564,
+          "sha256": "a8a282cec9a94c4c74ee213891549af2dde6fc5a9217078923124715ac16cf06",
+          "ipaBundleIdentifier": "com.google.ios.youtube",
+          "sourceAssetName": "YTKACE_1.3.1_YouTube_21.51.1.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "21.51.1",
+          "sourceAppName": "YouTube"
+        },
+        {
+          "version": "v1.3.1",
+          "date": "2026-12-22T18:51:28Z",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.1/YTKACE_1.3.1_YouTube_iOS16_21.33.6.ipa",
+          "upstreamAssetURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.1/YTKACE_1.3.1_YouTube_iOS16_21.33.6.ipa",
+          "size": 135081611,
+          "sha256": "e0c2fb78119e30245aadb07bd378b376e3646440832b5e2b7c10ab6fca88bee9",
+          "ipaBundleIdentifier": "com.google.ios.youtube",
+          "sourceAssetName": "YTKACE_1.3.1_YouTube_iOS16_21.33.6.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "21.33.6",
+          "sourceAppName": "YouTube"
+        },
         {
           "buildVersion": "21.51.1",
           "date": "2026-12-21T20:15:04Z",
@@ -56038,13 +56122,25 @@
       "name": "Madeira",
       "status": {
         "state": "healthy",
-        "checkedAt": "2026-12-22T16:36:47Z",
-        "checkedDownloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.231-og/Madeira.Nightly.231.og.ipa",
+        "checkedAt": "2026-12-22T21:19:16Z",
+        "checkedDownloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.232-og/Madeira.Nightly.232.og.ipa",
         "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "0.2.232-og",
+          "date": "2026-12-22T21:13:35Z",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.232-og/Madeira.Nightly.232.og.ipa",
+          "upstreamAssetURL": "https://github.com/camhoc/Madeira/releases/download/0.2.232-og/Madeira.Nightly.232.og.ipa",
+          "size": 397394889,
+          "sha256": "cf9b896f94b16be2f5abb89a76ed19484bccd9292c9e2deffc11aa2643d361b1",
+          "ipaBundleIdentifier": "com.willfaust.madeora",
+          "sourceAssetName": "Madeira.Nightly.232.og.ipa",
+          "releaseChannel": "nightly",
+          "buildVersion": "232"
+        },
         {
           "version": "0.2.231-og",
           "date": "2026-12-22T16:27:33Z",
@@ -64511,6 +64607,14 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "1.4.0",
+          "date": "2026-12-22T18:52:31Z",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.4.0/WQGuard_v1.4.0.ipa",
+          "size": 2952060,
+          "releaseChannel": "release",
+          "ipaBundleIdentifier": "com.wqguard.app"
+        },
+        {
           "version": "1.3.7",
           "date": "2026-12-14T06:27:38Z",
           "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.3.7/WQGuard_v1.3.7.ipa",
@@ -65019,6 +65123,14 @@
       "category": "Tools",
       "versions": [
         {
+          "version": "2.3.0",
+          "date": "2026-12-22T17:28:23Z",
+          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa",
+          "size": 171934776,
+          "releaseChannel": "release",
+          "ipaBundleIdentifier": "io.github.ccch1mneyyy.dshgo"
+        },
+        {
           "version": "2.2.0",
           "date": "2026-12-20T14:20:57Z",
           "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa",
@@ -65087,14 +65199,6 @@
           "date": "2026-12-10T17:53:03Z",
           "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.2/dsh-go-1.8.2-ios-unsigned.ipa",
           "size": 139341970,
-          "releaseChannel": "release",
-          "ipaBundleIdentifier": "io.github.ccch1mneyyy.dshgo"
-        },
-        {
-          "version": "1.8.1",
-          "date": "2026-12-10T01:14:53Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.1/dsh-go-1.8.1-ios-unsigned.ipa",
-          "size": 138661208,
           "releaseChannel": "release",
           "ipaBundleIdentifier": "io.github.ccch1mneyyy.dshgo"
         }
