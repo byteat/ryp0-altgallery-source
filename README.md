@@ -61,6 +61,7 @@ DolphiniOS `5.0.0b6`：主源该版本有两条记录，一条 `buildVersion` �
 | 6 | `wqguard` | `https://github.com/Kianuni/WQGuard` | 1 应用 / 1 版本（v1.2.1） | MIT |
 | 7 | `reloc` | `https://github.com/Reukix/Reloc` | 1 应用 / 1 版本（v1.0.0） | AGPL-3.0 |
 | 8 | `dshgo` | `https://github.com/ccch1mneyyy/dsh-Go` | 1 应用 / 5 版本（v1.2.0–v1.5.0） | AGPL-3.0 |
+| 9 | `biliplus` | `https://github.com/byteat/BiliPlus` | 1 应用 / 5 版本（v1.0-unsigned–v1.4-unsigned） | 未声明 |
 
 许可证取自 GitHub API `license` 字段。
 

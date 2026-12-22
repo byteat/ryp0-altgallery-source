@@ -84,6 +84,23 @@
       "excludePrerelease": true,
       "maxVersions": 10,
       "required": false
+    },
+    {
+      "name": "biliplus",
+      "type": "github-releases",
+      "repo": "byteat/BiliPlus",
+      "bundleIdentifier": "com.example.biliplus",
+      "appName": "BiliPlus",
+      "developerName": "byteat",
+      "subtitle": "纯原生 SwiftUI 的第三方哔哩哔哩客户端，iOS 26 Liquid Glass 风格",
+      "localizedDescription": "BiliPlus 是纯原生 SwiftUI 编写的第三方哔哩哔哩客户端，无 Flutter / WebView 壳，无第三方依赖；支持首页推荐、热门、分区、番剧、影视、直播、动态、搜索、评论、下载、听视频、高能进度条、CDN 线路与 WebDAV 备份。",
+      "iconURL": "https://raw.githubusercontent.com/byteat/BiliPlus/main/BiliPlus/Assets.xcassets/AppIcon.appiconset/appicon-1024.png",
+      "category": "Social",
+      "minOSVersion": "26.0",
+      "assetPattern": "-unsigned\\.ipa$",
+      "excludePrerelease": false,
+      "maxVersions": 10,
+      "required": false
     }
   ],
   "network": {
