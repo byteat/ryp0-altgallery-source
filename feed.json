@@ -1501,10 +1501,10 @@
     {
       "appType": "Daily Update",
       "automation": {
-        "configId": "project-c3280a565e64904b82daa079694428b3",
         "historySyncPending": false,
         "repository": "Sami-Wali/ryP0-automation",
-        "sourceURL": "https://github.com/iamgasgass/iLoaderX/actions/runs/50932547682",
+        "configId": "project-c3280a565e64904b82daa079694428b3",
+        "sourceURL": "https://github.com/iamgasgass/iLoaderX/actions/runs/51356941966",
         "workflowPath": ".github/workflows/update-app-project-c3280a565e64904b82daa079694428b3.yml"
       },
       "backup": {
@@ -1535,13 +1535,41 @@
       "name": "iLoaderX",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-2ffd17bf57e91ae73160298ea8f666f4b5d1b339-8d770f4ad5a0.ipa",
-        "checkedAt": "2026-12-23T10:09:03Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-a300563610bdc212fab8172c8e700176c68ca0aa-2137bb4d2c85.tipa",
+        "checkedAt": "2026-12-23T15:03:44Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "a300563610bdc212fab8172c8e700176c68ca0aa",
+          "date": "2026-12-23T14:32:00Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-a300563610bdc212fab8172c8e700176c68ca0aa-2137bb4d2c85.tipa",
+          "size": 25619947,
+          "sha256": "2137bb4d2c856bf0d523b2fd883fa661d20ae0a9257f1ff5b87615d1a9e3d02f",
+          "upstreamAssetURL": "https://api.github.com/repos/iamgasgass/iLoaderX/actions/artifacts/17675546035/zip",
+          "sourceAssetName": "iLoaderX.tipa",
+          "sourceArchiveEntry": "iLoaderX.tipa",
+          "sourceAppName": "iLoader X",
+          "ipaBundleIdentifier": "com.iamgasgass.iloaderx",
+          "releaseChannel": "actions",
+          "buildVersion": "74"
+        },
+        {
+          "version": "a300563610bdc212fab8172c8e700176c68ca0aa",
+          "date": "2026-12-23T14:32:00Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-a300563610bdc212fab8172c8e700176c68ca0aa-290797b9249b.ipa",
+          "size": 25531743,
+          "sha256": "290797b9249b0d4a9083854964f3d24862d9e48320c9ab84a3737b0e59483518",
+          "upstreamAssetURL": "https://api.github.com/repos/iamgasgass/iLoaderX/actions/artifacts/17675546035/zip",
+          "sourceAssetName": "iLoaderX.ipa",
+          "sourceArchiveEntry": "iLoaderX.ipa",
+          "sourceAppName": "iLoader X",
+          "ipaBundleIdentifier": "com.iamgasgass.iloaderx",
+          "releaseChannel": "actions",
+          "buildVersion": "74"
+        },
         {
           "buildVersion": "73",
           "date": "2026-12-22T00:11:38Z",
@@ -19391,12 +19419,38 @@
       "name": "WQFiles",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90-preview-101/WQFiles.ipa",
-        "checkedAt": "2026-12-23T10:09:03Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-23T15:00:38Z",
+        "checkedDownloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa",
+        "message": "Updated after package verification"
       },
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v0.9.91",
+          "date": "2026-12-23T14:59:39Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa",
+          "upstreamAssetURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles.ipa",
+          "size": 4370774,
+          "sha256": "10d678ca6abefae0c0b6591a73ea2c2e4e179846b62710c03edd136a5ae90759",
+          "ipaBundleIdentifier": "cz.kolbi.wqfiles",
+          "sourceAssetName": "WQFiles.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "160",
+          "sourceAppName": "WQ Files"
+        },
+        {
+          "version": "v0.9.91",
+          "date": "2026-12-23T14:59:39Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles-trollstore.tipa",
+          "upstreamAssetURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.91/WQFiles-trollstore.tipa",
+          "size": 4371039,
+          "sha256": "29aaf6e5f90099b9ca0a802b47bc67f6a70407187b880b306e648813f53b1dd7",
+          "ipaBundleIdentifier": "cz.kolbi.wqfiles",
+          "sourceAssetName": "WQFiles-trollstore.tipa",
+          "releaseChannel": "release",
+          "buildVersion": "160",
+          "sourceAppName": "WQ Files"
+        },
         {
           "version": "v0.9.90-preview-101",
           "date": "2026-12-22T16:19:02Z",
@@ -25661,20 +25715,20 @@
       "name": "AltLoad",
       "status": {
         "state": "healthy",
+        "checkedAt": "2026-12-23T14:40:44Z",
         "checkedDownloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.0.0/AltLoad.ipa",
-        "checkedAt": "2026-12-23T10:09:03Z",
-        "message": "Download is available"
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
         {
           "version": "v3.0.0",
-          "date": "2026-12-22T17:13:29Z",
+          "date": "2026-12-23T14:36:41Z",
           "downloadURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.0.0/AltLoad.ipa",
           "upstreamAssetURL": "https://github.com/mirazbakis/AltLoad/releases/download/v3.0.0/AltLoad.ipa",
-          "size": 17076506,
-          "sha256": "003c5572712d113def1041a8170ea40231c04c38e3feab1c43a57fd3d157b007",
+          "size": 17084938,
+          "sha256": "acc76ddaae64d60961b9dac21c618d301903544ed3d8fcf8cdfcc24ae84f144d",
           "ipaBundleIdentifier": "com.mirazbakis.altload",
           "sourceAssetName": "AltLoad.ipa",
           "releaseChannel": "release",
@@ -56277,13 +56331,25 @@
       "name": "Madeira",
       "status": {
         "state": "healthy",
-        "checkedAt": "2026-12-23T13:32:00Z",
-        "checkedDownloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.233-xbox-2/Madeira.Nightly.0.2.233.Xbox.2.ipa",
+        "checkedAt": "2026-12-23T15:32:26Z",
+        "checkedDownloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.234-og/Madeira.Nightly.234.og.ipa",
         "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "0.2.234-og",
+          "date": "2026-12-23T15:26:07Z",
+          "downloadURL": "https://github.com/camhoc/Madeira/releases/download/0.2.234-og/Madeira.Nightly.234.og.ipa",
+          "upstreamAssetURL": "https://github.com/camhoc/Madeira/releases/download/0.2.234-og/Madeira.Nightly.234.og.ipa",
+          "size": 402645229,
+          "sha256": "cb26c7cb31fbec62781e2db951a8fcdfc05235f58d6421632b18d420a77b4f76",
+          "ipaBundleIdentifier": "com.willfaust.madeora",
+          "sourceAssetName": "Madeira.Nightly.234.og.ipa",
+          "releaseChannel": "nightly",
+          "buildVersion": "234"
+        },
         {
           "version": "0.2.233-xbox-2",
           "date": "2026-12-23T13:26:37Z",
@@ -64797,6 +64863,14 @@
       "subtitle": "iOS 沙盒越权检测与侧载 IPA 审查工具",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.4.2",
+          "date": "2026-12-23T14:39:25Z",
+          "downloadURL": "https://github.com/Kianuni/WQGuard/releases/download/v1.4.2/WQGuard_v1.4.2.ipa",
+          "size": 3027285,
+          "releaseChannel": "release",
+          "ipaBundleIdentifier": "com.wqguard.app"
+        },
         {
           "version": "1.4.1",
           "date": "2026-12-23T08:51:39Z",
