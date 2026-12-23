@@ -1,17 +1,17 @@
 {
-  "startedAt": "2026-12-23T16:37:29Z",
+  "startedAt": "2026-12-23T18:58:38Z",
   "finishedAt": null,
   "status": "ok",
   "counts": {
-    "primaryApps": 271,
-    "secondaryApps": 150,
-    "matchedApps": 65,
-    "importedApps": 85,
-    "totalApps": 356,
-    "addedVersions": 65,
+    "primaryApps": 274,
+    "secondaryApps": 149,
+    "matchedApps": 66,
+    "importedApps": 83,
+    "totalApps": 357,
+    "addedVersions": 66,
     "skippedIdenticalVersions": 5,
-    "totalVersions": 4307,
-    "conflicts": 162,
+    "totalVersions": 4303,
+    "conflicts": 165,
     "duplicateBidGroups": 11,
     "duplicateBidEntries": 23,
     "primaryDuplicateBidGroups": 11,
@@ -19,22 +19,22 @@
     "preservePrimaryVerbatim": true,
     "strictRyP0Fields": true,
     "conflictPolicy": "merge",
-    "sha256": "be64c119b5e75d217ee73850ff59d73b9151f596f427ddf68f9572f0a48618b1"
+    "sha256": "169fb7d3837db9a9fa28026d5af367f36583e37055499124caee5437cd572022"
   },
   "sources": {
     "ryp0": {
       "url": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/repo.json",
       "type": "altstore-json",
       "status": "ok",
-      "apps": 271
+      "apps": 274
     },
     "altgallery": {
       "url": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json",
       "type": "altstore-json",
       "status": "ok",
       "apps": 144,
-      "matched": 63,
-      "imported": 81
+      "matched": 64,
+      "imported": 80
     },
     "one": {
       "url": "https://raw.githubusercontent.com/ios151/One-releases/main/altsource.json",
@@ -80,9 +80,9 @@
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
       "type": "github-releases",
       "status": "ok",
-      "apps": 1,
+      "apps": 0,
       "matched": 0,
-      "imported": 1
+      "imported": 0
     },
     "biliplus": {
       "url": "https://github.com/byteat/BiliPlus",
@@ -93,5 +93,5 @@
       "imported": 1
     }
   },
-  "feedSha256": "be64c119b5e75d217ee73850ff59d73b9151f596f427ddf68f9572f0a48618b1"
+  "feedSha256": "169fb7d3837db9a9fa28026d5af367f36583e37055499124caee5437cd572022"
 }

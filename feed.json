@@ -23,6 +23,164 @@
   ],
   "apps": [
     {
+      "name": "DRIV3R-for-iOS",
+      "catalogID": "project-ab395f18d13a64c0d009b10d524216e2",
+      "bundleIdentifier": "com.bc.driv3rios",
+      "developerName": "b4ttycre4se",
+      "localizedDescription": "GitHub project request: b4ttycre4se/DRIV3R-for-iOS.",
+      "subtitle": "GitHub project request: b4ttycre4se/DRIV3R-for-iOS.",
+      "category": "Ports",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "date": "2026-12-23T00:15:02Z",
+          "downloadURL": "https://github.com/b4ttycre4se/DRIV3R-for-iOS/releases/download/v1.0.1/Driv3rDefinitiveEdition.ipa",
+          "size": 227307424,
+          "buildVersion": "1051",
+          "releaseChannel": "release",
+          "sha256": "32dac09cbf72a80685c0a03c05fbf571d36327d5d107e139f9dce8ce2d986099",
+          "sourceAppName": "Driv3r: Definitive Edition",
+          "sourceAssetName": "Driv3rDefinitiveEdition.ipa",
+          "ipaBundleIdentifier": "com.bc.driv3rios",
+          "upstreamAssetURL": "https://github.com/b4ttycre4se/DRIV3R-for-iOS/releases/download/v1.0.1/Driv3rDefinitiveEdition.ipa",
+          "localizedDescription": "A small update to the unofficial iPhone and iPad port of **DRIV3R** (PC), improving the touch controls in story mode. No game files are included."
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.bc.driv3rios-32dac09cbf72.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/b4ttycre4se/DRIV3R-for-iOS/releases/download/v1.0.1/Driv3rDefinitiveEdition.ipa",
+        "checkedAt": "2026-12-23T16:53:30Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/b4ttycre4se/DRIV3R-for-iOS/releases/download/v1.0.1/Driv3rDefinitiveEdition.ipa",
+        "sourceURL": "https://github.com/b4ttycre4se/DRIV3R-for-iOS"
+      },
+      "githubURL": "https://github.com/b4ttycre4se/DRIV3R-for-iOS",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-ab395f18d13a64c0d009b10d524216e2",
+        "sourceURL": "https://github.com/b4ttycre4se/DRIV3R-for-iOS",
+        "workflowPath": ".github/workflows/update-app-project-ab395f18d13a64c0d009b10d524216e2.yml"
+      }
+    },
+    {
+      "name": "OSS Weather",
+      "catalogID": "project-a4f861df2ba2a5a996274e92b17eabd9",
+      "bundleIdentifier": "com.akylas.weather",
+      "developerName": "ossappscollective",
+      "localizedDescription": "This is in the App Store, but it is available in a IPA format on their GitHub and I’m under the opinion that the less control a giant company has over my device the better.",
+      "subtitle": "This is in the App Store, but it is available in a IPA format on their GitHub and I’m under the opinion that the less control a giant company has over my device the better.",
+      "category": "Tools",
+      "versions": [
+        {
+          "version": "3.03.1",
+          "date": "2026-12-14T21:40:33Z",
+          "downloadURL": "https://github.com/ossappscollective/oss-weather/releases/download/ios/alpha/3.03.1/172/ossweather.ipa",
+          "size": 27575878,
+          "buildVersion": "172",
+          "releaseChannel": "alpha",
+          "sha256": "643e3e54c4c83b41e9afd5778822069ddd18b4bb81515254b9a32b18894c6935",
+          "sourceAppName": "OSS Weather",
+          "sourceAssetName": "ossweather.ipa",
+          "ipaBundleIdentifier": "com.akylas.weather",
+          "upstreamAssetURL": "https://github.com/ossappscollective/oss-weather/releases/download/ios/alpha/3.03.1/172/ossweather.ipa",
+          "localizedDescription": "### Bug fixes"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.akylas.weather-643e3e54c4c8.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/ossappscollective/oss-weather/releases/download/ios/alpha/3.03.1/172/ossweather.ipa",
+        "checkedAt": "2026-12-23T16:51:11Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/ossappscollective/oss-weather/releases/download/ios/alpha/3.03.1/172/ossweather.ipa",
+        "sourceURL": "https://github.com/ossappscollective/oss-weather"
+      },
+      "githubURL": "https://github.com/ossappscollective/oss-weather",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-a4f861df2ba2a5a996274e92b17eabd9",
+        "sourceURL": "https://github.com/ossappscollective/oss-weather",
+        "workflowPath": ".github/workflows/update-app-project-a4f861df2ba2a5a996274e92b17eabd9.yml"
+      }
+    },
+    {
+      "name": "Spotube",
+      "catalogID": "project-9ab7e181da0961416cf0c6fb0704fa5c",
+      "bundleIdentifier": "org.spotube.spotube.Spotube",
+      "developerName": "team-spotube",
+      "localizedDescription": "GitHub project request: team-spotube/spotube.",
+      "subtitle": "GitHub project request: team-spotube/spotube.",
+      "category": "Social",
+      "versions": [
+        {
+          "version": "1.0",
+          "date": "2026-12-23T12:00:03Z",
+          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/nightly/Spotube-ios.ipa",
+          "size": 48108818,
+          "buildVersion": "1",
+          "releaseChannel": "nightly",
+          "sha256": "76b9437bb03e7de785291d8c62820849af195609fb168d0d086c7b60af3adea0",
+          "sourceAppName": "Spotube",
+          "sourceAssetName": "Spotube-ios.ipa",
+          "ipaBundleIdentifier": "org.spotube.spotube.Spotube",
+          "upstreamAssetURL": "https://github.com/team-spotube/spotube/releases/download/nightly/Spotube-ios.ipa"
+        },
+        {
+          "version": "6.2.0",
+          "date": "2026-12-08T03:28:41Z",
+          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.2.0/Spotube-ios.ipa",
+          "size": 47659467,
+          "releaseChannel": "release",
+          "localizedDescription": "# **Spotube 6.2.0 is out** 🎧\r\n\r\n## Highlights\r\n\r\n🎚 **Crossfade**: blend tracks into each other (2–12 s). Off by default, under Settings › Playback.\r\n⚡ **Smart transitions**: skips silence between tracks, follows a track's own fade-out and plays albums without gaps. On by default.\r\n🔊 **Loudness normalization**: Quiet, Normal or Loud, so tracks play at a similar volume. Off by default.\r\n🎛 **10-band equalizer** with presets, the same on every platform\r\n🔈 **Audio output picker**: choose where the sound goes, with a separate EQ curve per output\r\n📤 **Playlist import/export**: M3U8, JSPF and CSV\r\n🔌 **Plugins**: a guided first-run tutorial, plus a WebSocket API for plugin developers\r\n\r\n### Features\r\n\r\n- Context menus, queue actions, alternative track search, scroll/sheet/download fixes\r\n- **playlist**: Single & bulk playlist import/export (M3U8, JSPF, CSV) ([#3288](https://github.com/team-spotube/spotube/issues/3288))\r\n- **player**: 10-band equalizer on all platforms ([#3289](https://github.com/team-spotube/spotube/issues/3289))\r\n- **player**: Crossfade between tracks on all platforms ([#3291](https://github.com/team-spotube/spotube/issues/3291))\r\n- **player**: Smart transitions, loudness normalization and audio output switching ([#3295](https://github.com/team-spotube/spotube/issues/3295))\r\n- **github**: Add support for fetching custom social preview images from GitHub repositories\r\n- **audio**: Add support for accessing current audio route in iOS\r\n- **welcome**: Add Appearance tab to onboarding\r\n- **plugin**: Add first-run guided plugin tutorial and unify install dialog\r\n- **plugin**: Add WebSocketAPI and Spotr WebSocket client ([#3300](https://github.com/team-spotube/spotube/issues/3300))\r\n- **normalization**: Enhance loudness normalization with smooth gain ramping and improved fallback logic\r\n- **flatpak**: Update release asset fetching to use GitHub API with new tag pattern\r\n\r\n### Bug Fixes\r\n\r\n- Resolve pending v6 Compose Multiplatform bugs\r\n- Resolve Jam button visibility and WebView JS bridge bugs\r\n- **local-tracks**: Fix search filtering inside folders and at root\r\n- **player**: Use Iconsax icons and open audio output menu above player bar\r\n\r\n**Release Notes**: https://spotube.org/blog/release-note-v6.2.0\r\n**Full Changelog**: https://github.com/team-spotube/spotube/compare/v6.1.0...v6.2.0",
+          "ipaBundleIdentifier": "org.spotube.spotube.Spotube"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/org.spotube.spotube.Spotube-76b9437bb03e.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedDownloadURL": "https://github.com/team-spotube/spotube/releases/download/nightly/Spotube-ios.ipa",
+        "checkedAt": "2026-12-23T16:50:07Z",
+        "message": "Imported from verified upstream source"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "direct-source",
+        "originURL": "https://github.com/team-spotube/spotube/releases/download/nightly/Spotube-ios.ipa",
+        "sourceURL": "https://github.com/team-spotube/spotube"
+      },
+      "githubURL": "https://github.com/team-spotube/spotube",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-9ab7e181da0961416cf0c6fb0704fa5c",
+        "sourceURL": "https://github.com/team-spotube/spotube",
+        "workflowPath": ".github/workflows/update-app-project-9ab7e181da0961416cf0c6fb0704fa5c.yml"
+      }
+    },
+    {
       "name": "OSS Document Scanner and OSS Wallet",
       "catalogID": "project-5e882d390b9644a9f849b2e124106d54",
       "bundleIdentifier": "com.akylas.cardwallet",
@@ -1170,13 +1328,26 @@
       "name": "iBuilder",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.6/iBuilder-0.2.6.ipa",
-        "checkedAt": "2026-12-23T16:10:21Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-23T18:21:58Z",
+        "checkedDownloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.7/iBuilder-0.2.7.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "it lets u build ios native ports of switch games without the need of pc the entire process happens on the phone/ipad",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v0.2.7",
+          "date": "2026-12-23T18:20:36Z",
+          "downloadURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.7/iBuilder-0.2.7.ipa",
+          "upstreamAssetURL": "https://github.com/Absenti/iBuilder/releases/download/v0.2.7/iBuilder-0.2.7.ipa",
+          "size": 113509728,
+          "sha256": "4dd725b27e9344a95a64fc6ca1393da8e86c95606bd31105849dce08769d7f90",
+          "ipaBundleIdentifier": "dev.ibuilder.app",
+          "sourceAssetName": "iBuilder-0.2.7.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "202612231818",
+          "sourceAppName": "iBuilderNX"
+        },
         {
           "buildVersion": "202612181150",
           "date": "2026-12-18T12:34:56Z",
@@ -1585,13 +1756,39 @@
       "name": "iLoaderX",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-a300563610bdc212fab8172c8e700176c68ca0aa-2137bb4d2c85.tipa",
-        "checkedAt": "2026-12-23T16:10:21Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-23T17:36:39Z",
+        "checkedDownloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.6/iLoaderX.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.7.6",
+          "date": "2026-12-23T17:33:53Z",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.6/iLoaderX.ipa",
+          "upstreamAssetURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.6/iLoaderX.ipa",
+          "size": 25531745,
+          "sha256": "925f61c160ccdfecce29372988fe32281a4fbdb9c3e22fbbfed44b4711baf187",
+          "ipaBundleIdentifier": "com.iamgasgass.iloaderx",
+          "sourceAssetName": "iLoaderX.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "76",
+          "sourceAppName": "iLoader X"
+        },
+        {
+          "version": "v1.7.6",
+          "date": "2026-12-23T17:33:53Z",
+          "downloadURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.6/iLoaderX.tipa",
+          "upstreamAssetURL": "https://github.com/iamgasgass/iLoaderX/releases/download/v1.7.6/iLoaderX.tipa",
+          "size": 25619950,
+          "sha256": "c133d8cff0ebdf8c2022569b96ddc480327f4d566a2cec3e7c2ad108b62ef7ea",
+          "ipaBundleIdentifier": "com.iamgasgass.iloaderx",
+          "sourceAssetName": "iLoaderX.tipa",
+          "releaseChannel": "release",
+          "buildVersion": "76",
+          "sourceAppName": "iLoader X"
+        },
         {
           "version": "a300563610bdc212fab8172c8e700176c68ca0aa",
           "date": "2026-12-23T14:32:00Z",
@@ -64668,31 +64865,6 @@
       "tintColor": "#24A7EB"
     },
     {
-      "name": "Spotube",
-      "catalogID": "project-51616c584d6f5d05267efe281564ec06",
-      "bundleIdentifier": "org.spotube.spotube.Spotube",
-      "developerName": "team-spotube",
-      "localizedDescription": "A cross-platform, extensible open-source music streaming platform. Bring your own music metadata, playlists and audio sources through community plugins, with time-synced lyrics, downloadable tracks and no telemetry or user data collection.",
-      "subtitle": "Cross-platform open-source music streaming app",
-      "category": "Movies",
-      "versions": [
-        {
-          "version": "6.2.0",
-          "date": "2026-12-08T03:28:41Z",
-          "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.2.0/Spotube-ios.ipa",
-          "size": 47659467,
-          "releaseChannel": "release",
-          "localizedDescription": "# **Spotube 6.2.0 is out** 🎧\r\n\r\n## Highlights\r\n\r\n🎚 **Crossfade**: blend tracks into each other (2–12 s). Off by default, under Settings › Playback.\r\n⚡ **Smart transitions**: skips silence between tracks, follows a track's own fade-out and plays albums without gaps. On by default.\r\n🔊 **Loudness normalization**: Quiet, Normal or Loud, so tracks play at a similar volume. Off by default.\r\n🎛 **10-band equalizer** with presets, the same on every platform\r\n🔈 **Audio output picker**: choose where the sound goes, with a separate EQ curve per output\r\n📤 **Playlist import/export**: M3U8, JSPF and CSV\r\n🔌 **Plugins**: a guided first-run tutorial, plus a WebSocket API for plugin developers\r\n\r\n### Features\r\n\r\n- Context menus, queue actions, alternative track search, scroll/sheet/download fixes\r\n- **playlist**: Single & bulk playlist import/export (M3U8, JSPF, CSV) ([#3288](https://github.com/team-spotube/spotube/issues/3288))\r\n- **player**: 10-band equalizer on all platforms ([#3289](https://github.com/team-spotube/spotube/issues/3289))\r\n- **player**: Crossfade between tracks on all platforms ([#3291](https://github.com/team-spotube/spotube/issues/3291))\r\n- **player**: Smart transitions, loudness normalization and audio output switching ([#3295](https://github.com/team-spotube/spotube/issues/3295))\r\n- **github**: Add support for fetching custom social preview images from GitHub repositories\r\n- **audio**: Add support for accessing current audio route in iOS\r\n- **welcome**: Add Appearance tab to onboarding\r\n- **plugin**: Add first-run guided plugin tutorial and unify install dialog\r\n- **plugin**: Add WebSocketAPI and Spotr WebSocket client ([#3300](https://github.com/team-spotube/spotube/issues/3300))\r\n- **normalization**: Enhance loudness normalization with smooth gain ramping and improved fallback logic\r\n- **flatpak**: Update release asset fetching to use GitHub API with new tag pattern\r\n\r\n### Bug Fixes\r\n\r\n- Resolve pending v6 Compose Multiplatform bugs\r\n- Resolve Jam button visibility and WebView JS bridge bugs\r\n- **local-tracks**: Fix search filtering inside folders and at root\r\n- **player**: Use Iconsax icons and open audio output menu above player bar\r\n\r\n**Release Notes**: https://spotube.org/blog/release-note-v6.2.0\r\n**Full Changelog**: https://github.com/team-spotube/spotube/compare/v6.1.0...v6.2.0",
-          "ipaBundleIdentifier": "org.spotube.spotube.Spotube"
-        }
-      ],
-      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/icon.webp",
-      "updatePolicy": "static",
-      "appType": "Static",
-      "githubURL": "https://github.com/team-spotube/spotube",
-      "tintColor": "#4C7EEB"
-    },
-    {
       "name": "Stats",
       "catalogID": "project-39ff76f379a83fdb28f33bef10bdb75e",
       "bundleIdentifier": "com.ishtiaqsyed.StatsForIOS",
@@ -65476,101 +65648,6 @@
       "tintColor": "#E11D48"
     },
     {
-      "name": "DSH Go",
-      "catalogID": "project-5887e00193fc22a53b73161eae8b55ba",
-      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-      "developerName": "ccch1mneyyy",
-      "localizedDescription": "DSH Go 是 DeepSeek Harness 的移动端：可在手机本机运行引擎，也可遥控桌面主机；内置本机引擎、浏览器、系统工具与手机操控能力。",
-      "subtitle": "DeepSeek Harness 装进口袋：手机本机运行，也能遥控电脑",
-      "category": "Tools",
-      "versions": [
-        {
-          "version": "2.3.0",
-          "date": "2026-12-22T17:28:23Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.3.0/dsh-go-2.3.0-ios-unsigned.ipa",
-          "size": 171934776,
-          "releaseChannel": "release",
-          "ipaBundleIdentifier": "io.github.ccch1mneyyy.dshgo"
-        },
-        {
-          "version": "2.2.0",
-          "date": "2026-12-20T14:20:57Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-ios-unsigned.ipa",
-          "size": 171337977,
-          "releaseChannel": "release",
-          "ipaBundleIdentifier": "io.github.ccch1mneyyy.dshgo"
-        },
-        {
-          "version": "2.1.2",
-          "date": "2026-12-19T00:58:31Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.2/dsh-go-2.1.2-ios-unsigned.ipa",
-          "size": 170557456,
-          "releaseChannel": "release",
-          "ipaBundleIdentifier": "io.github.ccch1mneyyy.dshgo"
-        },
-        {
-          "version": "2.1.1",
-          "date": "2026-12-18T16:02:48Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.1/dsh-go-2.1.1-ios-unsigned.ipa",
-          "size": 170492291,
-          "releaseChannel": "release",
-          "ipaBundleIdentifier": "io.github.ccch1mneyyy.dshgo"
-        },
-        {
-          "version": "2.1.0",
-          "date": "2026-12-17T08:08:35Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.1.0/dsh-go-2.1.0-ios-unsigned.ipa",
-          "size": 167368416,
-          "releaseChannel": "release",
-          "ipaBundleIdentifier": "io.github.ccch1mneyyy.dshgo"
-        },
-        {
-          "version": "2.0.0",
-          "date": "2026-12-15T20:36:54Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.0.0/dsh-go-2.0.0-ios-unsigned.ipa",
-          "size": 166595323,
-          "releaseChannel": "release",
-          "ipaBundleIdentifier": "io.github.ccch1mneyyy.dshgo"
-        },
-        {
-          "version": "1.9.2",
-          "date": "2026-12-13T19:56:03Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.2/dsh-go-1.9.2-ios-unsigned.ipa",
-          "size": 159356049,
-          "releaseChannel": "release",
-          "ipaBundleIdentifier": "io.github.ccch1mneyyy.dshgo"
-        },
-        {
-          "version": "1.9.1",
-          "date": "2026-12-13T18:09:58Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.1/dsh-go-1.9.1-ios-unsigned.ipa",
-          "size": 163956642,
-          "releaseChannel": "release",
-          "ipaBundleIdentifier": "io.github.ccch1mneyyy.dshgo"
-        },
-        {
-          "version": "1.9.0",
-          "date": "2026-12-13T13:04:37Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.9.0/dsh-go-1.9.0-ios-unsigned.ipa",
-          "size": 163855681,
-          "releaseChannel": "release",
-          "ipaBundleIdentifier": "io.github.ccch1mneyyy.dshgo"
-        },
-        {
-          "version": "1.8.2",
-          "date": "2026-12-10T17:53:03Z",
-          "downloadURL": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v1.8.2/dsh-go-1.8.2-ios-unsigned.ipa",
-          "size": 139341970,
-          "releaseChannel": "release",
-          "ipaBundleIdentifier": "io.github.ccch1mneyyy.dshgo"
-        }
-      ],
-      "iconURL": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-Go/main/app/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-      "updatePolicy": "static",
-      "appType": "Static",
-      "githubURL": "https://github.com/ccch1mneyyy/dsh-Go"
-    },
-    {
       "name": "BiliPlus",
       "catalogID": "project-633d6196ff9bb6e32be91f0c782dccad",
       "bundleIdentifier": "com.example.biliplus",
@@ -65579,6 +65656,14 @@
       "subtitle": "纯原生 SwiftUI 的第三方哔哩哔哩客户端，iOS 26 Liquid Glass 风格",
       "category": "Social",
       "versions": [
+        {
+          "version": "2.0.5",
+          "date": "2026-12-23T18:30:14Z",
+          "downloadURL": "https://github.com/byteat/BiliPlus/releases/download/v2.0.5/BiliPlus-unsigned.ipa",
+          "size": 5367765,
+          "releaseChannel": "release",
+          "ipaBundleIdentifier": "com.example.biliplus"
+        },
         {
           "version": "2.0.4",
           "date": "2026-12-23T16:31:31Z",
@@ -65648,14 +65733,6 @@
           "date": "2026-12-23T03:17:23Z",
           "downloadURL": "https://github.com/byteat/BiliPlus/releases/download/v1.6-unsigned/BiliPlus-unsigned.ipa",
           "size": 4765339,
-          "releaseChannel": "prerelease",
-          "ipaBundleIdentifier": "com.example.biliplus"
-        },
-        {
-          "version": "1.5-unsigned",
-          "date": "2026-12-23T02:57:35Z",
-          "downloadURL": "https://github.com/byteat/BiliPlus/releases/download/v1.5-unsigned/BiliPlus-unsigned.ipa",
-          "size": 4790641,
           "releaseChannel": "prerelease",
           "ipaBundleIdentifier": "com.example.biliplus"
         }
