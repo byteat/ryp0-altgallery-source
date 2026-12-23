@@ -65491,6 +65491,14 @@
       "category": "Social",
       "versions": [
         {
+          "version": "2.0.3",
+          "date": "2026-12-23T15:41:51Z",
+          "downloadURL": "https://github.com/byteat/BiliPlus/releases/download/v2.0.3/BiliPlus-unsigned.ipa",
+          "size": 5074365,
+          "releaseChannel": "release",
+          "ipaBundleIdentifier": "com.example.biliplus"
+        },
+        {
           "version": "2.0.2",
           "date": "2026-12-23T13:56:38Z",
           "downloadURL": "https://github.com/byteat/BiliPlus/releases/download/v2.0.2/BiliPlus-unsigned.ipa",
@@ -65559,14 +65567,6 @@
           "date": "2026-12-22T16:02:24Z",
           "downloadURL": "https://github.com/byteat/BiliPlus/releases/download/v1.4-unsigned/BiliPlus-unsigned.ipa",
           "size": 4721435,
-          "releaseChannel": "prerelease",
-          "ipaBundleIdentifier": "com.example.biliplus"
-        },
-        {
-          "version": "1.3-unsigned",
-          "date": "2026-12-22T15:04:07Z",
-          "downloadURL": "https://github.com/byteat/BiliPlus/releases/download/v1.3-unsigned/BiliPlus-unsigned.ipa",
-          "size": 4678785,
           "releaseChannel": "prerelease",
           "ipaBundleIdentifier": "com.example.biliplus"
         }
