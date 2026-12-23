@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-23T11:27:44Z",
+  "startedAt": "2026-12-23T11:46:32Z",
   "finishedAt": null,
   "status": "ok",
   "counts": {
@@ -19,7 +19,7 @@
     "preservePrimaryVerbatim": true,
     "strictRyP0Fields": true,
     "conflictPolicy": "merge",
-    "sha256": "d2a0fb05277cf58fafd992ab5905341f2ea226bad3cf36aaf8d6b34c1fe0daa6"
+    "sha256": "0d0edca31a369ddee1d83a5bc889830c3f44dc7437e58d987fb7523a1f5366f0"
   },
   "sources": {
     "ryp0": {
@@ -93,5 +93,5 @@
       "imported": 1
     }
   },
-  "feedSha256": "d2a0fb05277cf58fafd992ab5905341f2ea226bad3cf36aaf8d6b34c1fe0daa6"
+  "feedSha256": "0d0edca31a369ddee1d83a5bc889830c3f44dc7437e58d987fb7523a1f5366f0"
 }
