@@ -65308,6 +65308,14 @@
       "category": "Social",
       "versions": [
         {
+          "version": "1.6-unsigned",
+          "date": "2026-12-23T03:17:23Z",
+          "downloadURL": "https://github.com/byteat/BiliPlus/releases/download/v1.6-unsigned/BiliPlus-unsigned.ipa",
+          "size": 4765339,
+          "releaseChannel": "prerelease",
+          "ipaBundleIdentifier": "com.example.biliplus"
+        },
+        {
           "version": "1.5-unsigned",
           "date": "2026-12-23T02:57:35Z",
           "downloadURL": "https://github.com/byteat/BiliPlus/releases/download/v1.5-unsigned/BiliPlus-unsigned.ipa",
