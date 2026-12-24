@@ -1,16 +1,16 @@
 {
-  "startedAt": "2026-12-24T17:15:26Z",
+  "startedAt": "2026-12-24T18:18:39Z",
   "finishedAt": null,
-  "status": "ok",
+  "status": "degraded",
   "counts": {
     "primaryApps": 274,
-    "secondaryApps": 151,
+    "secondaryApps": 149,
     "matchedApps": 67,
-    "importedApps": 84,
-    "totalApps": 358,
+    "importedApps": 82,
+    "totalApps": 356,
     "addedVersions": 66,
     "skippedIdenticalVersions": 6,
-    "totalVersions": 4352,
+    "totalVersions": 4326,
     "conflicts": 168,
     "duplicateBidGroups": 11,
     "duplicateBidEntries": 23,
@@ -19,7 +19,7 @@
     "preservePrimaryVerbatim": true,
     "strictRyP0Fields": true,
     "conflictPolicy": "merge",
-    "sha256": "bdd9eaba747866223c9c9d714e7db209c9d1eb705a05364953d1234952caf5d7"
+    "sha256": "9f6d66b27f4cff8c5caca53a3eeba7c60d1d23def1d04b540c797eb51fde6350"
   },
   "sources": {
     "ryp0": {
@@ -38,19 +38,11 @@
     },
     "one": {
       "url": "https://raw.githubusercontent.com/ios151/One-releases/main/altsource.json",
-      "type": "altstore-json",
-      "status": "ok",
-      "apps": 1,
-      "matched": 0,
-      "imported": 1
+      "status": "failed"
     },
     "insav": {
       "url": "https://raw.githubusercontent.com/ios151/Insav-releases/main/altsource.json",
-      "type": "altstore-json",
-      "status": "ok",
-      "apps": 1,
-      "matched": 0,
-      "imported": 1
+      "status": "failed"
     },
     "ireloc": {
       "url": "https://ireloc.com/api/source.json",
@@ -93,5 +85,5 @@
       "imported": 1
     }
   },
-  "feedSha256": "bdd9eaba747866223c9c9d714e7db209c9d1eb705a05364953d1234952caf5d7"
+  "feedSha256": "9f6d66b27f4cff8c5caca53a3eeba7c60d1d23def1d04b540c797eb51fde6350"
 }
