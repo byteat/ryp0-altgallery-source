@@ -1,17 +1,17 @@
 {
-  "startedAt": "2026-12-24T11:03:35Z",
+  "startedAt": "2026-12-24T13:47:16Z",
   "finishedAt": null,
   "status": "degraded",
   "counts": {
     "primaryApps": 274,
-    "secondaryApps": 148,
-    "matchedApps": 66,
+    "secondaryApps": 149,
+    "matchedApps": 67,
     "importedApps": 82,
     "totalApps": 356,
     "addedVersions": 66,
-    "skippedIdenticalVersions": 5,
-    "totalVersions": 4307,
-    "conflicts": 165,
+    "skippedIdenticalVersions": 6,
+    "totalVersions": 4315,
+    "conflicts": 168,
     "duplicateBidGroups": 11,
     "duplicateBidEntries": 23,
     "primaryDuplicateBidGroups": 11,
@@ -19,7 +19,7 @@
     "preservePrimaryVerbatim": true,
     "strictRyP0Fields": true,
     "conflictPolicy": "merge",
-    "sha256": "4a1913624121f9c5955fab732b8a3b73d8df88f449b2cdd04b68aa11e9ec880e"
+    "sha256": "2215ac55b73cfe7ee22c485a2b0501730b0a6ff36d4f89919bb4a6d54e3f44be"
   },
   "sources": {
     "ryp0": {
@@ -32,8 +32,8 @@
       "url": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json",
       "type": "altstore-json",
       "status": "ok",
-      "apps": 144,
-      "matched": 64,
+      "apps": 145,
+      "matched": 65,
       "imported": 80
     },
     "one": {
@@ -85,5 +85,5 @@
       "imported": 1
     }
   },
-  "feedSha256": "4a1913624121f9c5955fab732b8a3b73d8df88f449b2cdd04b68aa11e9ec880e"
+  "feedSha256": "2215ac55b73cfe7ee22c485a2b0501730b0a6ff36d4f89919bb4a6d54e3f44be"
 }
