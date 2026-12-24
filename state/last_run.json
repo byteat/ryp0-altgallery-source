@@ -1,16 +1,16 @@
 {
-  "startedAt": "2026-12-23T18:58:38Z",
+  "startedAt": "2026-12-24T00:20:13Z",
   "finishedAt": null,
   "status": "ok",
   "counts": {
     "primaryApps": 274,
-    "secondaryApps": 149,
+    "secondaryApps": 150,
     "matchedApps": 66,
-    "importedApps": 83,
-    "totalApps": 357,
+    "importedApps": 84,
+    "totalApps": 358,
     "addedVersions": 66,
     "skippedIdenticalVersions": 5,
-    "totalVersions": 4303,
+    "totalVersions": 4324,
     "conflicts": 165,
     "duplicateBidGroups": 11,
     "duplicateBidEntries": 23,
@@ -19,7 +19,7 @@
     "preservePrimaryVerbatim": true,
     "strictRyP0Fields": true,
     "conflictPolicy": "merge",
-    "sha256": "169fb7d3837db9a9fa28026d5af367f36583e37055499124caee5437cd572022"
+    "sha256": "d3dba7e246d83af99a0b18907d0062349077798eaf8b03e90aee50cf3c5a6b24"
   },
   "sources": {
     "ryp0": {
@@ -80,9 +80,9 @@
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
       "type": "github-releases",
       "status": "ok",
-      "apps": 0,
+      "apps": 1,
       "matched": 0,
-      "imported": 0
+      "imported": 1
     },
     "biliplus": {
       "url": "https://github.com/byteat/BiliPlus",
@@ -93,5 +93,5 @@
       "imported": 1
     }
   },
-  "feedSha256": "169fb7d3837db9a9fa28026d5af367f36583e37055499124caee5437cd572022"
+  "feedSha256": "d3dba7e246d83af99a0b18907d0062349077798eaf8b03e90aee50cf3c5a6b24"
 }
