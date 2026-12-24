@@ -6742,8 +6742,8 @@
       },
       "bundleIdentifier": "com.henrywizzrd.zyx",
       "bundleIdentifiers": [
-        "com.henrywizzrd.zyx.ios",
         "com.henrywizzrd.zyx",
+        "com.henrywizzrd.zyx.ios",
         "com.henrywizzrd.zyx.lab",
         "com.henrywizzrd.zyx.beta"
       ],
@@ -6764,13 +6764,26 @@
       "name": "ZYX",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/henrywizzrd/zyx/releases/download/ios-native-latest/ZYX-iOS-native-unsigned.ipa",
-        "checkedAt": "2026-12-23T22:12:45Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-24T02:25:55Z",
+        "checkedDownloadURL": "https://github.com/henrywizzrd/zyx/releases/download/v1.5.0/Zyx-unsigned.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "ZYX music which change your way listening and using music app",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.5.0",
+          "date": "2026-12-24T02:21:21Z",
+          "downloadURL": "https://github.com/henrywizzrd/zyx/releases/download/v1.5.0/Zyx-unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/henrywizzrd/zyx/releases/download/v1.5.0/Zyx-unsigned.ipa",
+          "size": 46669852,
+          "sha256": "fe5196d718c7b3a2b2e4b154d4488b1a893bcb2a9d75caa586d3e58ee675b099",
+          "ipaBundleIdentifier": "com.henrywizzrd.zyx",
+          "sourceAssetName": "Zyx-unsigned.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "693",
+          "sourceAppName": "Zyx"
+        },
         {
           "buildVersion": "141",
           "date": "2026-12-18T14:00:55Z",
@@ -65649,8 +65662,8 @@
     },
     {
       "name": "BiliPlus",
-      "catalogID": "project-9e20422f1d26ad05581dca95f7539728",
-      "bundleIdentifier": "com.byteat.biliplus.app",
+      "catalogID": "project-7f6d6371b3efbab2b946ed06ec6beb12",
+      "bundleIdentifier": "com.byteat.biliplus",
       "developerName": "byteat",
       "localizedDescription": "BiliPlus 是纯原生 SwiftUI 编写的第三方哔哩哔哩客户端，无 Flutter / WebView 壳，无第三方依赖；支持首页推荐、热门、分区、番剧、影视、直播、动态、搜索、评论、下载、听视频、高能进度条、CDN 线路与 WebDAV 备份。",
       "subtitle": "纯原生 SwiftUI 的第三方哔哩哔哩客户端，iOS 26 Liquid Glass 风格",
@@ -65662,7 +65675,7 @@
           "downloadURL": "https://github.com/byteat/BiliPlus/releases/download/v0.1/BiliPlus-unsigned.ipa",
           "size": 5400123,
           "releaseChannel": "release",
-          "ipaBundleIdentifier": "com.byteat.biliplus.app"
+          "ipaBundleIdentifier": "com.byteat.biliplus"
         }
       ],
       "iconURL": "https://raw.githubusercontent.com/byteat/BiliPlus/main/BiliPlus/Assets.xcassets/AppIcon.appiconset/appicon-1024.png",

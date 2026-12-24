@@ -89,7 +89,7 @@
       "name": "biliplus",
       "type": "github-releases",
       "repo": "byteat/BiliPlus",
-      "bundleIdentifier": "com.byteat.biliplus.app",
+      "bundleIdentifier": "com.byteat.biliplus",
       "appName": "BiliPlus",
       "developerName": "byteat",
       "subtitle": "纯原生 SwiftUI 的第三方哔哩哔哩客户端，iOS 26 Liquid Glass 风格",
@@ -138,7 +138,7 @@
     ],
     "preservePrimaryOrder": true,
     "maxVersionsPerApp": 0,
-    "excludeBundleIds": [],
+    "excludeBundleIds": ["com.example.biliplus", "com.byteat.biliplus.app"],
     "categoryOverrides": {
       "com.kdt.livecontainer": "Sideloading",
       "com.SideStore.SideStore": "Sideloading"
