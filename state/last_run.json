@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-25T13:43:40Z",
+  "startedAt": "2026-12-25T17:31:20Z",
   "finishedAt": null,
   "status": "ok",
   "counts": {
@@ -10,7 +10,7 @@
     "totalApps": 360,
     "addedVersions": 66,
     "skippedIdenticalVersions": 6,
-    "totalVersions": 4401,
+    "totalVersions": 4408,
     "conflicts": 168,
     "duplicateBidGroups": 11,
     "duplicateBidEntries": 23,
@@ -19,7 +19,7 @@
     "preservePrimaryVerbatim": true,
     "strictRyP0Fields": true,
     "conflictPolicy": "merge",
-    "sha256": "75c1e68cdb582ad575907ec5b50f969dd8da3d06208f0fab842f80896347ae3d"
+    "sha256": "42ad2cdf68621bd3497ef613391a5ab27d0735ff8fc3a2f5c0cfd213c4622b4f"
   },
   "sources": {
     "ryp0": {
@@ -93,5 +93,5 @@
       "imported": 1
     }
   },
-  "feedSha256": "75c1e68cdb582ad575907ec5b50f969dd8da3d06208f0fab842f80896347ae3d"
+  "feedSha256": "42ad2cdf68621bd3497ef613391a5ab27d0735ff8fc3a2f5c0cfd213c4622b4f"
 }
