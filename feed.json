@@ -41583,7 +41583,7 @@
         "historySyncPending": false,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-1ff0e3ae75e3d0da72d39e2cd4ac5d09",
-        "sourceURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/actions/runs/51535975978",
+        "sourceURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/actions/runs/51716462543",
         "workflowPath": ".github/workflows/update-app-project-1ff0e3ae75e3d0da72d39e2cd4ac5d09.yml"
       },
       "backup": {
@@ -41615,13 +41615,26 @@
       "name": "PiliPlus",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-c9e6c2f78fb11f5ecad8533881e39d192595a312-25994e659c7b.ipa",
-        "checkedAt": "2026-12-25T02:42:08Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-d4417ea6e2abcae562282d33e23f6a5f6ec2f99d-b81cb2f1ffe9.ipa",
+        "checkedAt": "2026-12-25T03:55:23Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "d4417ea6e2abcae562282d33e23f6a5f6ec2f99d",
+          "date": "2026-12-25T03:22:58Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-d4417ea6e2abcae562282d33e23f6a5f6ec2f99d-b81cb2f1ffe9.ipa",
+          "size": 25133763,
+          "sha256": "b81cb2f1ffe940ec5dd201e4db71249775fc6bb29dd223ce81f35573894be385",
+          "upstreamAssetURL": "https://api.github.com/repos/bggRGjQaUbCoE/PiliPlus/actions/artifacts/17821598918/zip",
+          "sourceAssetName": "PiliPlus_ios_2.2.1+5705.ipa",
+          "sourceAppName": "PiliPlus",
+          "ipaBundleIdentifier": "com.example.piliplus",
+          "releaseChannel": "actions",
+          "buildVersion": "5705"
+        },
         {
           "version": "c9e6c2f78fb11f5ecad8533881e39d192595a312",
           "date": "2026-12-24T07:27:17Z",
@@ -51394,7 +51407,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "org-zhaohe-miniwatts-c828cf18",
-        "sourceURL": "https://github.com/ResistanceTo/MiniWatts/actions/runs/51710501460",
+        "sourceURL": "https://github.com/ResistanceTo/MiniWatts/actions/runs/51713952786",
         "workflowPath": ".github/workflows/update-app-org-zhaohe-miniwatts-c828cf18.yml"
       },
       "backup": {
@@ -51421,13 +51434,37 @@
       "name": "MiniWatts",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-zhaohe-miniwatts-c828cf18-c4b997ef4c9095ff28bc748da7c107dae42edf2c-509812d62158.ipa",
-        "checkedAt": "2026-12-25T02:43:49Z",
-        "message": "Updated by private automation"
+        "checkedAt": "2026-12-25T03:33:32Z",
+        "checkedDownloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: ResistanceTo/MiniWatts.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.8.0",
+          "date": "2026-12-25T03:29:55Z",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa",
+          "upstreamAssetURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa",
+          "size": 3533319,
+          "sha256": "c76bd0c4edb6bda2fc60618c57a413b0ae74f37826804bed22b2e7d7b0c42fcb",
+          "ipaBundleIdentifier": "org.zhaohe.MiniWatts",
+          "sourceAssetName": "MiniWatts-unsigned.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "30"
+        },
+        {
+          "version": "53183884698e28ad568bb051c5da21680b188e8c",
+          "date": "2026-12-25T03:03:31Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/org-zhaohe-miniwatts-c828cf18-53183884698e28ad568bb051c5da21680b188e8c-21cc08103ed1.ipa",
+          "size": 3533308,
+          "sha256": "21cc08103ed10942abe27767e702e817a83a10e74aeb64a4b314dffb7883c2c5",
+          "upstreamAssetURL": "https://api.github.com/repos/ResistanceTo/MiniWatts/actions/artifacts/17821488231/zip",
+          "sourceAssetName": "MiniWatts-unsigned.ipa",
+          "ipaBundleIdentifier": "org.zhaohe.MiniWatts",
+          "releaseChannel": "actions",
+          "buildVersion": "30"
+        },
         {
           "version": "c4b997ef4c9095ff28bc748da7c107dae42edf2c",
           "date": "2026-12-25T02:35:58Z",
@@ -66680,6 +66717,14 @@
       "subtitle": "纯原生 SwiftUI 的第三方哔哩哔哩客户端，iOS 26 Liquid Glass 风格",
       "category": "Social",
       "versions": [
+        {
+          "version": "0.2.2",
+          "date": "2026-12-25T04:22:12Z",
+          "downloadURL": "https://github.com/byteat/BiliPlus/releases/download/v0.2.2/BiliPlus-unsigned.ipa",
+          "size": 5663593,
+          "releaseChannel": "release",
+          "ipaBundleIdentifier": "com.byteat.biliplus"
+        },
         {
           "version": "0.2.1",
           "date": "2026-12-25T03:22:21Z",
