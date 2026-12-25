@@ -23,6 +23,112 @@
   ],
   "apps": [
     {
+      "name": "DroidDeck-iOS",
+      "catalogID": "project-79f8761f730776ba370bf1ae3725476a",
+      "bundleIdentifier": "com.droiddeck.ios",
+      "developerName": "Droid-Deck",
+      "localizedDescription": "",
+      "subtitle": "",
+      "category": "EMU",
+      "versions": [
+        {
+          "version": "v0.3.13",
+          "date": "2026-12-25T18:46:11Z",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.13/DroidDeck.ipa",
+          "upstreamAssetURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.13/DroidDeck.ipa",
+          "size": 5389578,
+          "sha256": "e92919959bc026a768c05ef008c991bdf4ff18faecc060ebe2b4720144f4376b",
+          "ipaBundleIdentifier": "com.droiddeck.ios",
+          "sourceAssetName": "DroidDeck.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "103",
+          "sourceAppName": "DroidDeck"
+        },
+        {
+          "version": "2c4c270f293ae82e91d3b0c3ea9e1d475a141039",
+          "date": "2026-12-25T18:29:52Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-2c4c270f293ae82e91d3b0c3ea9e1d475a141039-50ed33b07496.ipa",
+          "size": 5389423,
+          "sha256": "50ed33b07496a99deedb67c0c2d687ac9dc2c0b3527082ed15bd0b5dc1719910",
+          "upstreamAssetURL": "https://api.github.com/repos/Droid-Deck/DroidDeck-iOS/actions/artifacts/17864544645/zip",
+          "sourceAssetName": "DroidDeck.ipa",
+          "sourceArchiveEntry": "DroidDeck.ipa",
+          "sourceAppName": "DroidDeck",
+          "ipaBundleIdentifier": "com.droiddeck.ios",
+          "releaseChannel": "actions",
+          "buildVersion": "101"
+        },
+        {
+          "version": "v0.3.12",
+          "date": "2026-12-25T18:17:17Z",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.12/DroidDeck.ipa",
+          "upstreamAssetURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.12/DroidDeck.ipa",
+          "size": 5389414,
+          "sha256": "ca37cb3dceca5316cd9a56a22b0f59d2c3b29db79fa1b778b4b7f24cb20fb72c",
+          "ipaBundleIdentifier": "com.droiddeck.ios",
+          "sourceAssetName": "DroidDeck.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "100",
+          "sourceAppName": "DroidDeck"
+        },
+        {
+          "version": "v0.3.11",
+          "date": "2026-12-25T18:02:13Z",
+          "downloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.11/DroidDeck.ipa",
+          "upstreamAssetURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.11/DroidDeck.ipa",
+          "size": 5388638,
+          "sha256": "a55df6338b229b4cd9abcf6f969c1891dd67d2a1a9ffc513197e637ab5f03404",
+          "ipaBundleIdentifier": "com.droiddeck.ios",
+          "sourceAssetName": "DroidDeck.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "98",
+          "sourceAppName": "DroidDeck"
+        },
+        {
+          "version": "69d6aea369371fb8fe21ef272ca224ce4d151329",
+          "date": "2026-12-25T17:23:06Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/mobile-imports/com.droiddeck.ios-f31cbf2458910310901adcb6af71bd61c21fd23853fdc502c03dcc68aa903a7c.ipa",
+          "size": 5388633,
+          "buildVersion": "97",
+          "releaseChannel": "actions",
+          "sha256": "f31cbf2458910310901adcb6af71bd61c21fd23853fdc502c03dcc68aa903a7c",
+          "sourceAppName": "DroidDeck",
+          "sourceAssetName": "DroidDeck.ipa",
+          "ipaBundleIdentifier": "com.droiddeck.ios",
+          "upstreamAssetURL": "https://api.github.com/repos/Droid-Deck/DroidDeck-iOS/actions/artifacts/17862568316/zip",
+          "sourceArchiveEntry": "DroidDeck.ipa"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/icons/com.droiddeck.ios-f31cbf245891.png",
+      "updatePolicy": "daily",
+      "githubProjectCard": true,
+      "appType": "Daily Update",
+      "status": {
+        "state": "healthy",
+        "checkedAt": "2026-12-25T18:48:22Z",
+        "checkedDownloadURL": "https://github.com/Droid-Deck/DroidDeck-iOS/releases/download/v0.3.13/DroidDeck.ipa",
+        "message": "Updated after package verification"
+      },
+      "importSource": {
+        "method": "github",
+        "historyLimit": 0,
+        "deliveryMode": "mirror-release",
+        "originURL": "https://api.github.com/repos/Droid-Deck/DroidDeck-iOS/actions/artifacts/17862568316/zip",
+        "sourceURL": "https://github.com/Droid-Deck/DroidDeck-iOS"
+      },
+      "githubURL": "https://github.com/Droid-Deck/DroidDeck-iOS",
+      "automation": {
+        "historySyncPending": true,
+        "repository": "Sami-Wali/ryP0-automation",
+        "configId": "project-79f8761f730776ba370bf1ae3725476a",
+        "sourceURL": "https://github.com/Droid-Deck/DroidDeck-iOS/actions/runs/51829443309",
+        "workflowPath": ".github/workflows/update-app-project-79f8761f730776ba370bf1ae3725476a.yml"
+      },
+      "bundleIdentifiers": [
+        "com.droiddeck.ios"
+      ]
+    },
+    {
       "name": "Xenith",
       "catalogID": "project-fd061d3f32e9e9b72ceb3e72bfa30ae6",
       "bundleIdentifier": "org.xenith.app",
@@ -5498,13 +5604,26 @@
       "name": "APP",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
-        "checkedAt": "2026-12-25T14:59:29Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-25T17:44:30Z",
+        "checkedDownloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.2/APP_3.3.2.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: pxx917144686/APP.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "3.3.2",
+          "date": "2026-12-25T17:39:02Z",
+          "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.2/APP_3.3.2.ipa",
+          "upstreamAssetURL": "https://github.com/pxx917144686/APP/releases/download/3.3.2/APP_3.3.2.ipa",
+          "size": 70257601,
+          "sha256": "b6b836bddc39eaa5e49d7bbf17809cc2d360bd35eb41e31341634b144a8f3bc9",
+          "ipaBundleIdentifier": "com.pxx917144686.App",
+          "sourceAssetName": "APP_3.3.2.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "1",
+          "sourceAppName": "APP"
+        },
         {
           "version": "3.3.1",
           "date": "2026-12-24T08:52:22Z",
@@ -62292,7 +62411,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "sideinstaller",
-        "sourceURL": "https://github.com/FrizzleM/SideInstaller/actions/runs/51780441478",
+        "sourceURL": "https://github.com/FrizzleM/SideInstaller/releases/tag/v2.7.1",
         "workflowPath": ".github/workflows/update-app-sideinstaller.yml"
       },
       "backup": {
@@ -62314,13 +62433,37 @@
       "name": "SideInstaller",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-1cc513ac83dfc473cbc6909115b99515a63d3ecd-0f63a7f95ae3.ipa",
-        "checkedAt": "2026-12-25T14:59:29Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.7.1-f4028906f73f.ipa",
+        "checkedAt": "2026-12-25T19:24:47Z",
+        "message": "Updated by private automation"
       },
       "tintColor": "#FF2D55",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v2.7.1",
+          "date": "2026-12-25T19:20:21Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-v2.7.1-f4028906f73f.ipa",
+          "size": 13495981,
+          "sha256": "f4028906f73fd996b7d0741d7302df80cd80fd1089fd11036f2953344b3ef366",
+          "upstreamAssetURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.1/SideInstaller.ipa",
+          "sourceAssetName": "SideInstaller.ipa",
+          "ipaBundleIdentifier": "com.frizzlem.sideinstaller",
+          "releaseChannel": "release",
+          "buildVersion": "1"
+        },
+        {
+          "version": "11c08685a948483420fa97680b9c48b299467f74",
+          "date": "2026-12-25T18:01:05Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/sideinstaller-11c08685a948483420fa97680b9c48b299467f74-cb075bc6135e.ipa",
+          "size": 13495993,
+          "sha256": "cb075bc6135e98443d91c8518fb478ef8197e22bada5a5b48aaf6ee8909735d5",
+          "upstreamAssetURL": "https://api.github.com/repos/FrizzleM/SideInstaller/actions/artifacts/17864663116/zip",
+          "sourceAssetName": "SideInstaller.ipa",
+          "ipaBundleIdentifier": "com.frizzlem.sideinstaller",
+          "releaseChannel": "actions",
+          "buildVersion": "1"
+        },
         {
           "version": "1cc513ac83dfc473cbc6909115b99515a63d3ecd",
           "date": "2026-12-25T11:49:46Z",
