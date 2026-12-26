@@ -2493,7 +2493,7 @@
         "historySyncPending": false,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-c3280a565e64904b82daa079694428b3",
-        "sourceURL": "https://github.com/iamgasgass/iLoaderX/actions/runs/51942671240",
+        "sourceURL": "https://github.com/iamgasgass/iLoaderX/actions/runs/51946530032",
         "workflowPath": ".github/workflows/update-app-project-c3280a565e64904b82daa079694428b3.yml"
       },
       "backup": {
@@ -2524,13 +2524,41 @@
       "name": "iLoaderX",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-f55bb44c74b25ddc4aa2d6aff0d9e22c0c9f0a81-e10f99167174.ipa",
-        "checkedAt": "2026-12-26T11:56:01Z",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-e0ad758bb37e7406e185352ccb90a0ff2b0bdbe6-e51925ffc70e.tipa",
+        "checkedAt": "2026-12-26T13:05:38Z",
         "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "e0ad758bb37e7406e185352ccb90a0ff2b0bdbe6",
+          "date": "2026-12-26T12:17:34Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-e0ad758bb37e7406e185352ccb90a0ff2b0bdbe6-e51925ffc70e.tipa",
+          "size": 27024182,
+          "sha256": "e51925ffc70e8e49d5ed9bd483c328fee1ff0e614e2ed3f50c76fbfedc007584",
+          "upstreamAssetURL": "https://api.github.com/repos/iamgasgass/iLoaderX/actions/artifacts/17913910066/zip",
+          "sourceAssetName": "iLoaderX.tipa",
+          "sourceArchiveEntry": "iLoaderX.tipa",
+          "sourceAppName": "iLoader X",
+          "ipaBundleIdentifier": "com.iamgasgass.iloaderx",
+          "releaseChannel": "actions",
+          "buildVersion": "100"
+        },
+        {
+          "version": "e0ad758bb37e7406e185352ccb90a0ff2b0bdbe6",
+          "date": "2026-12-26T12:17:34Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-c3280a565e64904b82daa079694428b3-e0ad758bb37e7406e185352ccb90a0ff2b0bdbe6-8ef54db7d28e.ipa",
+          "size": 26926827,
+          "sha256": "8ef54db7d28ea9bd378a14c1668b9db1d9dbcded17c73f0f9b9a306c3cec08a4",
+          "upstreamAssetURL": "https://api.github.com/repos/iamgasgass/iLoaderX/actions/artifacts/17913910066/zip",
+          "sourceAssetName": "iLoaderX.ipa",
+          "sourceArchiveEntry": "iLoaderX.ipa",
+          "sourceAppName": "iLoader X",
+          "ipaBundleIdentifier": "com.iamgasgass.iloaderx",
+          "releaseChannel": "actions",
+          "buildVersion": "100"
+        },
         {
           "version": "f55bb44c74b25ddc4aa2d6aff0d9e22c0c9f0a81",
           "date": "2026-12-26T11:42:05Z",
@@ -53061,7 +53089,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "com-example-kazumi-364d8606",
-        "sourceURL": "https://github.com/Predidit/Kazumi/actions/runs/51946906337",
+        "sourceURL": "https://github.com/Predidit/Kazumi/actions/runs/51950165682",
         "workflowPath": ".github/workflows/update-app-com-example-kazumi-364d8606.yml"
       },
       "backup": {
@@ -53088,13 +53116,25 @@
       "name": "Kazumi",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-5371ef2bf87ea1ebc4ec756f4794ff57bf5c29bb-9c83321ec49f.ipa",
-        "checkedAt": "2026-12-26T12:35:32Z",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-faa38fd326c3c00b434bf935825316e556b205c5-6123732aeebe.ipa",
+        "checkedAt": "2026-12-26T13:10:38Z",
         "message": "Updated by private automation"
       },
       "subtitle": "GitHub project request: Predidit/Kazumi.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "faa38fd326c3c00b434bf935825316e556b205c5",
+          "date": "2026-12-26T12:50:18Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-faa38fd326c3c00b434bf935825316e556b205c5-6123732aeebe.ipa",
+          "size": 31641957,
+          "sha256": "6123732aeebe347830dcc5640c5e5819e66e0fd85622429c0ed54d3bf6cc5b3c",
+          "upstreamAssetURL": "https://api.github.com/repos/Predidit/Kazumi/actions/artifacts/17912908753/zip",
+          "sourceAssetName": "Kazumi_ios_canary_no_sign.ipa",
+          "ipaBundleIdentifier": "com.example.kazumi",
+          "releaseChannel": "actions",
+          "buildVersion": "20501"
+        },
         {
           "version": "5371ef2bf87ea1ebc4ec756f4794ff57bf5c29bb",
           "date": "2026-12-26T12:20:56Z",
@@ -68229,6 +68269,14 @@
       "subtitle": "纯原生 SwiftUI 的第三方哔哩哔哩客户端，iOS 26 Liquid Glass 风格",
       "category": "Social",
       "versions": [
+        {
+          "version": "0.3.2",
+          "date": "2026-12-26T13:23:36Z",
+          "downloadURL": "https://github.com/byteat/BiliPlus/releases/download/v0.3.2/BiliPlus-unsigned.ipa",
+          "size": 5826729,
+          "releaseChannel": "release",
+          "ipaBundleIdentifier": "com.byteat.biliplus"
+        },
         {
           "version": "0.3.1",
           "date": "2026-12-26T08:47:27Z",
