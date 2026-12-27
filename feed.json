@@ -298,6 +298,32 @@
       "category": "Exploit",
       "versions": [
         {
+          "version": "v1.0.13",
+          "date": "2026-12-27T05:27:04Z",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.13/lara-f2.ipa",
+          "upstreamAssetURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.13/lara-f2.ipa",
+          "size": 6192945,
+          "sha256": "fa8216e888de5aed6079451a6dd8383b8b9f3ca05561288d063a56deac8f64a4",
+          "ipaBundleIdentifier": "com.example.calk1.lara",
+          "sourceAssetName": "lara-f2.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "14",
+          "sourceAppName": "lara-f2"
+        },
+        {
+          "version": "v1.0.12",
+          "date": "2026-12-27T05:04:21Z",
+          "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.12/lara-f2.ipa",
+          "upstreamAssetURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.12/lara-f2.ipa",
+          "size": 6192150,
+          "sha256": "fec456a9d216d8c2a86677e31dfa7fd2dc173117192c58fae18ee743325f1572",
+          "ipaBundleIdentifier": "com.example.calk1.lara",
+          "sourceAssetName": "lara-f2.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "13",
+          "sourceAppName": "lara-f2"
+        },
+        {
           "version": "1.0.11",
           "date": "2026-12-26T18:17:41Z",
           "downloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/nightly/lara.ipa",
@@ -317,9 +343,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/nightly/lara.ipa",
-        "checkedAt": "2026-12-27T03:06:00Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-27T05:34:56Z",
+        "checkedDownloadURL": "https://github.com/Ping-2o/lara-f2/releases/download/v1.0.13/lara-f2.ipa",
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
@@ -335,7 +361,11 @@
         "configId": "project-f3f7105fe267929ef9679dbdd165a614",
         "sourceURL": "https://github.com/Ping-2o/lara-f2",
         "workflowPath": ".github/workflows/update-app-project-f3f7105fe267929ef9679dbdd165a614.yml"
-      }
+      },
+      "bundleIdentifiers": [
+        "com.example.calk1.lara",
+        "com.roooot.lara"
+      ]
     },
     {
       "name": "DroidDeck-iOS",
@@ -346,6 +376,76 @@
       "subtitle": "",
       "category": "EMU",
       "versions": [
+        {
+          "version": "f3e9bf1fec80c534419fd3576270816fa76aef1c",
+          "date": "2026-12-27T05:12:47Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-f3e9bf1fec80c534419fd3576270816fa76aef1c-a20165350bbe.ipa",
+          "size": 5500076,
+          "sha256": "a20165350bbe120dc5792237c6a002291261aa608dd64f6261db038cceec407c",
+          "upstreamAssetURL": "https://api.github.com/repos/Droid-Deck/DroidDeck-iOS/actions/artifacts/17956727770/zip",
+          "sourceAssetName": "DroidDeck.ipa",
+          "sourceArchiveEntry": "DroidDeck.ipa",
+          "sourceAppName": "DroidDeck",
+          "ipaBundleIdentifier": "com.droiddeck.ios",
+          "releaseChannel": "actions",
+          "buildVersion": "195"
+        },
+        {
+          "version": "91d2a94161bc22fba1f2341c13889cc8a462cdaa",
+          "date": "2026-12-27T04:42:10Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-91d2a94161bc22fba1f2341c13889cc8a462cdaa-1c69ce713f17.ipa",
+          "size": 5492597,
+          "sha256": "1c69ce713f1759bef3f2a77fd1132328ac502ae59decb9b6cde48e9eacac5649",
+          "upstreamAssetURL": "https://api.github.com/repos/Droid-Deck/DroidDeck-iOS/actions/artifacts/17954768990/zip",
+          "sourceAssetName": "DroidDeck.ipa",
+          "sourceArchiveEntry": "DroidDeck.ipa",
+          "sourceAppName": "DroidDeck",
+          "ipaBundleIdentifier": "com.droiddeck.ios",
+          "releaseChannel": "actions",
+          "buildVersion": "194"
+        },
+        {
+          "version": "722f8b5b21b2d1d97af1ac3bb7b817b7e3f74d4b",
+          "date": "2026-12-27T04:16:16Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-722f8b5b21b2d1d97af1ac3bb7b817b7e3f74d4b-fc295602a4f3.ipa",
+          "size": 5490482,
+          "sha256": "fc295602a4f3565974e701402583a14f7ec47e89d7f09682c4324fdeb5a85623",
+          "upstreamAssetURL": "https://api.github.com/repos/Droid-Deck/DroidDeck-iOS/actions/artifacts/17953509368/zip",
+          "sourceAssetName": "DroidDeck.ipa",
+          "sourceArchiveEntry": "DroidDeck.ipa",
+          "sourceAppName": "DroidDeck",
+          "ipaBundleIdentifier": "com.droiddeck.ios",
+          "releaseChannel": "actions",
+          "buildVersion": "193"
+        },
+        {
+          "version": "d5aa0c345404c2f7044b533df7e43259f8982ee3",
+          "date": "2026-12-27T03:37:36Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-d5aa0c345404c2f7044b533df7e43259f8982ee3-fa4d7f7b44fb.ipa",
+          "size": 5486740,
+          "sha256": "fa4d7f7b44fb74496705b44d6b5d6a742570da8b17b0d51a762133761a74d82e",
+          "upstreamAssetURL": "https://api.github.com/repos/Droid-Deck/DroidDeck-iOS/actions/artifacts/17952832764/zip",
+          "sourceAssetName": "DroidDeck.ipa",
+          "sourceArchiveEntry": "DroidDeck.ipa",
+          "sourceAppName": "DroidDeck",
+          "ipaBundleIdentifier": "com.droiddeck.ios",
+          "releaseChannel": "actions",
+          "buildVersion": "192"
+        },
+        {
+          "version": "263891619cb6bef0f505e45a6315ed6b26e64535",
+          "date": "2026-12-27T03:21:06Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-263891619cb6bef0f505e45a6315ed6b26e64535-dde82c858256.ipa",
+          "size": 5486068,
+          "sha256": "dde82c8582569489b695d96860d5ecdc0f5a1dbd69193adb7854e6a5a80a310a",
+          "upstreamAssetURL": "https://api.github.com/repos/Droid-Deck/DroidDeck-iOS/actions/artifacts/17951784623/zip",
+          "sourceAssetName": "DroidDeck.ipa",
+          "sourceArchiveEntry": "DroidDeck.ipa",
+          "sourceAppName": "DroidDeck",
+          "ipaBundleIdentifier": "com.droiddeck.ios",
+          "releaseChannel": "actions",
+          "buildVersion": "191"
+        },
         {
           "version": "e551eea63b250fcba9ddf8618f051c7a573cc516",
           "date": "2026-12-27T03:07:37Z",
@@ -1237,8 +1337,8 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-e551eea63b250fcba9ddf8618f051c7a573cc516-cd97def25f45.ipa",
-        "checkedAt": "2026-12-27T03:19:41Z",
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-79f8761f730776ba370bf1ae3725476a-f3e9bf1fec80c534419fd3576270816fa76aef1c-a20165350bbe.ipa",
+        "checkedAt": "2026-12-27T05:26:01Z",
         "message": "Updated by private automation"
       },
       "importSource": {
@@ -1253,7 +1353,7 @@
         "historySyncPending": false,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-79f8761f730776ba370bf1ae3725476a",
-        "sourceURL": "https://github.com/Droid-Deck/DroidDeck-iOS/actions/runs/52048515597",
+        "sourceURL": "https://github.com/Droid-Deck/DroidDeck-iOS/actions/runs/52061274559",
         "workflowPath": ".github/workflows/update-app-project-79f8761f730776ba370bf1ae3725476a.yml"
       },
       "bundleIdentifiers": [
@@ -1269,6 +1369,45 @@
       "subtitle": "",
       "category": "EMU",
       "versions": [
+        {
+          "version": "emulators-v0.3.4",
+          "date": "2026-12-27T04:55:36Z",
+          "downloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.4/Xenith-Emulators-Only.ipa",
+          "upstreamAssetURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.4/Xenith-Emulators-Only.ipa",
+          "size": 403209567,
+          "sha256": "eb0222eb84749e922608c568abb27ac024c025d772d2ba4780d04d78217886ec",
+          "ipaBundleIdentifier": "org.xenith.app",
+          "sourceAssetName": "Xenith-Emulators-Only.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "127",
+          "sourceAppName": "Xenith"
+        },
+        {
+          "version": "emulators-v0.3.4",
+          "date": "2026-12-27T04:55:36Z",
+          "downloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.4/Xenith-WiiU-Emulators-Only.ipa",
+          "upstreamAssetURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.4/Xenith-WiiU-Emulators-Only.ipa",
+          "size": 123538851,
+          "sha256": "fb64a1ddaefe7e3fa29ffe2b108395f19cb81efb4fb73cf84138e73f5555f6cc",
+          "ipaBundleIdentifier": "org.xenith.wiiu",
+          "sourceAssetName": "Xenith-WiiU-Emulators-Only.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "127",
+          "sourceAppName": "Xenith Wii U"
+        },
+        {
+          "version": "emulators-v0.3.4",
+          "date": "2026-12-27T04:55:36Z",
+          "downloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.4/Xenith-Xbox-Emulators-Only.ipa",
+          "upstreamAssetURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.4/Xenith-Xbox-Emulators-Only.ipa",
+          "size": 81920117,
+          "sha256": "431336c07273ac846c2f5b3dd5e3e7c95284c9120bfa4f29e9dfb6cacee452eb",
+          "ipaBundleIdentifier": "org.xenith.xbox",
+          "sourceAssetName": "Xenith-Xbox-Emulators-Only.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "127",
+          "sourceAppName": "Xenith Xbox"
+        },
         {
           "version": "emulators-v0.3.2",
           "date": "2026-12-25T20:28:42Z",
@@ -1355,9 +1494,9 @@
       "appType": "Daily Update",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.2/Xenith-Emulators-Only.ipa",
-        "checkedAt": "2026-12-27T03:06:00Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-27T05:01:22Z",
+        "checkedDownloadURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.4/Xenith-Emulators-Only.ipa",
+        "message": "Updated after package verification"
       },
       "importSource": {
         "method": "github",
@@ -3113,13 +3252,26 @@
       "name": "alink-apps-plus",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.3-build325/ALink-Apps-Plus-1.4.3-build325.ipa",
-        "checkedAt": "2026-12-27T03:06:00Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-27T04:35:27Z",
+        "checkedDownloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.4-build332/ALink-Apps-Plus-1.4.4-build332.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: pcgger/alink-apps-plus.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.4.4-build332",
+          "date": "2026-12-27T04:33:06Z",
+          "downloadURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.4-build332/ALink-Apps-Plus-1.4.4-build332.ipa",
+          "upstreamAssetURL": "https://github.com/pcgger/alink-apps-plus/releases/download/v1.4.4-build332/ALink-Apps-Plus-1.4.4-build332.ipa",
+          "size": 580236864,
+          "sha256": "b92ee32ad22720bd23775175e5053ef4340296759b63e87fbc0615ac872a9d0a",
+          "ipaBundleIdentifier": "com.pcgger.alink.apps.plus",
+          "sourceAssetName": "ALink-Apps-Plus-1.4.4-build332.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "332",
+          "sourceAppName": "ALink Apps+"
+        },
         {
           "version": "v1.4.3-build325",
           "date": "2026-12-26T20:45:57Z",
@@ -8232,13 +8384,26 @@
       "name": "Gester",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/sasobhabha/Gester/releases/download/v3/Gester.ipa",
-        "checkedAt": "2026-12-27T03:06:00Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-27T04:08:22Z",
+        "checkedDownloadURL": "https://github.com/sasobhabha/Gester/releases/download/5-icon-dock/Gester.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: sasobhabha/Gester.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "5-icon-dock",
+          "date": "2026-12-27T04:04:00Z",
+          "downloadURL": "https://github.com/sasobhabha/Gester/releases/download/5-icon-dock/Gester.ipa",
+          "upstreamAssetURL": "https://github.com/sasobhabha/Gester/releases/download/5-icon-dock/Gester.ipa",
+          "size": 1355601,
+          "sha256": "9f9ea496356089f6036a6b690b10a36c4df85bbde4728263ff9b41651c3083df",
+          "ipaBundleIdentifier": "com.shashwath.gester",
+          "sourceAssetName": "Gester.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "1",
+          "sourceAppName": "Gester"
+        },
         {
           "version": "v3",
           "date": "2026-12-26T06:53:33Z",
@@ -43872,7 +44037,7 @@
         "historySyncPending": false,
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "project-1ff0e3ae75e3d0da72d39e2cd4ac5d09",
-        "sourceURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/actions/runs/51760709995",
+        "sourceURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/actions/runs/52060074028",
         "workflowPath": ".github/workflows/update-app-project-1ff0e3ae75e3d0da72d39e2cd4ac5d09.yml"
       },
       "backup": {
@@ -43904,13 +44069,39 @@
       "name": "PiliPlus",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2%2B5717.ipa",
-        "checkedAt": "2026-12-27T03:06:00Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-3a69534d47a8de9519c533aa2248136d412f5dce-9ab1f0f9bfa5.ipa",
+        "checkedAt": "2026-12-27T05:16:37Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "3a69534d47a8de9519c533aa2248136d412f5dce",
+          "date": "2026-12-27T05:01:12Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-3a69534d47a8de9519c533aa2248136d412f5dce-9ab1f0f9bfa5.ipa",
+          "size": 25142443,
+          "sha256": "9ab1f0f9bfa5ba3d86ad660416562c5d5d29baa0ea1d38a1b03313800fd8c910",
+          "upstreamAssetURL": "https://api.github.com/repos/bggRGjQaUbCoE/PiliPlus/actions/artifacts/17955639361/zip",
+          "sourceAssetName": "PiliPlus_ios_2.2.2+5725.ipa",
+          "sourceAppName": "PiliPlus",
+          "ipaBundleIdentifier": "com.example.piliplus",
+          "releaseChannel": "actions",
+          "buildVersion": "5725"
+        },
+        {
+          "version": "cca1335579b9b2cec91234ecca589c95ea5db8e6",
+          "date": "2026-12-27T04:04:07Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/project-1ff0e3ae75e3d0da72d39e2cd4ac5d09-cca1335579b9b2cec91234ecca589c95ea5db8e6-7bd5edb5870f.ipa",
+          "size": 25142048,
+          "sha256": "7bd5edb5870ffd71432901a84eed8fe075ac529b66376d67d3c14698cdeb4639",
+          "upstreamAssetURL": "https://api.github.com/repos/bggRGjQaUbCoE/PiliPlus/actions/artifacts/17953348640/zip",
+          "sourceAssetName": "PiliPlus_ios_2.2.2+5723.ipa",
+          "sourceAppName": "PiliPlus",
+          "ipaBundleIdentifier": "com.example.piliplus",
+          "releaseChannel": "actions",
+          "buildVersion": "5723"
+        },
         {
           "version": "2.2.2-pre",
           "date": "2026-12-26T10:47:21Z",
@@ -54140,7 +54331,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "com-example-kazumi-364d8606",
-        "sourceURL": "https://github.com/Predidit/Kazumi/actions/runs/51950165682",
+        "sourceURL": "https://github.com/Predidit/Kazumi/actions/runs/52058768409",
         "workflowPath": ".github/workflows/update-app-com-example-kazumi-364d8606.yml"
       },
       "backup": {
@@ -54167,13 +54358,37 @@
       "name": "Kazumi",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-faa38fd326c3c00b434bf935825316e556b205c5-6123732aeebe.ipa",
-        "checkedAt": "2026-12-27T03:06:00Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-7274d9f5921a4a067a387ddcc3958fa1024ac2e3-81cdf68ae17f.ipa",
+        "checkedAt": "2026-12-27T05:02:27Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "GitHub project request: Predidit/Kazumi.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "7274d9f5921a4a067a387ddcc3958fa1024ac2e3",
+          "date": "2026-12-27T04:47:42Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-7274d9f5921a4a067a387ddcc3958fa1024ac2e3-81cdf68ae17f.ipa",
+          "size": 31643448,
+          "sha256": "81cdf68ae17f69a6933846ebc77451ef9f19d52389f7776003265cb74305f15f",
+          "upstreamAssetURL": "https://api.github.com/repos/Predidit/Kazumi/actions/artifacts/17955642210/zip",
+          "sourceAssetName": "Kazumi_ios_canary_no_sign.ipa",
+          "ipaBundleIdentifier": "com.example.kazumi",
+          "releaseChannel": "actions",
+          "buildVersion": "20501"
+        },
+        {
+          "version": "0c105bc88d569d63aa68a34a1a1da9d03ae358a3",
+          "date": "2026-12-27T04:09:34Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-example-kazumi-364d8606-0c105bc88d569d63aa68a34a1a1da9d03ae358a3-6f7462ee3e8c.ipa",
+          "size": 31643514,
+          "sha256": "6f7462ee3e8c51e460274b609a2af22f33051317c3dfcb45c5497d0633dd180c",
+          "upstreamAssetURL": "https://api.github.com/repos/Predidit/Kazumi/actions/artifacts/17954641185/zip",
+          "sourceAssetName": "Kazumi_ios_canary_no_sign.ipa",
+          "ipaBundleIdentifier": "com.example.kazumi",
+          "releaseChannel": "actions",
+          "buildVersion": "20501"
+        },
         {
           "version": "faa38fd326c3c00b434bf935825316e556b205c5",
           "date": "2026-12-26T12:50:18Z",
@@ -59685,7 +59900,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "com-willfaust-madeora-e97f8532",
-        "sourceURL": "https://github.com/willfaust/Madeira/actions/runs/52040479766",
+        "sourceURL": "https://github.com/willfaust/Madeira/actions/runs/52058107945",
         "workflowPath": ".github/workflows/update-app-com-willfaust-madeora-e97f8532.yml"
       },
       "backup": {
@@ -59711,13 +59926,49 @@
       "name": "Madeira",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-6d79c0113d247582daff8f3a59ddba6c0a0f93d9-6d391d46ca94.ipa",
-        "checkedAt": "2026-12-27T03:06:00Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-d849f5cfa2c3523fc0fd9b75fc653f521cb30b19-686bbc3edc0f.ipa",
+        "checkedAt": "2026-12-27T05:34:14Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "d849f5cfa2c3523fc0fd9b75fc653f521cb30b19",
+          "date": "2026-12-27T04:41:03Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-d849f5cfa2c3523fc0fd9b75fc653f521cb30b19-686bbc3edc0f.ipa",
+          "size": 290528986,
+          "sha256": "686bbc3edc0fc7e83fd59a44ba390828c8626bf44dce74e3317dd39afbbb2b60",
+          "upstreamAssetURL": "https://api.github.com/repos/willfaust/Madeira/actions/artifacts/17957415551/zip",
+          "sourceAssetName": "Madeira.ipa",
+          "ipaBundleIdentifier": "com.willfaust.madeora",
+          "releaseChannel": "actions",
+          "buildVersion": "323"
+        },
+        {
+          "version": "a66bd436c9668df5d7dcc76d738d5d62b1bdcbbb",
+          "date": "2026-12-27T04:13:57Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-a66bd436c9668df5d7dcc76d738d5d62b1bdcbbb-8bd3fc5ef24d.ipa",
+          "size": 290528907,
+          "sha256": "8bd3fc5ef24dc76e4b3434f8bd192573a1b7dc8661c102fa8be8ac6b768413d1",
+          "upstreamAssetURL": "https://api.github.com/repos/willfaust/Madeira/actions/artifacts/17954674658/zip",
+          "sourceAssetName": "Madeira.ipa",
+          "ipaBundleIdentifier": "com.willfaust.madeora",
+          "releaseChannel": "actions",
+          "buildVersion": "323"
+        },
+        {
+          "version": "v0.3.23",
+          "date": "2026-12-27T03:29:03Z",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.23/Madeira-0.3.23.ipa",
+          "upstreamAssetURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.23/Madeira-0.3.23.ipa",
+          "size": 446446934,
+          "sha256": "5f00b818f52b98952b84dd5f21f05fa627799818d594160f9695f1e14306364a",
+          "ipaBundleIdentifier": "com.willfaust.madeora",
+          "sourceAssetName": "Madeira-0.3.23.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "323"
+        },
         {
           "version": "6d79c0113d247582daff8f3a59ddba6c0a0f93d9",
           "date": "2026-12-27T01:50:50Z",
@@ -61453,12 +61704,12 @@
           "version": "v0.1.0"
         },
         {
-          "version": "0.3.13",
-          "date": "2026-12-26T06:40:43Z",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.13/Madeira-0.3.13.ipa",
-          "size": 435385145,
+          "version": "0.3.23",
+          "date": "2026-12-27T03:29:03Z",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.23/Madeira-0.3.23.ipa",
+          "size": 446446934,
           "releaseChannel": "release",
-          "localizedDescription": "**New since 0.3.6** (0.3.7 to 0.3.12 were test builds: everything in them is here)\n\n**The app**\n- A new look for the Library and the game page, with wide art and the game's own pictures. Settings > Appearance > New Library look turns it off\n- A controller now works on the starting screen and in the in-game menu\n- Mods: picking a file once is enough\n- JIT setup explains the free WireGuard app when LocalDevVPN is not installed, because LocalDevVPN left the App Store. It needs SideStore 0.7.0 or newer and Wi-Fi. If you already have LocalDevVPN, keep it: nothing changes for you\n- Touch: with Pointer mode on Relative, the game's own cursor is drawn while you move it with a finger, and a tap clicks there\n- A game keeps running when the launcher that started it closes by itself\n- When Steam refuses to start a game, Madeira says why in words instead of a number\n- \"Fix this game automatically\" can use settings that already worked for the same game on the same model of iPhone or iPad\n- The Christmas and New Year look is gone. The small firework spinner stays\n- The \"Does it run?\" list has results up to December 25\n\n**Speed and memory**\n- DirectX 9, 10 and 11 games have less to do for every drawn object. This can use up to 48 MB more memory. To turn it off for a game, put `env.MADEIRA_DXMT_DYN_FAST = 0` in its settings\n- Calls from 64-bit games into Windows' own files are found faster\n- Counter-Strike 2, Deadlock and Heavy Rain's demo keep drawing while new shaders are made, so they should stutter less\n- iPhones and iPads with 4 GB of memory take less memory for translated code after a game closed early\n\n**Games**\n- New or updated settings and fixes for Resident Evil Requiem, Roblox Studio, Overwatch, Black Ops III, BeamNG.drive, Elden Ring, Sekiro, Slay the Spire 2, Fallout 76, Crusader Kings III, inZOI, MechWarrior 5: Clans, LIMBO, Splinter Cell: Chaos Theory, Need for Speed: Underground 2, Schedule I, Supermarket Together, FNaF Remake Maps, Asphalt Legends and more. Many come from game logs and are not confirmed on a device yet. If you changed a game's settings, use Reset to Recommended at the bottom of them\n- Godot 4 games start on OpenGL instead of closing at start\n- Windows Media movies play in more games, and videos in 64-bit games have the right blue\n- 32-bit games that crashed while asking for the graphics card, such as BioShock Infinite and Celeste, get an answer\n\n**From pull requests**\n- Windows Media movies, a Windows language for each game (Japanese, Simplified and Traditional Chinese) and settings for Aokana, by wenze-allen\n- Screen shapes that follow an iPhone Duo's fold, by Lee Simpson\n- Two compatibility settings for number handling and video, by yufeiran\n\n**Before you install**\n- It installs over the version you have and uses the same app ID. The build number is 313.\n- Game logs are sent to the Madeira team after each run. To stop that: Settings > Logs > Send crash reports.\n\n**Source:** the source zip below is the full source this build was made from. GitHub's own \"Source code\" links leave out Wine, FEX, DXMT and Madeira Dock.\n\nSource of the MIDI sound bank (TimGM6mb, GPL-2.0) with its notices: Madeira-0.3.13-soundfont-source.zip\n\nMadeira is by Will Faust and its contributors. All credits and licences are in the app and in the source zip.\n\n---\n\nWill Faust created Madeira, and none of this would be possible without him. Support him on Cash App: [&#36;willfaustcubergang](https://cash.app/$willfaustcubergang)\n\nCoffees help pay for Get Help and Claude, the tools behind every build. https://buymeacoffee.com/camhawk",
+          "localizedDescription": "**New since 0.3.19** (0.3.20 to 0.3.22 were test builds: everything in them is here)\n\n<!-- news: Runtime downloads that carry on after a stall, message boxes that take taps, and fixes for Halo MCC and Fallout 76. -->\n\n**The app**\n- Downloads in Settings > Runtimes try again and go on where they stopped, instead of ending with \"The request timed out\"\n- A Steam download now says why it doesn't come from a PC on your network, and Madeira finds some PCs it used to miss\n- When Steam refuses to start a game, the start screen says so and tells you what to do, instead of \"Steam is installing content\"\n- Madeira goes back to the Library after you leave a game that was started by a launcher, instead of staying on its last picture\n- The app icon is lit from behind, and it should show your wallpaper through it with the iPhone's Clear icon look\n\n**Games**\n- OK and X on a game's own message box should take taps, also when the box is drawn over the game\n- Resident Evil Requiem and other DirectX 12 games should no longer stop when Apple's shader converter crashes once: Madeira tries again\n- Halo: The Master Chief Collection should get past its loading screen to the Microsoft sign-in on the first start\n- Fallout 76 should no longer close right at the start\n- Minecraft Dungeons II (Xbox copy) is told that you are signed in and online\n- Overwatch gets two more fixes. It still doesn't get into the game\n- Aokana has new recommended settings (thanks to wenze-allen)\n\n**Before you install**\n- It installs over the version you have and uses the same app ID. The build number is 323.\n- Game logs are sent to the Madeira team after each run. To stop that: Settings > Logs > Send crash reports.\n\n**What might not work yet**\n- This version has passed its tests on a computer and has run once on an iPad. It has not been run on an iPhone yet, and the new fixes are not confirmed on a device. If something is worse than before, 0.3.19 is still here to download, and a report with Get Help in the app helps.\n- Madeira's own VPN for JIT needs a paid certificate and a signer that allows it. If it stays off, LocalDevVPN works as before.\n\n**Source:** the source zip below is the full source this build was made from. GitHub's own \"Source code\" links leave out Wine, FEX, DXMT and Madeira Dock.\n\nSource of the MIDI sound bank (TimGM6mb, GPL-2.0) with its notices: Madeira-0.3.23-soundfont-source.zip\n\nMadeira is by Will Faust and its contributors. All credits and licences are in the app and in the source zip.\n\n---\n\nWill Faust created Madeira, and none of this would be possible without him. Support him on Cash App: [&#36;willfaustcubergang](https://cash.app/$willfaustcubergang)\n\nIf Madeira got your game running, a coffee helps keep the fixes coming. It pays for the Get Help server and Claude. https://buymeacoffee.com/camhawk",
           "ipaBundleIdentifier": "com.willfaust.madeora"
         }
       ]
@@ -62606,13 +62857,25 @@
       "name": "Husk",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Leviidev/Husk/releases/download/3.4/Husk.ipa",
-        "checkedAt": "2026-12-27T03:06:00Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-27T05:05:31Z",
+        "checkedDownloadURL": "https://github.com/Leviidev/Husk/releases/download/3.5/Husk.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "3.5",
+          "date": "2026-12-27T05:00:57Z",
+          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.5/Husk.ipa",
+          "upstreamAssetURL": "https://github.com/Leviidev/Husk/releases/download/3.5/Husk.ipa",
+          "size": 316417852,
+          "sha256": "a3ba370ffd921393c5d60bb2ad0344d654534325b1e1346e4e25bd979d0c266b",
+          "ipaBundleIdentifier": "com.husk.app",
+          "sourceAssetName": "Husk.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "150"
+        },
         {
           "date": "2026-11-05T03:33:53Z",
           "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.4/Husk.ipa",
@@ -63886,7 +64149,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "xenios",
-        "sourceURL": "https://github.com/xenios-jp/XeniOS/releases/tag/release-v2.4.8-build-12689",
+        "sourceURL": "https://github.com/xenios-jp/XeniOS/releases/tag/release-v2.4.9-build-12718",
         "workflowPath": ".github/workflows/update-app-xenios.yml"
       },
       "backup": {
@@ -63912,13 +64175,25 @@
       "name": "Xenios",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.8-build-12689-ee8987c8fd21.ipa",
-        "checkedAt": "2026-12-27T03:06:00Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.9-build-12718-e30551593c1e.ipa",
+        "checkedAt": "2026-12-27T04:00:15Z",
+        "message": "Updated by private automation"
       },
       "tintColor": "#FF5733",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "release-v2.4.9-build-12718",
+          "date": "2026-12-27T03:53:54Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/xenios-release-v2.4.9-build-12718-e30551593c1e.ipa",
+          "size": 54092252,
+          "sha256": "e30551593c1e367b35c819bd40a95d52604a555d01ca538d3d117974361cbf88",
+          "upstreamAssetURL": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.9-build-12718/xenios_ios_iphone_ipad.ipa",
+          "sourceAssetName": "xenios_ios_iphone_ipad.ipa",
+          "ipaBundleIdentifier": "com.xenios.jp",
+          "releaseChannel": "release",
+          "buildVersion": "12718"
+        },
         {
           "version": "release-v2.4.8-build-12689",
           "date": "2026-12-26T05:52:37Z",
@@ -67218,12 +67493,12 @@
       "category": "Movies",
       "versions": [
         {
-          "version": "2.2.4",
-          "date": "2026-12-22T12:01:28Z",
-          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.2.4/bili-release-unsigned.ipa",
-          "size": 26321235,
+          "version": "2.3",
+          "date": "2026-12-27T04:52:11Z",
+          "downloadURL": "https://github.com/Rone89/cilicili/releases/download/v2.3/bili-release-unsigned.ipa",
+          "size": 26951462,
           "releaseChannel": "release",
-          "localizedDescription": "## v2.2.4 更新说明（Build 1127）\n\n本版本在 `v2.2.3`（Build `1040`）基础上，全面聚焦 **蜂窝与弱网视频起播全链路极速优化**、**iPad 与折叠屏（iPhone Duo）大屏交互升级**、**动态页 UP 主动态中心重构** 以及 **iPad 网格列数三档自定义调节**，累计合入 Build `1041`–`1127` 共 87 个迭代构建。\n\n---\n\n### 一、视频与直播起播全链路极速优化\n\n- **预解码池与零 `await` 同步 HLS 建桥**：\n  - 新增 `VideoPlaybackStandbyPool` 单槽预解码池与 `HLSBridgeRoutePlanCache` 同步建桥缓存；支持按压即预解码、滑屏误触 `260ms` 自动回收，以及跨视频残留立即停播回收。\n  - `HLSBridgeRoutePlanCache` 缓存键去序化并支持命中时实时重绑优选 CDN 节点；DASH 流 `standbyIdentity` 改为不可变流身份，免疫 `upos`/`mcdn` 节点重排失配。\n  - 在正常蜂窝网络下放开极轻量 `.routePlanOnly`（仅 ~6–10 KB `init+sidx`，零媒体分片），激活蜂窝零 `await` 同步建桥；低数据/省电/高温模式维持零预热门控。\n  - 真机蜂窝网络实测（`n=24`）：`播放器 Prepare` P50 降至 **`6ms`**，`VideoPlaybackStandbyPool` 启动后 **`15/15` 100% 命中（0 失配、0 驱逐）**，`总首帧` P50 **`408ms`** / P90 **`720ms`**。\n- **路由预热、首片推测预取与智能对冲**：\n  - 路由打开瞬间预热并复用 `VideoDetailViewModel`，消除页面过渡与详情拉取之间的空隙；支持 `seg-0` 流式推测预取、共享单端口本地 HLS 代理自愈、T0–T4 优先级调度、WBI `-352` 自动刷新与正常蜂窝 `220ms` 延迟对冲。\n  - 新增直播 HLS-TS 本地代理、分片快速故障转移与按压预热。\n- **SWR 本地快照与诊断仪表盘**：\n  - 首页、动态、观看记录等页面引入感知零等待 SWR 磁盘快照与预加载准入控制；观看记录新增分类筛选、按日期分组与单条左滑删除。\n  - 新增「起播各阶段耗时（P50/P90）与预解码池/SWR 命中率」诊断汇总报告，按构建号自动隔离统计口径。\n\n---\n\n### 二、iPad 与折叠屏（iPhone Duo）大屏体验升级\n\n- **iPad 网格列数三档自定义调节**（响应 #92）：\n  - 在 **我的 → 设置 → 首页、动态与搜索** 中（紧邻「视频封面比例」，仅 iPad 显示）新增 **iPad 网格列数** 设置，提供 **宽松（竖 2 横 3）**、**标准（竖 3 横 4，默认）**、**紧凑（竖 4 横 5）** 三档；统一生效于首页、每日必看、直播、动态、搜索发现与 UP 主空间，窄分屏仍自动按宽度退化，且自动纳入设置备份与恢复。\n- **大屏顶栏与视频详情页 Apple HIG 精修**：\n  - 首页与动态页在 iPad 和 Duo 内屏统一采用原生居中 Liquid Glass 分段切换器与左上头像/右上隐藏页入口，支持底部 Tab 自由排序（允许将首页移出首位）并修复 `TabBar` 显隐与搜索 Tab 切换同步。\n  - 视频详情页在 iPad / Duo 分栏模式下优化 UP 主信息与圆形互动操作条（默认展示互动数量并支持设置切换）、左下角返回与全宽评论输入条，并放开全屏播控栏最大宽度限制。\n  - 弹幕智能防挡改由 `CAKeyframeAnimation` 驱动并加固字形光栅化；全屏大屏页面默认隐藏状态栏。\n\n---\n\n### 三、动态页「UP 主动态中心」重构\n\n- 在动态页「UP 主」Tab 新增 **UP 主动态中心**（`DynamicUPHubContainer`）：大屏横屏采用左右双栏分栏工作台，竖屏与手机端采用分组卡片工作台，统一横竖屏已选 UP 主顶部卡片样式，滚屏自动隐藏冗余标题并完善可见视频卡片的详情预热。\n\n---\n\n### 四、产物校验信息\n\n- **对应提交**：`7a61f0b3`（`main` 分支，标签 `v2.2.4`）\n- **应用版本**：`2.2.4`（Build `1127`）\n- **最低系统要求**：`iOS 26.1+`\n- **未签名 IPA**（`bili-release-unsigned.ipa`，`25.10 MiB`，Bundle ID：`com.rayc.cilicili`）\n  - SHA-256：`b1ec0f44052968781d659041951e242ebdf2eeca7156ee4f241a0b4a6428747e`\n- **源码归档包**（`cilicili-v2.2.4-source.zip`，`19.91 MiB`）\n  - SHA-256：`0c01571cb3bbbf4de80668435f93735739af18bd7bb3477641d1fc0ea9830587`",
+          "localizedDescription": "## v2.3 更新说明（Build 1305）\n\n本版本在 `v2.2.4`（Build `1127`）基础上，累计合入 Build `1128`–`1305`（共 `194` 次提交），重点完成 **首页、详情页与全站评论区纯 UIKit 原生重构**、**播放器 Clear 玻璃控件与长按锁定倍速隐藏提醒**、**`LibraryStore` 细粒度 Observation 改造与 Swift 6 并发隔离清零** 以及 **十轮无损模块化拆分与稳定性加固**。\n\n---\n\n### 一、首页、视频详情页与全站评论区纯 UIKit 原生重构\n\n- **首页推荐流纯 UIKit 化**（Build `1166`–`1167`）：\n  - 迁移为纯 UIKit `UICollectionView`，引入 `CellStore` O(Δ) 增量复用，封面预取 `scale` 缓存键与展示端 100% 对齐。\n  - 对齐卡片边框、内边距、顶部间距（归入 `sectionInset`）、系统动态色透明度相乘及封面加载前底部遮罩隐藏规则。\n- **视频详情页简介与相关推荐原生化**（Build `1137`–`1156`）：\n  - 简介与相关推荐列表全面迁移为纯 UIKit `UICollectionView` 复用列表，相关推荐上限提升至 **20 条** 并接入登录态 Cookie。\n  - 拆解标题、头像与互动操作行、展开简介、合集/分 P 选集、空态/失败态为独立纯 UIKit Cell；加入快速滚动图片节流、同步解码内存池直出、字体缓存及 120Hz 热路径预计算。\n  - 按 Apple HIG 精修详情页纵向间距与 20pt 顶部对齐，修复 2 行标题被截断压成 1 行、UP 主头像复用停留在占位图标、无简介视频错显 UP 主名称、橡皮筋回弹点击跳动、展开简介闪烁与滚动重入无响应等问题。\n- **全 App 评论区纯 UIKit `UITableView` 化**（Build `1157`–`1165`）：\n  - 视频主评论、楼中楼回复、查看对话，以及动态 / 专栏 / 竖屏短视频评论弹窗全部迁移为纯 UIKit `UITableView`，彻底清零评论页 `UIHostingController`。\n  - 引入纯数学确定性算高、Store 增量复用、提前无感预加载分页、单订阅点赞分发、签名跳过冗余重配、头像与九宫格缓存键像素对齐及表情包后台预解码；统一评论弹窗顶部 `.soft` 边缘效果与全站 `gear` 设置图标。\n  - 移除纯 UIKit 迁移后残留的旧版 SwiftUI 死代码，并将 UI 测试桩全量 `#if DEBUG` 隔离出 Release 包（Build `1168`–`1169`）。\n\n---\n\n### 二、播放器交互、Clear 玻璃控件与多端体验升级\n\n- **长按锁定倍速隐藏提醒开关**（关闭 #101，Build `1294`）：\n  - 在 **我的 → 播放设置 → 手势与播放参数** 中新增「锁定倍速时隐藏倍速提醒」开关（默认关闭，纳入设置备份与搜索目录）。\n  - 开启后仅在锁定倍速态（`.locked`）隐藏顶部常驻倍速胶囊，长按加速拖动与恢复提示保持显示；支持再次长按松手或手动切换倍速干净退出锁定态。\n- **Clear 玻璃控件与全屏状态胶囊统一**（Build `1303`–`1304`）：\n  - 播放器操作按钮统一采用 Clear 交互玻璃，移除额外暗底与 UIKit 黑色着色，并按可见轮廓校准暂停、发弹幕、齿轮和全屏图标视觉尺寸。\n  - 全屏时间与电量恢复共用非交互 Clear 胶囊（左右各 12 pt，与标题等高，无额外黑色衬底），投屏按钮保持独立。\n- **底部 Tab 与边缘模糊定制**（Build `1132`–`1135`）：\n  - 底部 Tab 默认仅显示图标并放大至 25pt / 31×28pt，新增「显示底部 Tab 文字」开关。\n  - 新增底部边缘模糊控制（默认关闭，开启使用 Soft，并支持实验性三档切换）。\n- **iPad 适配与播放页手势优化**（Build `1128`、`1131`、`1136`、`1282`）：\n  - 修复 iPad 网格列数设置在横屏、mini、分屏窗口及跨 Tab 刷新时的失效问题（Build `1128`）。\n  - 统一 iPad 横屏双栏「发弹幕」按钮至右下角浮岛栏，保留「标题在上 → 头像与操作行在下」布局（#100，Build `1131`）。\n  - 默认打开评论页时支持左滑切简介、右滑触发 iOS 原生全局返回（Build `1136`）。\n  - 修复合集手动选集后相关推荐列表停留在骨架屏的问题（摘取 PR #102，感谢 @829304，Build `1282`）。\n\n---\n\n### 三、状态隔离、并发治理与稳定性加固\n\n- **细粒度 Observation 与视图更新期告警清零**（Build `1283`–`1285`、`1298`–`1299`）：\n  - 将 `LibraryStore`（241 个 `cc.bili.*` 持久化键、119 个属性）迁移至 `@Observable` 域状态并按域拆为 8 个文件，清零粗粒度绑定；CDN 测速快照与临时避让字典支持独立观察刷新。\n  - 将全部 13 处闭包型 `@Entry` 封装为 `Equatable` 句柄，分离根路由注册表归属以避免回调保留环。\n  - 彻底清零实跑捕获的 35 条 `[SwiftUI] Publishing changes from within view updates` 运行时警告。\n- **播放器时序、画中画与生命周期修复**（Build `1263`–`1297`、`1301`）：\n  - 在重新绑定、退出和重复出现时失效旧激活回调并在执行前复查条件。\n  - 统一 SwiftUI 与 UIKit 画中画延迟设置，丢弃被覆盖或已卸载页面的陈旧更新。\n  - 详情页拆除时按预热 ID 延后清理共享旋转状态；后台音频会话失效或停用时递增代次，隔离迟到的激活状态回写。\n- **网络、缓存、HLS 与弹幕可靠性提升**（Build `1180`–`1281`）：\n  - 评论分页严格沿用发行游标的通道（gRPC 失败不混用 Web）；首屏与缓存记录身份/凭据版本，游客回退保持匿名。\n  - 响应缓存清理引入 `BiliAPIResponseCacheEpoch` 代次隔离，内存警告与系统压力下安全释放内存响应、解码对象与静态缓存并保留磁盘 SWR；统一磁盘淘汰时间基准与目录清理自愈。\n  - 加固 HLS 本地代理与流式分片请求的取消、归属与 delivered-byte 记账；修复弹幕字形 LRU 循环引用并支持排队取消与并发名额移交；完善 SponsorBlock 重试/去重与 CDN 测速排序/取消。\n  - 每日必看隔离账号切换与刷新偏好编辑；游客空间请求隔离账号凭据；直播弹幕心跳序列化与幂等关闭。\n- **模块化拆分与 Swift 6 并发清零**（Build `1170`–`1177`、`1286`–`1293`）：\n  - 全仓生产代码 `NSLock` 清零并收敛至 `OSAllocatedUnfairLock<State>` + `Sendable`；服务层手写 `JSONSerialization` 迁移为容错 `Codable`；全仓 `bili/Sources` 非弃用 Swift 6 并发隔离告警归零。\n  - 完成十轮无损拆分与重复代码合并，覆盖 `PlayerStateViewModel`、`BiliModels`、`PerformanceServices` / `VideoPreloadCenter`、`AVPlayerHLSBridgeEngine`、`PlayerRenderingEngine`、`HomeFeedNativeCollectionViewCells`、`VideoDetailSwiftUIContainer`、`VideoDetailShellContentView`、`PortraitFeedViews`、`AccountLibraryManagement` 等核心模块；生产 Swift 文件中 `≥ 2,000` 行大文件由 7 个降至 **0 个**。\n\n---\n\n### 四、验证情况说明\n\n- **单元测试（`iPhone Duo`，iOS 27.1）**：Build `1301` 全量 `biliTests` **2,444 项执行（2,443 通过、1 项 iPad 专用跳过、0 失败、0 运行时告警）**；Build `1303` 播放器控件 5 个相关测试类 **189 项通过**。\n- **构建校验**：Build `1305` 通用 iOS 模拟器 arm64 Debug 与 Release 未签名真机 IPA 构建通过。\n- **待真机验收**：真机 `RCe2027` 此前已安装至 Build `1303`；Build `1304` 全屏时间/电量 Clear 胶囊观感及 Build `1305` 正式包待真机安装验收。\n\n---\n\n### 五、产物校验信息\n\n- **对应提交**：`c64f5d25`（`main` 分支，标签 `v2.3`）\n- **应用版本**：`2.3`（Build `1305`）\n- **最低系统要求**：`iOS 26.1+`\n- **未签名 IPA**（`bili-release-unsigned.ipa`，`25.70 MiB`，Bundle ID：`com.rayc.cilicili`）\n  - SHA-256：`60b910497b24b0b9c64dfa55663e475656891d007b2841ca8ada8216b93d858c`\n- **源码归档包**（`cilicili-v2.3-source.zip`，`20.30 MiB`）\n  - SHA-256：`af54418003f30c01d2b43655fe9c2294f1de2205317990fcbe6b4c249eee5e30`",
           "ipaBundleIdentifier": "com.rayc.cilicili"
         }
       ],
@@ -67999,9 +68274,9 @@
           "version": "2.2.0",
           "date": "2026-12-26T08:22:48Z",
           "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.0/MoviePilot-2.2.0-ios-legacy-unsigned.ipa",
-          "size": 31255484,
+          "size": 31295845,
           "releaseChannel": "release",
-          "localizedDescription": "MoviePilot **2.2.0** 正式发布 **Apple TV（tvOS）、Android TV 与鸿蒙智慧屏（HarmonyOS NEXT TV）三大电视端独立全原生客户端**，同步更新 iOS / iPadOS、Android 与 HarmonyOS NEXT 手机/平板客户端。\n\n### 本版本核心亮点\n\n- **三大电视端全原生客户端齐发（Apple TV / Android TV / 鸿蒙智慧屏）**：\n  - **统一客厅影院设计语言**：全系采用暗夜光学液态玻璃胶囊顶栏、官方同源 BrandMark 标识、100% 全出血实时羽化海报动态背景与无边框 6 列海报墙；聚焦客厅观影体验，完整提供影院首页（继续观看 / 最近入库 / 我的收藏 / 正在追剧）、媒体库海报墙、剧集 / 单季 / 单集三层详情与「你可能喜欢」关联推荐、精简订阅（零内嵌按钮卡片，遥控点击弹出居中玻璃操作浮层，支持添加/取消订阅）与 30 天追剧日历、1:1 专辑封面音乐中心与全屏 LRC 同步歌词、全局搜索，以及成员与极简电视设置，剔除所有复杂后端管理项。\n  - **Apple TV（tvOS）**：独立 `MoviePilotTV` Target，内置 AetherEngine 7.83.1 4K 播放（直连路由探测、章节打点、弹幕叠加、Info Shelf 与片尾连播）、Bonjour 局域网发现与 `MoviePilotTVTopShelf` 桌面推荐扩展。\n  - **Android TV**：独立 Leanback 模块（`com.moviepilot.app.tv`，可与手机版并行安装），内置 D-Pad 焦点弹簧缩放、NSD 局域网自动发现与 MPV 4K 硬件解码/弹幕播放；同时彻底精简移除 Android 手机端内原有的 TV 专用适配代码，让手机与大屏职责清晰分离。\n  - **HarmonyOS NEXT 智慧屏**：独立 `tv_entry` 模块（`deviceTypes: [\"tv\"]`），内置原生 `QRCode` 局域网免密配对、方向键焦点导航与基于 `@kit.MediaKit` `AVPlayer` + `XComponent` 的 4K 硬件解码与全屏歌词播控。\n- **三端手机 App 统一扫一扫免密授权三大电视端**：iOS / iPadOS、Android 与 HarmonyOS NEXT 均在「更多 → 账号安全 → 连接电视端」（或设置中心入口）提供统一原生扫码配对入口，兼容 Apple TV、Android TV 与鸿蒙智慧屏。仅接受同一局域网配对端点，并在确认卡片核对电视地址、6 位屏幕配对码与当前账号后才发起无重定向一次性令牌授权；同时保留系统相机网页配对兜底与家庭多成员切换。\n- **HarmonyOS NEXT 平板与折叠屏全形态适配及沉浸光感升级**：入口包正式声明支持手机、折叠屏与平板（`deviceTypes: [\"phone\", \"tablet\"]`、`fullscreen / split / floating` 多窗），完整接入折合/展开/三折叠状态与物理折痕避让，实现外屏 4+1 底栏与内屏/平板侧栏零状态丢失无缝切换、半折叠横屏「悬停观影 / 悬停音乐」分屏播控；全面适配 HarmonyOS 7（API 26）官方 `ImmersiveMaterial`（应用级开关 + 全量半模态弹窗沉浸材质 + 沉浸软键盘）及硬件光学毛玻璃与 `hdsEffect.pointLight` 动态受光，并在「主题与外观」提供「沉浸动态光感」开关。\n- **支持跨渠道 AI 助手会话延续**：移动端支持直接继续在其他渠道发起的 AI 智能助手会话，修复 Android 切回会话等待停止确认时误报新消息的问题。\n- **Apple 生态目录统一重构**：将原 `ios/` 顶层目录整合为 `apple/`，统一承接 iOS、iPadOS、WidgetKit、Apple TV 与 Top Shelf 共享原生工程与核心库。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| **iOS / iPadOS 标准包** | `2.2.0` | `MoviePilot-2.2.0-ios-unsigned.ipa` | iOS / iPadOS 17.4+，使用 AetherEngine 7.83.1。下载后重签安装。 |\n| **iOS / iPadOS 兼容包** | `2.2.0` | `MoviePilot-2.2.0-ios-legacy-unsigned.ipa` | iOS / iPadOS 16–17.3，使用 AetherEngine 6.89.1。小组件需 iOS 17，重签时保持 App Groups 一致。 |\n| **Apple TV（tvOS）** | `2.2.0` | `MoviePilot-2.2.0-tvos-unsigned.ipa` | tvOS 17.4+，使用 AetherEngine 7.83.1，含 Top Shelf 扩展。下载后重签安装，重签时保持 App Groups（`group.com.moviepilot.app.tv`）一致。 |\n| **Android 手机/平板（推荐）** | `2.2.0` | `MoviePilot-2.2.0-android-arm64-v8a.apk` | 适用于绝大多数现代 64 位 ARM 手机与平板（**Android 10 / API 29+**），体积更小，可直接安装。 |\n| **Android 手机/平板（通用）** | `2.2.0` | `MoviePilot-2.2.0-android-universal.apk` | 同时包含 `arm64-v8a`、`armeabi-v7a` 与 `x86_64` 架构，兼容 32 位旧设备与桌面模拟器。 |\n| **Android TV（推荐）** | `2.2.0` | `MoviePilot-2.2.0-android-tv-arm64-v8a.apk` | 独立电视端（`com.moviepilot.app.tv`），适用于 64 位 ARM Android TV / 智能电视与主流电视盒子（**Android 10+**），内置 MPV 4K 硬解与遥控器焦点体验。 |\n| **Android TV（通用）** | `2.2.0` | `MoviePilot-2.2.0-android-tv-universal.apk` | 独立电视端多架构通用包（`arm64-v8a` / `armeabi-v7a` / `x86_64`），兼容 32 位电视盒子与 x86 电视设备。 |\n| **HarmonyOS NEXT（手机/平板）** | `2.2.0` | `MoviePilot-2.2.0-harmony-unsigned.hap` | 适用于 **HarmonyOS NEXT（API 12+）** 手机与平板，供开发者配置签名后安装至真机或模拟器。 |\n| **HarmonyOS NEXT 智慧屏（TV）** | `2.2.0` | `MoviePilot-2.2.0-harmony-tv-unsigned.hap` | 独立鸿蒙智慧屏大屏客户端（`deviceTypes: [\"tv\"]`），内置 AVPlayer 4K 硬解与全屏歌词，供配置签名后安装至鸿蒙智慧屏。 |\n\nRelease 同时提供统一校验文件 `SHA256SUMS`。本次发布的内部构建号为 `53`（Android 版本代码 `2020053`，HarmonyOS 版本代码 `2020053`）。\n\n原生通行密钥还要求最终签名与官方域名关联一致：iOS 公开 IPA 仍需正式重签，个人重签不自动继承官方 Associated Domains；Android 需支持通行密钥的凭据提供方；HarmonyOS 原生认证需 6.0 / API 20+。HarmonyOS 应用市场版审核状态独立于 GitHub 构建和发布。",
+          "localizedDescription": "MoviePilot **2.2.0** 正式发布 **Apple TV（tvOS）、Android TV 与鸿蒙智慧屏（HarmonyOS NEXT TV）三大电视端独立全原生客户端**，同步更新 iOS / iPadOS、Android 与 HarmonyOS NEXT 手机/平板客户端。\n\n### 本次更新\n\n- 修复 Android 电视在显示表面就绪前起播导致的黑屏，改善软解设备的画面输出。三端电视均可在设置里切换自动解码和强制软解。\n- Android 手机和电视在拖动进度后如持续大量丢帧，会自动减轻画面渲染负载，保留精确定位和原有音轨。\n- 修复媒体库搜索和部分来源的详情跳转，补充最近搜索、电视合集与订阅入口。\n- 调整浅色模式对比度、移动端悬浮控件和电视遥控器焦点，修复智慧屏订阅操作及扫码配对地址。\n\n### 本版本核心亮点\n\n- **三大电视端全原生客户端齐发（Apple TV / Android TV / 鸿蒙智慧屏）**：\n  - **统一客厅影院设计语言**：全系采用暗夜光学液态玻璃胶囊顶栏、官方同源 BrandMark 标识、100% 全出血实时羽化海报动态背景与无边框 6 列海报墙；聚焦客厅观影体验，完整提供影院首页（继续观看 / 最近入库 / 我的收藏 / 正在追剧）、媒体库海报墙、剧集 / 单季 / 单集三层详情与「你可能喜欢」关联推荐、精简订阅（零内嵌按钮卡片，遥控点击弹出居中玻璃操作浮层，支持添加/取消订阅）与 30 天追剧日历、1:1 专辑封面音乐中心与全屏 LRC 同步歌词、全局搜索，以及成员与极简电视设置，剔除所有复杂后端管理项。\n  - **Apple TV（tvOS）**：独立 `MoviePilotTV` Target，内置 AetherEngine 7.83.1 4K 播放（直连路由探测、章节打点、弹幕叠加、Info Shelf 与片尾连播）、Bonjour 局域网发现与 `MoviePilotTVTopShelf` 桌面推荐扩展。\n  - **Android TV**：独立 Leanback 模块（`com.moviepilot.app.tv`，可与手机版并行安装），内置 D-Pad 焦点弹簧缩放、NSD 局域网自动发现与 MPV 4K 硬件解码/弹幕播放；同时彻底精简移除 Android 手机端内原有的 TV 专用适配代码，让手机与大屏职责清晰分离。\n  - **HarmonyOS NEXT 智慧屏**：独立 `tv_entry` 模块（`deviceTypes: [\"tv\"]`），内置原生 `QRCode` 局域网免密配对、方向键焦点导航和全屏歌词播控，视频播放与手机共用 IJK 引擎。\n- **三端手机 App 统一扫一扫免密授权三大电视端**：iOS / iPadOS、Android 与 HarmonyOS NEXT 均在「更多 → 账号安全 → 连接电视端」（或设置中心入口）提供统一原生扫码配对入口，兼容 Apple TV、Android TV 与鸿蒙智慧屏。仅接受同一局域网配对端点，并在确认卡片核对电视地址、6 位屏幕配对码与当前账号后才发起无重定向一次性令牌授权；同时保留系统相机网页配对兜底与家庭多成员切换。\n- **HarmonyOS NEXT 平板与折叠屏全形态适配及沉浸光感升级**：入口包正式声明支持手机、折叠屏与平板（`deviceTypes: [\"phone\", \"tablet\"]`、`fullscreen / split / floating` 多窗），完整接入折合/展开/三折叠状态与物理折痕避让，实现外屏 4+1 底栏与内屏/平板侧栏零状态丢失无缝切换、半折叠横屏「悬停观影 / 悬停音乐」分屏播控；全面适配 HarmonyOS 7（API 26）官方 `ImmersiveMaterial`（应用级开关 + 全量半模态弹窗沉浸材质 + 沉浸软键盘）及硬件光学毛玻璃与 `hdsEffect.pointLight` 动态受光，并在「主题与外观」提供「沉浸动态光感」开关。\n- **支持跨渠道 AI 助手会话延续**：移动端支持直接继续在其他渠道发起的 AI 智能助手会话，修复 Android 切回会话等待停止确认时误报新消息的问题。\n- **Apple 生态目录统一重构**：将原 `ios/` 顶层目录整合为 `apple/`，统一承接 iOS、iPadOS、WidgetKit、Apple TV 与 Top Shelf 共享原生工程与核心库。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| **iOS / iPadOS 标准包** | `2.2.0` | `MoviePilot-2.2.0-ios-unsigned.ipa` | iOS / iPadOS 17.4+，使用 AetherEngine 7.83.1。下载后重签安装。 |\n| **iOS / iPadOS 兼容包** | `2.2.0` | `MoviePilot-2.2.0-ios-legacy-unsigned.ipa` | iOS / iPadOS 16–17.3，使用 AetherEngine 6.89.1。小组件需 iOS 17，重签时保持 App Groups 一致。 |\n| **Apple TV（tvOS）** | `2.2.0` | `MoviePilot-2.2.0-tvos-unsigned.ipa` | tvOS 17.4+，使用 AetherEngine 7.83.1，含 Top Shelf 扩展。下载后重签安装，重签时保持 App Groups（`group.com.moviepilot.app.tv`）一致。 |\n| **Android 手机/平板（推荐）** | `2.2.0` | `MoviePilot-2.2.0-android-arm64-v8a.apk` | 适用于绝大多数现代 64 位 ARM 手机与平板（**Android 10 / API 29+**），体积更小，可直接安装。 |\n| **Android 手机/平板（通用）** | `2.2.0` | `MoviePilot-2.2.0-android-universal.apk` | 同时包含 `arm64-v8a`、`armeabi-v7a` 与 `x86_64` 架构，兼容 32 位旧设备与桌面模拟器。 |\n| **Android TV（推荐）** | `2.2.0` | `MoviePilot-2.2.0-android-tv-arm64-v8a.apk` | 独立电视端（`com.moviepilot.app.tv`），适用于 64 位 ARM Android TV / 智能电视与主流电视盒子（**Android 10+**），内置 MPV 4K 硬解与遥控器焦点体验。 |\n| **Android TV（通用）** | `2.2.0` | `MoviePilot-2.2.0-android-tv-universal.apk` | 独立电视端多架构通用包（`arm64-v8a` / `armeabi-v7a` / `x86_64`），兼容 32 位电视盒子与 x86 电视设备。 |\n| **HarmonyOS NEXT（手机/平板）** | `2.2.0` | `MoviePilot-2.2.0-harmony-unsigned.hap` | 适用于 **HarmonyOS NEXT（API 12+）** 手机与平板，供开发者配置签名后安装至真机或模拟器。 |\n| **HarmonyOS NEXT 智慧屏（TV）** | `2.2.0` | `MoviePilot-2.2.0-harmony-tv-unsigned.hap` | 独立鸿蒙智慧屏大屏客户端（`deviceTypes: [\"tv\"]`），支持自动解码、强制软解与全屏歌词，供配置签名后安装至鸿蒙智慧屏。 |\n\nRelease 同时提供统一校验文件 `SHA256SUMS`。本次发布的内部构建号为 `53`（Android 版本代码 `2020053`，HarmonyOS 版本代码 `2020053`）。\n\n原生通行密钥还要求最终签名与官方域名关联一致：iOS 公开 IPA 仍需正式重签，个人重签不自动继承官方 Associated Domains；Android 需支持通行密钥的凭据提供方；HarmonyOS 原生认证需 6.0 / API 20+。HarmonyOS 应用市场版审核状态独立于 GitHub 构建和发布。\n\n构建源码：[8bf658cd29cb927c357485a0b5c112cfd1b82d4c](https://github.com/jxxghp/MoviePilot-App/commit/8bf658cd29cb927c357485a0b5c112cfd1b82d4c)。",
           "ipaBundleIdentifier": "org.moviepilot.app"
         }
       ],
@@ -68121,12 +68396,12 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "2.0.0",
-          "date": "2026-11-13T07:02:53Z",
-          "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/2.0.0/OpenParsec.ipa",
-          "size": 4445097,
+          "version": "2.1.0",
+          "date": "2026-12-26T23:17:12Z",
+          "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/2.1.0/OpenParsec.ipa",
+          "size": 2015703,
           "releaseChannel": "release",
-          "localizedDescription": "## Welcome to OpenParsec v2.0.0!\r\n\r\nThis is the release promised back in 1.4.0, with everything that's been on the nightly since october.\r\n\r\nWe now have a Metal renderer, streams that hold and reconnect by themselves, new connecting screens,reworked settings, and other control-related improvements.\r\n\r\n---\r\n\r\nBefore you update:\r\n- auto reconnect is now switched on by default, see settings > developer for additional settings\r\n- everyone is now on the new Metal renderer. OpenGL is remains optional as a fallback\\\r\n- this is the last release for ios 14. it runs with some rough edges but remains functional. Future releases will be pinned, and we plan to require ios 15 starting from the next release. A seperate branch for iOS 14 will be created for backporting fixes as maintainer time allows\r\n\r\nstreaming\r\n- metal renderer, now the default (#118)\r\n- 120hz on ProMotion iphones (#118)\r\n- the stream stays connected in the background for as long as ios allows, and reconnects when you're back (#138)\r\n- the last frame stays up when the stream drops (#138)\r\n- auto reconnect waits for the network to come back, and reconnects right away on a wifi/cellular switch (#138)\r\n- resolution, bitrate and constant frame rate survive a reconnect (#119)\r\n\r\ninput\r\n- smoother trackpad scrolling, thanks @alantangok (#97)\r\n- reverse scrolling works for trackpad and mouse, thanks @MoustacheOff (#116)\r\n- menu edge swipe setting, thanks @alantangok (#100)\r\n- left edge swipe brings back a hidden menu button (#120)\r\n- show menu button off no longer hides the keyboard button (#120)\r\n- mouse side buttons (#120)\r\n- drag handle in direct mode when the keyboard covers the picture, three finger tap hides the keyboard (#120)\r\n- the next controller takes over when the active one disconnects (#120)\r\n\r\napp\r\n- settings rework, and settings open from the stream menu (#119, #129)\r\n- bitrate, constant frame rate and pinch to zoom are settings that carry over between streams (#119)\r\n- touch mode in the stream menu (#129)\r\n- connecting and reconnect screens match and show a live connection log (#130)\r\n- says right away when there's no network, retries once if the host doesn't answer (#117)\r\n- last host card stays after a disconnect, reconnect from the app icon (#117)\r\n- host list refresh no longer blocks the screen, long press a host to copy its name (#113)\r\n- new readme, contributing guide and issue templates (#139)\r\n\r\nThanks to everyone for making bug reports on nightly builds, and thank you for your support!\r\n\r\n---\r\n\r\n# Generated by GitHub\r\n\r\n## What's Changed\r\n* host list UX by @SandiyosDev in https://github.com/hugeBlack/OpenParsec/pull/113\r\n* Preserve fractional GCMouse scroll deltas by @alantangok in https://github.com/hugeBlack/OpenParsec/pull/97\r\n* Add opt-in iPad menu edge swipe by @alantangok in https://github.com/hugeBlack/OpenParsec/pull/100\r\n* last host reconnect optimization  by @SandiyosDev in https://github.com/hugeBlack/OpenParsec/pull/117\r\n* METAL RENDERER!!! by @SandiyosDev in https://github.com/hugeBlack/OpenParsec/pull/118\r\n* settings rework by @SandiyosDev in https://github.com/hugeBlack/OpenParsec/pull/119\r\n* input and keyboard fixes by @SandiyosDev in https://github.com/hugeBlack/OpenParsec/pull/120\r\n* token on altstore release fetch by @SandiyosDev in https://github.com/hugeBlack/OpenParsec/pull/127\r\n* Stream guards by @SandiyosDev in https://github.com/hugeBlack/OpenParsec/pull/128\r\n* Stream menu by @SandiyosDev in https://github.com/hugeBlack/OpenParsec/pull/129\r\n* Connect screens by @SandiyosDev in https://github.com/hugeBlack/OpenParsec/pull/130\r\n* fix: honor Reverse Scroll Direction for trackpad/mouse scrolling by @MoustacheOff in https://github.com/hugeBlack/OpenParsec/pull/116\r\n* Stream resume by @SandiyosDev in https://github.com/hugeBlack/OpenParsec/pull/138\r\n* prep 2.0 release by @SandiyosDev in https://github.com/hugeBlack/OpenParsec/pull/139\r\n\r\n## New Contributors\r\n* @alantangok made their first contribution in https://github.com/hugeBlack/OpenParsec/pull/97\r\n* @MoustacheOff made their first contribution in https://github.com/hugeBlack/OpenParsec/pull/116\r\n\r\n**Full Changelog**: https://github.com/hugeBlack/OpenParsec/compare/1.4.0...2.0.0",
+          "localizedDescription": "knock knock\r\nwho's there?\r\n1k stars\r\n1k stars who?\r\n1k stars who's counting, **WE'RE ALMOST THERE**!!!\r\n\r\n## Welcome to OpenParsec v2.1.0!\r\n\r\nThis is everything that's been on the nightly since 2.0.0 in november.\r\n\r\nWe now have background audio, clipboard sync, controller sticks on Windows hosts, partial iPhone Duo support, and a lot of cursor, keyboard and connection fixes.\r\n\r\n---\r\n\r\nBefore you update:\r\n- iOS 15 or later is now required as our build environment runs on Xcode 27.3 to support iPhone Duo. if you're on iOS 14, stay on [2.0.0](https://github.com/NearFrame/OpenParsec/releases/tag/2.0.0)\r\n- controllers send their input a new way. if yours stops working, try settings > controller > Legacy Gamepad Input and tell us in #136\r\n- known issue same as 2.0.0, if the app freezes on Reconnecting, force quit and open it again\r\n\r\nstreaming\r\n- background audio setting, off by default, only the video pauses (#173)\r\n- picture setting: fit, fill or stretch (#174)\r\n- frame rate setting goes to the host too, 60 unless you change it (#158)\r\n- falls back to OpenGL when Metal can't draw the stream (#175)\r\n- Metal renderer rework (#155, #157)\r\n- picture refits when the window is resized while zoomed in, thanks @alessandrococciolo (#153)\r\n\r\ninput\r\n- controller sticks work on Windows hosts, thanks @k4lii (#171)\r\n- sync clipboard text with the host, off by default, thanks @alantangok (#135)\r\n- taps no longer get lost on Windows hosts (#154)\r\n- cursor catches up when a mouse on the host moves it, thanks @thtltntdmrhttn (#142)\r\n- cursor snaps to the screen edge for hot corners and window snapping, and clicks at the very edge go through (#174, #179)\r\n- tap to drag setting, and cursor momentum can be turned off, thanks @koboshchan (#152)\r\n- hardware keyboard settings: Windows Korean, and caps lock as esc / fn, thanks @zeberity123 (#102, #162)\r\n- keyboard closes when the stream drops or reconnects (#178)\r\n- ctrl, alt and shift on the key bar let go when the keyboard closes (#164)\r\n\r\napp\r\n- fills the open screen on iPhone Duo, host list scrolls from anywhere, thanks @nVitius (#184)\r\n- connecting no longer waits forever, and a failed connect says what to check on your network, thanks @bradmb (#124)\r\n- share the connection log from settings > developer (#165)\r\n- host list stays up after a stream instead of loading again from empty (#165)\r\n\r\nThanks to everyone who tested nightlies and sent logs, Merry Christmas!\r\n\r\n---\r\n\r\n# Generated by GitHub\r\n\r\n## What's Changed\r\n* Sync clipboard text with the host by @alantangok in https://github.com/NearFrame/OpenParsec/pull/135\r\n* Follow the host cursor on cursor events by @thtltntdmrhttn in https://github.com/NearFrame/OpenParsec/pull/142\r\n* Improve Local Network diagnostics, bounded retries, and log privacy by @bradmb in https://github.com/NearFrame/OpenParsec/pull/124\r\n* Cursor momentum and tap to drag config by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/152\r\n* stream viewport resize by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/153\r\n* fix #148 clicks drop from windows by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/154\r\n* metal present only new frames by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/155\r\n* metal render stats by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/156\r\n* Metal render thread by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/157\r\n* Host fps by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/158\r\n* esc key text by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/159\r\n* opq stream menu by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/160\r\n* Alert tint by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/161\r\n* log and settings prep by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/163\r\n* kb and mouse fix by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/164\r\n* Connect log share by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/165\r\n* Small UI by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/166\r\n* Nightly fixes by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/167\r\n* Add opt-in Windows Korean hardware keyboard support by @zeberity123 in https://github.com/NearFrame/OpenParsec/pull/102\r\n* Add optional Caps Lock as Esc / Fn layer by @zeberity123 in https://github.com/NearFrame/OpenParsec/pull/162\r\n* retry setup fail once by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/168\r\n* Ios 15 by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/169\r\n* Gamepad logging by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/170\r\n* reconnect fixes by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/172\r\n* Background audio by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/173\r\n* Fit fill stretch by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/174\r\n* OpenGL fallback by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/175\r\n* Send gamepad input as full state so analog sticks reach the host by @k4lii in https://github.com/NearFrame/OpenParsec/pull/171\r\n* Keyboard fixes by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/178\r\n* Edge clicks by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/179\r\n* Duo support by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/184\r\n* prep 2.1.0 release by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/185\r\n\r\n## New Contributors\r\n* @thtltntdmrhttn made their first contribution in https://github.com/NearFrame/OpenParsec/pull/142\r\n* @bradmb made their first contribution in https://github.com/NearFrame/OpenParsec/pull/124\r\n* @zeberity123 made their first contribution in https://github.com/NearFrame/OpenParsec/pull/102\r\n* @k4lii made their first contribution in https://github.com/NearFrame/OpenParsec/pull/171\r\n\r\n**Full Changelog**: https://github.com/NearFrame/OpenParsec/compare/2.0.0...2.1.0",
           "ipaBundleIdentifier": "com.aigch.OpenParsec"
         }
       ],
@@ -68551,9 +68826,9 @@
           "version": "1.0.6",
           "date": "2026-10-08T13:11:34Z",
           "downloadURL": "https://github.com/xibrox/Shirox/releases/download/latest/Shirox.ipa",
-          "size": 28131845,
+          "size": 28285144,
           "releaseChannel": "release",
-          "localizedDescription": "Modules: add one with the + at the top, however long the list is. The list is grouped into Pinned, Shirox, Anime and Manga, with a filter, and a search field once you have more than eight. Swipe a module or hold it to pin it. Pinned modules come first when you choose a source for an episode, and manga modules are no longer listed there.\n\nJellyfin: once you are signed in, your server has its own tab on Home, and its matches show above the results in Search and when you press Watch, whichever module is in use. Connect it in Settings › Providers.\n\nSimkl: on iPhone, shows have the same sideways episode cards as anime, starting at your next episode.\n\nFaster: editing a module's script no longer lags, with long scripts typing is several times faster, and typing a module's link no longer redraws the whole list.\n\nFixes: some videos that other players open, such as MP4 files named .mkv, failed with \"unrecognized file format\" and now play. Titles in Search are no longer cut off at the first letter. The hard line under the top buttons on iPhone is gone. A failed proxy check shows the port as it is.\n\n\n**Downloads:** Shirox.ipa (iPhone, iPad), Shirox-macOS.dmg (Mac), Shirox-Catalyst.dmg (Mac, Catalyst build).",
+          "localizedDescription": "Show pages: AniList, Simkl, Jellyfin and module pages now offer the same things in the same places. Simkl and Jellyfin gain picking episodes, Select All and downloading a season, and Jellyfin shows and films open a full page.\n\nContinue Watching and Continue Reading are lists now: the last one you used comes first, shows you are caught up with are at the end, and every row has a menu button. They keep a hundred titles instead of twenty, except on Apple TV.\n\nLonger lists: a profile's favorites, the replies to an activity and a Jellyfin library now load to the end as you scroll.\n\nJellyfin: videos play on Jellyfin 12. Closing an episode while it is still loading no longer loses your place, the next episode plays from your downloads when it is there, and you are told when a video can't be played.\n\nStorage: leftover temporary files are cleared by themselves, and the picture cache stays small when your device is nearly full.\n\nFixes: downloading several episodes at once uses the module you picked. On a Simkl page, marking two episodes or seasons quickly no longer loses the first one.\n\n\n**Downloads:** Shirox.ipa (iPhone, iPad), Shirox-macOS.dmg (Mac), Shirox-Catalyst.dmg (Mac, Catalyst build).",
           "ipaBundleIdentifier": "com.shirox.app"
         }
       ],
@@ -69037,6 +69312,364 @@
       "appType": "Static",
       "githubURL": "https://github.com/OOIUa/hongguo-ios",
       "tintColor": "#E8463F"
+    },
+    {
+      "name": "One",
+      "catalogID": "project-a7510107500800ad0a0fad09bd9c0e48",
+      "bundleIdentifier": "com.ios151.one",
+      "developerName": "ios151",
+      "localizedDescription": "One 是 ONE·一个 的第三方原生 iOS 客户端（SwiftUI，iOS 15+，iPhone / iPad 通用，适配 iPhone Duo）。图文、影视点播、阅读、电台、写真、漫画，系统原生播放器（画中画、AirPlay）和外部播放器，分片多连接并发下载（文件在「文件」App 里），收藏、搜索、评论。安装包是未签名的，由商店用你自己的 Apple ID 签名。",
+      "subtitle": "ONE·一个 原生 iOS 客户端",
+      "category": "Movies",
+      "versions": [
+        {
+          "version": "2.1.2",
+          "date": "2026-12-14T03:28:49Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.1.2-29/One-unsigned.ipa",
+          "size": 1667780,
+          "buildVersion": "29",
+          "releaseChannel": "release",
+          "localizedDescription": "• 改进：电台、影视打开更快，不再多等几秒\n• 改进：只有点播才会去取完整视频，图文、电台、影视这些不再多发请求",
+          "ipaBundleIdentifier": "com.ios151.one"
+        },
+        {
+          "version": "2.1.1",
+          "date": "2026-12-14T01:15:03Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.1.1-28/One-unsigned.ipa",
+          "size": 1671867,
+          "buildVersion": "28",
+          "releaseChannel": "release",
+          "localizedDescription": "• 修复：个别游客账号首页提示「已经在其他设备上使用本帐号登录」、点重试没用，现在会自动换一个新账号\n• 改进：登录了自己的账号、视频却只有预览片时，也会像游客一样取完整视频",
+          "ipaBundleIdentifier": "com.ios151.one"
+        },
+        {
+          "version": "2.1.0",
+          "date": "2026-12-13T22:25:32Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.1.0-27/One-unsigned.ipa",
+          "size": 1667902,
+          "buildVersion": "27",
+          "releaseChannel": "release",
+          "localizedDescription": "• 新增：首页新样式，背景跟着当天主图换色并虚化，主卡片改成毛玻璃；首页右上角「按日期查看」菜单里的「背景跟随主图」可以关掉\n• 改进：最低系统从 iOS 16 降到 iOS 15（iOS 15 上个别动画和排版会简化）",
+          "ipaBundleIdentifier": "com.ios151.one"
+        },
+        {
+          "version": "2.0.2",
+          "date": "2026-12-13T17:15:25Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.0.2-26/One-unsigned.ipa",
+          "size": 1585141,
+          "buildVersion": "26",
+          "releaseChannel": "release",
+          "localizedDescription": "• 改进：视频地址改由新的服务提供，详情页的下载按钮会显示文件大小\n• 改进：不再检测抓包，用代理或抓包工具时不会再弹出提示\n• 改进：「我的 → 账号」去掉了会员信息栏，登录账号自己的会员到期仍会显示",
+          "ipaBundleIdentifier": "com.ios151.one"
+        },
+        {
+          "version": "2.0.1",
+          "date": "2026-12-10T03:11:36Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.0.1-25/One-unsigned.ipa",
+          "size": 1736669,
+          "buildVersion": "25",
+          "releaseChannel": "release",
+          "localizedDescription": "• 改进：去掉直播入口",
+          "ipaBundleIdentifier": "com.ios151.one"
+        },
+        {
+          "version": "2.0.0",
+          "date": "2026-12-07T21:33:52Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v2.0.0-24/One-unsigned.ipa",
+          "size": 1743406,
+          "buildVersion": "24",
+          "releaseChannel": "release",
+          "localizedDescription": "• 新增：「我的 → 账号」的会员信息里显示会员到期日，过期了会标红\n• 改进：「立即刷新」线上配置时直接读最新内容，改了配置不用再等几分钟\n• 改进：图片域名不通时更快换到备用域名，缓存过的封面滑回来立刻显示，同一张图不再重复下载和解码\n• 改进：下载更稳，服务器限流时更有耐心；续传时服务器上的文件换了会自动重来；在「文件」App 里删掉下载的视频后，回到 One 会自动清掉记录；删除下载任务前先确认\n• 修复：电台和视频不再同时出声；视频起播时没取到地址，现在会出现「重试」，不用退出页面重进；mp4 或本地文件播到一半失败也会给出提示和「重试」\n• 修复：下拉刷新失败后不再清空已有的列表；搜索按时间筛选时翻页中途出错不再丢结果；演员主页和评论刷新失败后能继续往下翻\n• 修复：本机收藏、关注、播放进度里有一条数据损坏时，不再连累整份数据\n• 修复：隐私模式下，口令答对后立刻退到后台不再绕过上锁；口令页还盖着时不再弹截图反馈",
+          "ipaBundleIdentifier": "com.ios151.one"
+        },
+        {
+          "version": "1.7.2",
+          "date": "2026-12-04T17:49:08Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.7.2-23/One-unsigned.ipa",
+          "size": 1705590,
+          "buildVersion": "23",
+          "releaseChannel": "release",
+          "localizedDescription": "• 修复：同一条公告不再每次打开都弹；「有新版本」的提示也只在真有新版时才出现\n• 修复：个别 ASS 外挂字幕加载时会让 App 闪退\n• 修复：个别域名的证书出问题时，不再误报「检测到抓包」，会自动换别的域名重试\n• 改进：服务器临时抽风时更稳，重连失败不再让原本能用的页面跟着失效，也不会反复重试一直卡着\n• 改进：登录账号的令牌、手机号等敏感信息不再以明文留在本机缓存里\n• 新增：游客账号过期（提示「Expired token」）时，自动换一个新账号并重试，换好后弹一句「当前账号已自动更新」",
+          "ipaBundleIdentifier": "com.ios151.one"
+        },
+        {
+          "version": "1.7.1",
+          "date": "2026-11-04T16:15:28Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.7.1-22/One-unsigned.ipa",
+          "size": 1692085,
+          "buildVersion": "22",
+          "releaseChannel": "release",
+          "localizedDescription": "• 修复：开着系统「旋转锁定」时，视频全屏只显示半截画面\n• 改进：竖屏视频进全屏不再被强制转成横屏，全屏画面上多了「横 / 竖」小按钮，点一下就能切换\n• 新增：搜索结果里同一个合集的多期折成一行「共 N 期」，点开展开",
+          "ipaBundleIdentifier": "com.ios151.one"
+        },
+        {
+          "version": "1.7.0",
+          "date": "2026-10-31T12:36:53Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.7.0-21/One-unsigned.ipa",
+          "size": 1668131,
+          "buildVersion": "21",
+          "releaseChannel": "release",
+          "localizedDescription": "• 新增：写真、阅读、图文、电台的详情页往下滚出一小段，右下角会浮出「回到顶部」小圆钮，点一下回到最上面\n• 新增：详情页最下面（评论上面）多了「收藏」和「回到顶部」两个按钮，看完不用再滑回去点收藏",
+          "ipaBundleIdentifier": "com.ios151.one"
+        },
+        {
+          "version": "1.6.10",
+          "date": "2026-10-29T07:58:34Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.6.10-20/One-unsigned.ipa",
+          "size": 1653494,
+          "buildVersion": "20",
+          "releaseChannel": "release",
+          "localizedDescription": "• 修复：看图页左右翻页时粘手、划到一半卡住、划了没反应；往下滑关闭只在明显竖着拖的时候才接，不再抢横划\n• 说明：图片还在加载或加载失败时，也能往下滑关闭；双指缩放、放大后拖动、双击放大、保存图片都和以前一样",
+          "ipaBundleIdentifier": "com.ios151.one"
+        },
+        {
+          "version": "1.6.9",
+          "date": "2026-10-29T05:40:29Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.6.9-19/One-unsigned.ipa",
+          "size": 1654669,
+          "buildVersion": "19",
+          "releaseChannel": "release",
+          "localizedDescription": "• 新增：备份与恢复——「我的 → 备份与恢复」里填一次 WebDAV（坚果云免费版就行）的服务器地址、账号、应用密码，就能一键把收藏、收藏夹、关注的演员、播放进度备份到云端；换证书重装之后再填一次，点「从云端恢复」，东西就都回来了\n• 说明：恢复只补上手机上没有的，已有的不会被覆盖；刚重装、手机上是空的时候点备份会被拦住，不会把云端的备份冲掉\n• 说明：账号密码只存在这台手机上，不会进备份文件；不用 WebDAV 的话，也可以导出成文件自己存，恢复时粘贴文件的链接",
+          "ipaBundleIdentifier": "com.ios151.one"
+        },
+        {
+          "version": "1.6.8",
+          "date": "2026-10-29T00:43:04Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.6.8-18/One-unsigned.ipa",
+          "size": 1591907,
+          "buildVersion": "18",
+          "releaseChannel": "release",
+          "localizedDescription": "• 新增：长视频起播更快——不用再先下完文件开头的一大段索引才能播，改用 HLS 流播放；短视频、码率高的视频自己会判断，还是用原来的方式，不会变慢；播不了会自动改回原来的方式，接着当前进度继续放。「我的 → 播放器 → 起播速度」里可以关掉\n• 说明：下载、外部播放器（Infuse 等）、AirPlay 投屏还是原来的方式，不受影响",
+          "ipaBundleIdentifier": "com.ios151.one"
+        },
+        {
+          "version": "1.6.7",
+          "date": "2026-10-28T13:46:34Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.6.7-16/One-unsigned.ipa",
+          "size": 1532862,
+          "buildVersion": "16",
+          "releaseChannel": "release",
+          "localizedDescription": "• 新增：收藏多了一个开关（「我的 → 收藏」）：关闭后，点一下心形直接收进默认收藏夹，再点一下取消收藏，不用每次都点两下；想放进别的收藏夹，长按心形。打开时和以前一样，点心形弹出收藏夹列表\n• 优化：各页底部的说明文字重新整理，一句一行，更简单明了",
+          "ipaBundleIdentifier": "com.ios151.one"
+        },
+        {
+          "version": "1.6.6",
+          "date": "2026-10-28T06:14:36Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.6.6-15/One-unsigned.ipa",
+          "size": 1530695,
+          "buildVersion": "15",
+          "releaseChannel": "release",
+          "localizedDescription": "• 修复：页面显示「Expired token」时，提示改成了怎么处理：到「我的 → 账号」点「换一个新账号」，然后重试",
+          "ipaBundleIdentifier": "com.ios151.one"
+        },
+        {
+          "version": "1.6.5",
+          "date": "2026-10-24T10:17:55Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.6.5-14/One-unsigned.ipa",
+          "size": 1530271,
+          "buildVersion": "14",
+          "releaseChannel": "release",
+          "localizedDescription": "• 新增：用 LCSign 签名的，以后有新版本时，更新提示里会多一个「用 LCSign 更新」，点一下新版安装包就直接导入 LCSign，签名安装即可；没装 LCSign 还是原来的「去下载」",
+          "ipaBundleIdentifier": "com.ios151.one"
+        },
+        {
+          "version": "1.6.4",
+          "date": "2026-10-24T09:46:53Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.6.4-13/One-unsigned.ipa",
+          "size": 1524656,
+          "buildVersion": "13",
+          "releaseChannel": "release",
+          "localizedDescription": "• 新增：看图时往下一滑就能关闭，和系统相册一样（评论区的图片、写真、点开的大图都可以），不用再点左上角\n• 优化：放大后拖动更顺滑、松手有惯性；双指缩放跟着手指走；双击放大到点的位置，再双击还原；放大后拖到左右边缘再往外拖，可以直接翻到上一张 / 下一张",
+          "ipaBundleIdentifier": "com.ios151.one"
+        },
+        {
+          "version": "1.6.3",
+          "date": "2026-10-24T05:22:13Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.6.3-12/One-unsigned.ipa",
+          "size": 1517116,
+          "buildVersion": "12",
+          "releaseChannel": "release",
+          "localizedDescription": "• 修复：iOS 17 等旧系统上，从「我的」里的设置页返回后，底部导航栏变成全透明的问题（iOS 26 及以上不受影响）",
+          "ipaBundleIdentifier": "com.ios151.one"
+        },
+        {
+          "version": "1.6.2",
+          "date": "2026-10-24T04:47:07Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.6.2-11/One-unsigned.ipa",
+          "size": 1517270,
+          "buildVersion": "11",
+          "releaseChannel": "release",
+          "localizedDescription": "• 修复：图文详情里点收藏，会打开封面大图的问题\n• 同一类问题一起修好：图片旁边的按钮点不准、长按标题会弹出图片菜单",
+          "ipaBundleIdentifier": "com.ios151.one"
+        },
+        {
+          "version": "1.6.1",
+          "date": "2026-10-23T20:21:29Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.6.1-10/One-unsigned.ipa",
+          "size": 1517517,
+          "buildVersion": "10",
+          "releaseChannel": "release",
+          "localizedDescription": "• 新增评论区：影视、图文、阅读、写真、漫画、电台的详情页最下面都能看评论（最热的 3 条），点「查看全部」打开评论弹层——可以切换最热 / 最新、展开楼中楼回复、点开评论里的图；首页主卡下面的评论数点一下也能看\n• 长按一条评论可以复制，或者屏蔽这个人（只存在本机，评论弹层左上角可以清空屏蔽名单）\n• 评论目前只能看，暂时不能发评论、点赞",
+          "ipaBundleIdentifier": "com.ios151.one"
+        },
+        {
+          "version": "1.6.0",
+          "date": "2026-10-23T19:19:01Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.6.0-9/One-unsigned.ipa",
+          "size": 1442507,
+          "buildVersion": "9",
+          "releaseChannel": "release",
+          "localizedDescription": "• 阅读文章显示完整正文，插图穿插在段落之间（以前只显示开头一句）；收藏页顶部那一大块空白修好了\n• 图片加载更稳：只用能正常显示的图片线路，一条不行自动换下一条，不会再显示成坏图\n• 播放出错时告诉你怎么办：连不上时提示「换线路」或者切换网络 / 代理节点后「重试」，没网、格式打不开也各有说明，带错误码方便反馈\n• 电台迷你播放条：离开电台页面后，底部也能暂停 / 继续 / 关掉\n• iPad 和 iPhone Duo：首页大图和推文并排，影视详情横着拿时播放器在左、简介在右（转屏、折叠展开不中断播放），点播 / 发现多列显示，Tab 栏可以收成侧边栏；iPhone Duo 半折时内容按折痕分开\n• 细节：iOS 26 起的液态玻璃按钮和 Tab 栏（往下滚自动收起）；系统字号调大后排版不再挤坏；小按钮更好点；开了「增强对比度」时深色页面的文字更清楚",
+          "ipaBundleIdentifier": "com.ios151.one"
+        },
+        {
+          "version": "1.5.0",
+          "date": "2026-10-23T05:42:26Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.5.0-8/One-unsigned.ipa",
+          "size": 1301282,
+          "buildVersion": "8",
+          "releaseChannel": "release",
+          "localizedDescription": "• 首页改成官网首页的样子：每天一页，只显示当天那一篇图文——大图、署名和推文，下面是评论 / 收藏 / 点赞数和期号；左右滑动换日期，点日期打开日历，点卡片进详情，长按大图可以保存\n• 首页不再列当天的其它内容（到「发现」「点播」里看），右上角也不再有「大图卡片 / 紧凑列表」切换；点播、发现的切换不变",
+          "ipaBundleIdentifier": "com.ios151.one"
+        },
+        {
+          "version": "1.4.2",
+          "date": "2026-10-23T04:41:38Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.4.2-7/One-unsigned.ipa",
+          "size": 1287524,
+          "buildVersion": "7",
+          "releaseChannel": "release",
+          "localizedDescription": "• 修复 iPad 上横着拿时 App 显示成歪的竖屏：现在 iPhone / iPad 通用，iPad 横屏、竖屏都能正常使用\n• iPad 等宽屏上，「我的」页、影视详情页、已下载内容的播放页不再把内容拉到屏幕两边",
+          "ipaBundleIdentifier": "com.ios151.one"
+        },
+        {
+          "version": "1.4.1",
+          "date": "2026-10-23T04:13:42Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.4.1-6/One-unsigned.ipa",
+          "size": 1237080,
+          "buildVersion": "6",
+          "releaseChannel": "release",
+          "localizedDescription": "• 「我的关注」挪到了「收藏」页最上面：点进去能按名字搜索关注的演员，左滑可以取消关注\n• 首页、点播、发现的右上角都有排版按钮，点一下在「大图卡片」和「紧凑列表」之间切换（各页各记各的）；首页「左右滑动换日期」的开关挪进了日历菜单",
+          "ipaBundleIdentifier": "com.ios151.one"
+        },
+        {
+          "version": "1.4.0",
+          "date": "2026-10-23T03:34:36Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.4.0-5/One-unsigned.ipa",
+          "size": 1225895,
+          "buildVersion": "5",
+          "releaseChannel": "release",
+          "localizedDescription": "• 首页：左右滑动切换不同日期的内容（往左滑是更早的一天）；日历图标里可以选日期、回到最新，也能关掉左右滑动改成单页\n• 演员：「发现 → 演员」可以按名字搜索；演员主页显示作品总数，可以「关注」，作品支持单列 / 双列切换\n• 影视详情页：多了演员和标签芯片，点演员进演员主页，点标签按名字搜索；标题下面显示观看 / 收藏 / 评论数\n• 直播：「发现」页最上面多了「ONE 直播」入口（在浏览器里打开直播站）；点播分类里的「ONE直播」录播合集也放回来了\n• 播放：详情页提前把播放地址准备好，恢复上次进度更快起播；「我的 → 播放器」里新增「显示起播耗时」和「快速起播（实验）」\n• 细节：图标按钮补了 VoiceOver 标签；系统开了「降低透明度」「减弱动态效果」时更友好；下载进度和速度的数字会滚动；点播分类多的时候改成下拉菜单",
+          "ipaBundleIdentifier": "com.ios151.one"
+        },
+        {
+          "version": "1.3.0",
+          "date": "2026-10-23T00:18:33Z",
+          "downloadURL": "https://github.com/ios151/One-releases/releases/download/v1.3.0-4/One-unsigned.ipa",
+          "size": 1152058,
+          "buildVersion": "4",
+          "releaseChannel": "release",
+          "localizedDescription": "• 已下载的内容，在「我的 → 下载」里点一下就能直接播放，不用联网，也不用去「文件」App 里翻；视频的字幕会跟着下载一起存下来，离线也有字幕\n• 自动检查更新：每天检查一次，有新版本会提示你去下载；也可以在「我的 → 检查更新」里手动检查\n• 公告：有公告时，输完口令后弹一次（每天最多一次）",
+          "ipaBundleIdentifier": "com.ios151.one"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/ios151/One-releases/main/icon.png",
+      "updatePolicy": "static",
+      "appType": "Static",
+      "githubURL": "https://github.com/ios151/One-releases",
+      "tintColor": "#007AFF",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryAddUsageDescription": "用于把图片和视频保存到相册"
+        }
+      }
+    },
+    {
+      "name": "INSAV",
+      "catalogID": "project-4d9849aaf3d4ef3664064d3d9d632d0e",
+      "bundleIdentifier": "com.ios151.insav",
+      "developerName": "ios151",
+      "localizedDescription": "INSAV 是 insav 的第三方原生 iOS 客户端（SwiftUI，iOS 16+，iPhone / iPad 通用）。四个站点（主站 / 无码站 / 动漫站 / 4K 站）完整适配，浏览 / 搜索 / 系统原生播放（画中画、AirPlay）/ 外部播放器 / 整部下载离线观看 / 登录、收藏、订阅。安装包是未签名的，由商店用你自己的 Apple ID 签名。",
+      "subtitle": "insav 原生 iOS 客户端",
+      "category": "Movies",
+      "versions": [
+        {
+          "version": "1.3.2",
+          "date": "2026-12-10T00:49:29Z",
+          "downloadURL": "https://github.com/ios151/Insav-releases/releases/download/v1.3.2-7/Insav-unsigned.ipa",
+          "size": 1641977,
+          "buildVersion": "7",
+          "releaseChannel": "release",
+          "localizedDescription": "• 连不上时的提示更清楚了：「安全连接失败（证书）」现在会说明是哪种原因、该怎么办，比如手机系统里的证书名单太旧、需要更新 iOS，或者是代理 / 抓包工具在解密。提示末尾带一个诊断码（形如 -1202），截图发给作者就能看出是哪种\n• 修复：手机系统的证书名单太旧时，原来会误弹「检测到抓包」，让人去关脚本，其实关了也没用；现在不再弹，改成告诉你更新 iOS\n• 其余功能同 1.3.1 (6)",
+          "ipaBundleIdentifier": "com.ios151.insav"
+        },
+        {
+          "version": "1.3.1",
+          "date": "2026-11-13T05:33:07Z",
+          "downloadURL": "https://github.com/ios151/Insav-releases/releases/download/v1.3.1-6/Insav-unsigned.ipa",
+          "size": 1634598,
+          "buildVersion": "6",
+          "releaseChannel": "release",
+          "localizedDescription": "• 修复无码站打不开：无码站的域名会不定期更换，原来的自动发现方式已经失效，导致一直连不上；现在改成每次从官方的跳转页现取最新域名，换域名也能自动跟上，发现不了时提示里会说清楚卡在哪一步\n• 其余功能同 1.3.0 (5)",
+          "ipaBundleIdentifier": "com.ios151.insav"
+        },
+        {
+          "version": "1.3.0",
+          "date": "2026-11-10T18:39:00Z",
+          "downloadURL": "https://github.com/ios151/Insav-releases/releases/download/v1.3.0-5/Insav-unsigned.ipa",
+          "size": 1630941,
+          "buildVersion": "5",
+          "releaseChannel": "release",
+          "localizedDescription": "• 新增外部字幕：详情页的圆按钮行里多了「字幕」按钮（主站和无码站的片才有，4K 站和动漫站没有番号，没有这个按钮）。点开按番号去外部字幕库搜，选一份马上显示在画面上，可以调同步（提前 / 延后 0.5 秒、5 秒）；选过的字幕下次打开同一部片自动用，不用再搜\n• 下载时会把选好的字幕一起存：离线播放也有字幕；存到「文件」App 的下载，成品旁边还会放一份同名 .srt，Infuse、VLC 这类播放器会自动识别\n• 用 SenPlayer、Lumenic、Infuse 播放时，自动带上选好的字幕（它们读的是原字幕文件，不带这里调的同步）\n• 搜字幕只会把番号发给外部字幕库，别的信息不发；只在打开字幕面板时才搜\n• 其余功能同 1.2.0 (4)",
+          "ipaBundleIdentifier": "com.ios151.insav"
+        },
+        {
+          "version": "1.2.0",
+          "date": "2026-11-09T20:55:27Z",
+          "downloadURL": "https://github.com/ios151/Insav-releases/releases/download/v1.2.0-4/Insav-unsigned.ipa",
+          "size": 1523510,
+          "buildVersion": "4",
+          "releaseChannel": "release",
+          "localizedDescription": "• 新增 4 个外部片源（选站页「更多片源」里）：各有栏目首页、搜索、详情和多线路播放，收藏和播放进度存在本机；暂时不支持下载和字幕\n• 新增聚合搜索：同一个关键词同时搜所有站点和片源，按来源分组显示\n• 外部播放器新增 Lumenic；Lumenic 和 SenPlayer 播放需要请求头的线路时会自动带上\n• 选站页重新排版；「我的」页改成短列表，设置点进去再看，「刷新令牌」放在最上面\n• 修复 VIP 令牌源在跨日 / 跨月后一直提示「正在续期」的问题（旧版本从 11 月 10 日起会遇到，升级后自动恢复）；去掉已经不再维护的第二个令牌源\n• 界面上的说明文字更简短\n• 其余功能同 1.0.0 (3)",
+          "ipaBundleIdentifier": "com.ios151.insav"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-10-28T00:04:57Z",
+          "downloadURL": "https://github.com/ios151/Insav-releases/releases/download/v1.0.0-3/Insav-unsigned.ipa",
+          "size": 1152370,
+          "buildVersion": "3",
+          "releaseChannel": "release",
+          "localizedDescription": "• 下载：新增「App 内下载」——片子存进「文件」App（我的 iPhone → INSAV），下完自动转成 MP4，可以直接预览，也能交给 Infuse、VLC 这类播放器；转不了或空间不够时保留原文件，设置里可以关掉自动转换。「下载方式」选「自动」时，这台设备上系统的后台下载用不了就自动改用它（要保持 App 在前台）\n• 下载失败时说清楚原因，失败的那一行可以复制诊断信息\n• 详情页新增「线路检测」按钮（在收藏、下载旁边）：播不了或很慢时，一键看是站点接口、VIP 令牌源还是视频服务器哪一段不通\n• VIP 内容：每次点播放都先取最新的令牌；「我的 → VIP 令牌源」里可以立即刷新，并显示每个源的结果\n• 修正了「用 VidHub 播放」的跳转\n• 其余功能同 build 2",
+          "ipaBundleIdentifier": "com.ios151.insav"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-10-27T07:45:44Z",
+          "downloadURL": "https://github.com/ios151/Insav-releases/releases/download/v1.0.0-2/Insav-unsigned.ipa",
+          "size": 901635,
+          "buildVersion": "2",
+          "releaseChannel": "release",
+          "localizedDescription": "• 换了新图标，桌面显示名改成 INSAV\n• 下载：调大了下载的连接数（实际速度看网络）；下好的片子在「我的 → 下载」里离线播放\n• 详情里没有真实字幕文件的条目，不再白请求一次字幕\n• 其余功能同 build 1：四个站点完整适配、浏览 / 搜索、内置和外部播放器、登录 / 收藏 / 订阅 / 兑换码",
+          "ipaBundleIdentifier": "com.ios151.insav"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-10-27T07:11:16Z",
+          "downloadURL": "https://github.com/ios151/Insav-releases/releases/download/v1.0.0-1/Insav-unsigned.ipa",
+          "size": 1241522,
+          "buildVersion": "1",
+          "releaseChannel": "release",
+          "localizedDescription": "• 首个版本：四个站点（主站、无码站、动漫站、4K 站）完整适配，启动时选站点，进去之后顶栏一键切换\n• 浏览、搜索、演员 / 片商 / 主题、影评；内置播放器（画中画、字幕）和外部播放器\n• 下载：详情页一键下载整部片，之后不联网也能看（离线文件只能在 App 里播放）\n• 登录 / 注册、收藏、订阅、兑换码",
+          "ipaBundleIdentifier": "com.ios151.insav"
+        }
+      ],
+      "iconURL": "https://raw.githubusercontent.com/ios151/Insav-releases/main/icon.png",
+      "updatePolicy": "static",
+      "appType": "Static",
+      "githubURL": "https://github.com/ios151/Insav-releases",
+      "tintColor": "#E11D48"
     },
     {
       "name": "DSH Go",
