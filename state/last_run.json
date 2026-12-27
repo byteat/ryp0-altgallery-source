@@ -1,32 +1,32 @@
 {
-  "startedAt": "2026-12-26T23:39:50Z",
+  "startedAt": "2026-12-27T03:29:56Z",
   "finishedAt": null,
-  "status": "ok",
+  "status": "degraded",
   "counts": {
-    "primaryApps": 279,
-    "secondaryApps": 152,
+    "primaryApps": 282,
+    "secondaryApps": 150,
     "matchedApps": 67,
-    "importedApps": 85,
-    "totalApps": 364,
+    "importedApps": 83,
+    "totalApps": 365,
     "addedVersions": 67,
     "skippedIdenticalVersions": 5,
-    "totalVersions": 4544,
+    "totalVersions": 4536,
     "conflicts": 168,
-    "duplicateBidGroups": 12,
-    "duplicateBidEntries": 25,
-    "primaryDuplicateBidGroups": 12,
+    "duplicateBidGroups": 13,
+    "duplicateBidEntries": 27,
+    "primaryDuplicateBidGroups": 13,
     "newDuplicateBidGroups": 0,
     "preservePrimaryVerbatim": true,
     "strictRyP0Fields": true,
     "conflictPolicy": "merge",
-    "sha256": "92954b15b4fb8099e7098c1f241d94e7961df44f14540cc5bd1d63f4a741d3c4"
+    "sha256": "1b87fe1a3d3b875709a1165dabf9a229a3929c429c3ff02b9a017414c5aaafaa"
   },
   "sources": {
     "ryp0": {
       "url": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/repo.json",
       "type": "altstore-json",
       "status": "ok",
-      "apps": 279
+      "apps": 282
     },
     "altgallery": {
       "url": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json",
@@ -38,19 +38,11 @@
     },
     "one": {
       "url": "https://raw.githubusercontent.com/ios151/One-releases/main/altsource.json",
-      "type": "altstore-json",
-      "status": "ok",
-      "apps": 1,
-      "matched": 0,
-      "imported": 1
+      "status": "failed"
     },
     "insav": {
       "url": "https://raw.githubusercontent.com/ios151/Insav-releases/main/altsource.json",
-      "type": "altstore-json",
-      "status": "ok",
-      "apps": 1,
-      "matched": 0,
-      "imported": 1
+      "status": "failed"
     },
     "ireloc": {
       "url": "https://ireloc.com/api/source.json",
@@ -93,5 +85,5 @@
       "imported": 1
     }
   },
-  "feedSha256": "92954b15b4fb8099e7098c1f241d94e7961df44f14540cc5bd1d63f4a741d3c4"
+  "feedSha256": "1b87fe1a3d3b875709a1165dabf9a229a3929c429c3ff02b9a017414c5aaafaa"
 }
