@@ -1,16 +1,16 @@
 {
-  "startedAt": "2026-12-28T06:26:49Z",
+  "startedAt": "2026-12-28T18:59:48Z",
   "finishedAt": null,
   "status": "ok",
   "counts": {
-    "primaryApps": 282,
-    "secondaryApps": 153,
+    "primaryApps": 284,
+    "secondaryApps": 154,
     "matchedApps": 68,
-    "importedApps": 85,
-    "totalApps": 367,
+    "importedApps": 86,
+    "totalApps": 370,
     "addedVersions": 69,
     "skippedIdenticalVersions": 4,
-    "totalVersions": 4752,
+    "totalVersions": 4820,
     "conflicts": 172,
     "duplicateBidGroups": 13,
     "duplicateBidEntries": 27,
@@ -19,22 +19,22 @@
     "preservePrimaryVerbatim": true,
     "strictRyP0Fields": true,
     "conflictPolicy": "merge",
-    "sha256": "4fd02eb0a1bcab52a5600d434ec8b69f8bd1b0eb41ced75d24c9828559f895b7"
+    "sha256": "f70fecc23ff4b597f59d20c96167e28a8e78e03cddd95bcd20cc943f3a4b54f0"
   },
   "sources": {
     "ryp0": {
       "url": "https://raw.githubusercontent.com/Sami-Wali/ryP0-repository/main/repo.json",
       "type": "altstore-json",
       "status": "ok",
-      "apps": 282
+      "apps": 284
     },
     "altgallery": {
       "url": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json",
       "type": "altstore-json",
       "status": "ok",
-      "apps": 147,
+      "apps": 148,
       "matched": 66,
-      "imported": 81
+      "imported": 82
     },
     "one": {
       "url": "https://raw.githubusercontent.com/ios151/One-releases/main/altsource.json",
@@ -93,5 +93,5 @@
       "imported": 1
     }
   },
-  "feedSha256": "4fd02eb0a1bcab52a5600d434ec8b69f8bd1b0eb41ced75d24c9828559f895b7"
+  "feedSha256": "f70fecc23ff4b597f59d20c96167e28a8e78e03cddd95bcd20cc943f3a4b54f0"
 }
