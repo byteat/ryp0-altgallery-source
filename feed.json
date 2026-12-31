@@ -70,6 +70,13 @@
         "configId": "project-85fda824d6f8cc611accc04fcb7e8f7f",
         "sourceURL": "https://github.com/atomsprout/nestvane",
         "workflowPath": ".github/workflows/update-app-project-85fda824d6f8cc611accc04fcb7e8f7f.yml"
+      },
+      "backup": {
+        "version": "2.8.8",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-45a1842a8d37067e9d20ea13-8dde9e7a48c4a736602369e479af1f0873940c45bf2e556a70ec1502ad5b17d5.ipa",
+        "sha256": "8dde9e7a48c4a736602369e479af1f0873940c45bf2e556a70ec1502ad5b17d5",
+        "size": 1487797084,
+        "week": "2027-01-01"
       }
     },
     {
@@ -120,7 +127,14 @@
           "upstreamAssetURL": "https://github.com/lolikawai210/votolloli-release/releases/download/v1.2.0/VotolLoli.ipa",
           "version": "1.0"
         }
-      ]
+      ],
+      "backup": {
+        "version": "1.0",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-fc6237591ac9da2b0fc726db-d31a1ae1f5a61a9fa6ded0e15ae55bb58ee32e2e22cec3362004b8c5d32a0850.ipa",
+        "sha256": "d31a1ae1f5a61a9fa6ded0e15ae55bb58ee32e2e22cec3362004b8c5d32a0850",
+        "size": 1749845,
+        "week": "2027-01-01"
+      }
     },
     {
       "appType": "Daily Update",
@@ -170,7 +184,14 @@
           "upstreamAssetURL": "https://github.com/b4ttycre4se/Driver-Parallel-Lines-for-iOS/releases/download/v1.0/DriverParallelLines.ipa",
           "version": "1.0.0"
         }
-      ]
+      ],
+      "backup": {
+        "version": "1.0.0",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-d69ace0ffaf2d9af502d079c-b0c7488293085910c52a545d80ca280b800274bef26630c2040798d593e17430.ipa",
+        "sha256": "b0c7488293085910c52a545d80ca280b800274bef26630c2040798d593e17430",
+        "size": 255159762,
+        "week": "2027-01-01"
+      }
     },
     {
       "appType": "Daily Update",
@@ -202,13 +223,52 @@
       "name": "jinsb",
       "status": {
         "state": "healthy",
-        "checkedAt": "2026-12-31T17:16:51Z",
-        "checkedDownloadURL": "https://github.com/34306/jinsb/releases/download/2.2.2/jinsb.ipa",
+        "checkedAt": "2026-12-31T22:29:22Z",
+        "checkedDownloadURL": "https://github.com/34306/jinsb/releases/download/2.3.2/jinsb.ipa",
         "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: 34306/jinsb.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "2.3.2",
+          "date": "2026-12-31T22:20:58Z",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.3.2/jinsb.ipa",
+          "upstreamAssetURL": "https://github.com/34306/jinsb/releases/download/2.3.2/jinsb.ipa",
+          "size": 3764999,
+          "sha256": "887cdd91d3ef29893c6eebe87f73ef3be5fbb02c36c2dafab78d6595b6159cd9",
+          "ipaBundleIdentifier": "com.34306.jinsb",
+          "sourceAssetName": "jinsb.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "1",
+          "sourceAppName": "jinsb"
+        },
+        {
+          "version": "2.3.1",
+          "date": "2026-12-31T21:05:12Z",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.3.1/jinsb.ipa",
+          "upstreamAssetURL": "https://github.com/34306/jinsb/releases/download/2.3.1/jinsb.ipa",
+          "size": 3764559,
+          "sha256": "2a17926ee7d2765be0044a89aaf2a7c5c8a2c1707bfa80bb1f8003ee9cb58687",
+          "ipaBundleIdentifier": "com.34306.jinsb",
+          "sourceAssetName": "jinsb.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "1",
+          "sourceAppName": "jinsb"
+        },
+        {
+          "version": "2.3.0",
+          "date": "2026-12-31T18:06:30Z",
+          "downloadURL": "https://github.com/34306/jinsb/releases/download/2.3.0/jinsb.ipa",
+          "upstreamAssetURL": "https://github.com/34306/jinsb/releases/download/2.3.0/jinsb.ipa",
+          "size": 3764248,
+          "sha256": "27db0a4bd2a4cd285a3389b5fb4fea2bda5c97a90996a88fc6ad08b952aa7ce3",
+          "ipaBundleIdentifier": "com.34306.jinsb",
+          "sourceAssetName": "jinsb.ipa",
+          "releaseChannel": "release",
+          "buildVersion": "1",
+          "sourceAppName": "jinsb"
+        },
         {
           "version": "2.2.2",
           "date": "2026-12-31T17:07:03Z",
@@ -496,7 +556,14 @@
           "upstreamAssetURL": "https://github.com/34306/jinsb/releases/download/1.0.6/jinsb.ipa",
           "version": "1.0.6"
         }
-      ]
+      ],
+      "backup": {
+        "version": "2.3.1",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-399c2fa45d7e9f1d88909ffd-2a17926ee7d2765be0044a89aaf2a7c5c8a2c1707bfa80bb1f8003ee9cb58687.ipa",
+        "sha256": "2a17926ee7d2765be0044a89aaf2a7c5c8a2c1707bfa80bb1f8003ee9cb58687",
+        "size": 3764559,
+        "week": "2027-01-01"
+      }
     },
     {
       "appType": "Daily Update",
@@ -562,7 +629,14 @@
           "upstreamAssetURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.6/Hitode-0.3.6-ios-trollstore.ipa",
           "version": "0.3.6"
         }
-      ]
+      ],
+      "backup": {
+        "version": "v0.3.6",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-232ed9e5755a3e3dee86280d-9ead7eec8040375cb5297806bd0e94f71d3991e1bfb8282b0c515de0b4fc3031.ipa",
+        "sha256": "9ead7eec8040375cb5297806bd0e94f71d3991e1bfb8282b0c515de0b4fc3031",
+        "size": 73711024,
+        "week": "2027-01-01"
+      }
     },
     {
       "appType": "Daily Update",
@@ -612,7 +686,14 @@
           "upstreamAssetURL": "https://github.com/DevZer0D4Y/JoJoEoH-iOS/releases/download/v0.1.0/JoJoEoH-iOS.ipa",
           "version": "0.1.0"
         }
-      ]
+      ],
+      "backup": {
+        "version": "0.1.0",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-60dc37476b616d00df1e3756-183315788f085ffb03b93e9f50b536740a894eda02c7172e4b8efed9e0d042ab.ipa",
+        "sha256": "183315788f085ffb03b93e9f50b536740a894eda02c7172e4b8efed9e0d042ab",
+        "size": 141070354,
+        "week": "2027-01-01"
+      }
     },
     {
       "appType": "Daily Update",
@@ -708,15 +789,22 @@
           "version": "a95ff04e3d6f28d7fb801a73efa3ab4f45ca7458"
         },
         {
-          "version": "3.8.18",
-          "date": "2026-12-29T07:55:44Z",
+          "version": "3.8.19",
+          "date": "2026-12-31T17:40:17Z",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer%2BSideStore.ipa",
-          "size": 22123736,
+          "size": 22145596,
           "releaseChannel": "release",
-          "localizedDescription": "> [!NOTE]\r\n> LiveContainer+SideStore ipa has been updated to fix the signing in issue\r\n> The fix is by BariStore (from itzzArshad's repo). We will switch back to SideStore's official fix once they've done it\r\n\r\n**Commit:** [527ea7ec64b4a2ac9de4016cc7d20969a32e81f1](https://github.com/LiveContainer/LiveContainer/commit/527ea7ec64b4a2ac9de4016cc7d20969a32e81f1)\r\n**Message:** allow add-on to set badge for a tab\r\n\r\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/52115113882/attempts/1).",
+          "localizedDescription": "**Commit:** [9e6197ddd64550d3a03fcfaead6dba5ca06fbe3a](https://github.com/LiveContainer/LiveContainer/commit/9e6197ddd64550d3a03fcfaead6dba5ca06fbe3a)\n**Message:** Add back list view, show version number in app settings, fix unable to send insecure requests, bump version\n\nThis is a nightly release [created automatically with GitHub Actions workflow](https://github.com/LiveContainer/LiveContainer/actions/runs/53009779278/attempts/1).",
           "ipaBundleIdentifier": "com.kdt.livecontainer"
         }
-      ]
+      ],
+      "backup": {
+        "version": "da5b53c69bd9042a27c115f2974c8011ac7bd2f4",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-fd0254e1192854a9ee3287f8-25130f850b76d2685c77f002747cfe1f4f4b9add7365a32a48459c0189b3bd91.ipa",
+        "sha256": "25130f850b76d2685c77f002747cfe1f4f4b9add7365a32a48459c0189b3bd91",
+        "size": 80099563,
+        "week": "2027-01-01"
+      }
     },
     {
       "appType": "Daily Update",
@@ -766,7 +854,14 @@
           "upstreamAssetURL": "https://github.com/mikevillarroel/decryptonite/releases/download/v0.8.64/Decryptonite-0.8.64.ipa",
           "version": "0.8.64"
         }
-      ]
+      ],
+      "backup": {
+        "version": "0.8.64",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-4625f3bd0eeaff2c47752c32-0a7f5af6aedc6e4cb989a30d3e5139c2ebf26d4b4c8e5adff3d7f58d36ff12e9.ipa",
+        "sha256": "0a7f5af6aedc6e4cb989a30d3e5139c2ebf26d4b4c8e5adff3d7f58d36ff12e9",
+        "size": 74641423,
+        "week": "2027-01-01"
+      }
     },
     {
       "appType": "Daily Update",
@@ -816,7 +911,14 @@
           "upstreamAssetURL": "https://github.com/fspecii/LinPad/releases/download/v1.5.0/LinPad-1.5.0.ipa",
           "version": "1.5.0"
         }
-      ]
+      ],
+      "backup": {
+        "version": "1.5.0",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-a34e3eec614d13a64ec263e9-9e79e12a109a52131177c20caa69180d5b23c989690b80b0670d33125402e3b2.ipa",
+        "sha256": "9e79e12a109a52131177c20caa69180d5b23c989690b80b0670d33125402e3b2",
+        "size": 637006026,
+        "week": "2027-01-01"
+      }
     },
     {
       "appType": "Daily Update",
@@ -848,13 +950,65 @@
       "name": "iCube",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1905/Non-Jailbroken.ipa",
-        "checkedAt": "2026-12-31T15:26:22Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-31T23:06:45Z",
+        "checkedDownloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1923/Non-Jailbroken.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "GitHub project request: Provenance-Emu/iCube.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "alpha-1923",
+          "date": "2026-12-31T23:00:17Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1923/Non-Jailbroken.ipa",
+          "upstreamAssetURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1923/Non-Jailbroken.ipa",
+          "size": 146253447,
+          "sha256": "ffc883cc3982a250ca1ae331c4f01b17aa062643d1e252cb0063f46df242b01e",
+          "ipaBundleIdentifier": "com.joemattiello.iCube",
+          "sourceAssetName": "Non-Jailbroken.ipa",
+          "releaseChannel": "nightly",
+          "buildVersion": "1923",
+          "sourceAppName": "iCube SL"
+        },
+        {
+          "version": "alpha-1921",
+          "date": "2026-12-31T22:40:20Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1921/Non-Jailbroken.ipa",
+          "upstreamAssetURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1921/Non-Jailbroken.ipa",
+          "size": 146253328,
+          "sha256": "0ee543f9def5e2f9af95eb49950759dd6f677e599adf3a04469542f95e4171aa",
+          "ipaBundleIdentifier": "com.joemattiello.iCube",
+          "sourceAssetName": "Non-Jailbroken.ipa",
+          "releaseChannel": "nightly",
+          "buildVersion": "1921",
+          "sourceAppName": "iCube SL"
+        },
+        {
+          "version": "alpha-1917",
+          "date": "2026-12-31T22:16:21Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1917/Non-Jailbroken.ipa",
+          "upstreamAssetURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1917/Non-Jailbroken.ipa",
+          "size": 146246814,
+          "sha256": "4f1d2b15e042a17da04ced0a9374b12dd466ec8e85f690209f35be9d706a2464",
+          "ipaBundleIdentifier": "com.joemattiello.iCube",
+          "sourceAssetName": "Non-Jailbroken.ipa",
+          "releaseChannel": "nightly",
+          "buildVersion": "1917",
+          "sourceAppName": "iCube SL"
+        },
+        {
+          "version": "alpha-1912",
+          "date": "2026-12-31T17:56:09Z",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1912/Non-Jailbroken.ipa",
+          "upstreamAssetURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1912/Non-Jailbroken.ipa",
+          "size": 146235452,
+          "sha256": "6b0243a352562a9c94515706bba32b38eb25e06a71cbadff980901f314e6798d",
+          "ipaBundleIdentifier": "com.joemattiello.iCube",
+          "sourceAssetName": "Non-Jailbroken.ipa",
+          "releaseChannel": "nightly",
+          "buildVersion": "1912",
+          "sourceAppName": "iCube SL"
+        },
         {
           "version": "alpha-1905",
           "date": "2026-12-31T13:27:40Z",
@@ -1012,7 +1166,14 @@
           "upstreamAssetURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1806/Non-Jailbroken.ipa",
           "version": "1.0.0"
         }
-      ]
+      ],
+      "backup": {
+        "version": "alpha-1912",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-9bb49ca805515f91d6108946-6b0243a352562a9c94515706bba32b38eb25e06a71cbadff980901f314e6798d.ipa",
+        "sha256": "6b0243a352562a9c94515706bba32b38eb25e06a71cbadff980901f314e6798d",
+        "size": 146235452,
+        "week": "2027-01-01"
+      }
     },
     {
       "appType": "Daily Update",
@@ -1044,50 +1205,50 @@
       "name": "Provenance",
       "status": {
         "state": "healthy",
+        "checkedAt": "2026-12-31T19:30:30Z",
         "checkedDownloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-        "checkedAt": "2026-12-31T15:26:22Z",
-        "message": "Download is available"
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
         {
           "version": "alpha",
-          "date": "2026-12-31T14:25:36Z",
+          "date": "2026-12-31T19:21:27Z",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
           "upstreamAssetURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-          "size": 828131208,
-          "sha256": "7202bd98797b68c753e2585bec46c5db677e639471ffef1dcce25deeb93580c2",
+          "size": 828130095,
+          "sha256": "708fe2135d9d94b0e62588611a0b6c5271a5f7a2a53a3f768831a82192158ef4",
           "ipaBundleIdentifier": "org.provenance-emu.provenance.alpha",
           "sourceAssetName": "Provenance-iOS-NoExtensions.ipa",
           "releaseChannel": "alpha",
-          "buildVersion": "11888",
+          "buildVersion": "11891",
           "sourceAppName": "Provenance Alpha"
         },
         {
           "version": "alpha",
-          "date": "2026-12-31T14:25:36Z",
+          "date": "2026-12-31T19:21:27Z",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS.ipa",
           "upstreamAssetURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS.ipa",
-          "size": 1239713029,
-          "sha256": "198ef1bb5e92c411a92e18aa183f7ef60a5e81ee27cb52b0962b045a4bffe87c",
+          "size": 1239711909,
+          "sha256": "9d77b5181ea0e71fb4dea458c59fa902f486e9dbc7d4de99778888a508bd9f13",
           "ipaBundleIdentifier": "org.provenance-emu.provenance.alpha",
           "sourceAssetName": "Provenance-iOS.ipa",
           "releaseChannel": "alpha",
-          "buildVersion": "11888",
+          "buildVersion": "11891",
           "sourceAppName": "Provenance Alpha"
         },
         {
           "version": "alpha",
-          "date": "2026-12-31T14:25:36Z",
+          "date": "2026-12-31T19:21:27Z",
           "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
           "upstreamAssetURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-tvOS.ipa",
-          "size": 759161068,
-          "sha256": "6956a35c1b499b8c9b9bc1c8384ae2e52c1ba5ccf23f66ffbf5baf6281d8e761",
+          "size": 759199497,
+          "sha256": "2eccbec386b9cd205b50ad36b7b3c71db45bc9f2d1de08b4f403cd175b60df5c",
           "ipaBundleIdentifier": "org.provenance-emu.provenance.alpha",
           "sourceAssetName": "Provenance-tvOS.ipa",
           "releaseChannel": "alpha",
-          "buildVersion": "11888",
+          "buildVersion": "11891",
           "sourceAppName": "Provenance Alpha"
         },
         {
@@ -1104,7 +1265,14 @@
           "upstreamAssetURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
           "version": "3.4.0"
         }
-      ]
+      ],
+      "backup": {
+        "version": "alpha",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-624ad993b89374d2dca592c7-708fe2135d9d94b0e62588611a0b6c5271a5f7a2a53a3f768831a82192158ef4.ipa",
+        "sha256": "708fe2135d9d94b0e62588611a0b6c5271a5f7a2a53a3f768831a82192158ef4",
+        "size": 828130095,
+        "week": "2027-01-01"
+      }
     },
     {
       "appType": "Daily Update",
@@ -1136,13 +1304,26 @@
       "name": "iFly-releases",
       "status": {
         "state": "healthy",
-        "checkedAt": "2026-12-31T17:47:04Z",
-        "checkedDownloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798738036/iFly-1.0.0-1798738036.ipa",
+        "checkedAt": "2026-12-31T18:27:33Z",
+        "checkedDownloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798740819/iFly-1.0.0-1798740819.ipa",
         "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "v1.0.0+1798740819",
+          "date": "2026-12-31T18:25:46Z",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798740819/iFly-1.0.0-1798740819.ipa",
+          "upstreamAssetURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798740819/iFly-1.0.0-1798740819.ipa",
+          "size": 111831173,
+          "sha256": "78883af383bf7731652a12cc8b4e19c221c16243cc52f8445bf185c069674d96",
+          "ipaBundleIdentifier": "com.joemattiello.iFly",
+          "sourceAssetName": "iFly-1.0.0-1798740819.ipa",
+          "releaseChannel": "prerelease",
+          "buildVersion": "1798740819",
+          "sourceAppName": "iFly EMU"
+        },
         {
           "version": "v1.0.0+1798738036",
           "date": "2026-12-31T17:43:23Z",
@@ -1222,7 +1403,14 @@
           "upstreamAssetURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798610433/iFly-1.0.0-1798610433.ipa",
           "version": "1.0.0"
         }
-      ]
+      ],
+      "backup": {
+        "version": "v1.0.0+1798740819",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-abd184a44be0261f50780cbb-78883af383bf7731652a12cc8b4e19c221c16243cc52f8445bf185c069674d96.ipa",
+        "sha256": "78883af383bf7731652a12cc8b4e19c221c16243cc52f8445bf185c069674d96",
+        "size": 111831173,
+        "week": "2027-01-01"
+      }
     },
     {
       "appType": "Daily Update",
@@ -1272,7 +1460,14 @@
           "upstreamAssetURL": "https://github.com/mineek/linuxios-Public/releases/download/v1.0.0/Linuxios-1.0.0.ipa",
           "version": "1.0.0"
         }
-      ]
+      ],
+      "backup": {
+        "version": "1.0.0",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-294f3d306f59100a2e9accc8-137a0e06df8e768e9554099d672a5e02f507ad3ddd3f51046de947c0d8e78ada.ipa",
+        "sha256": "137a0e06df8e768e9554099d672a5e02f507ad3ddd3f51046de947c0d8e78ada",
+        "size": 1133078405,
+        "week": "2027-01-01"
+      }
     },
     {
       "appType": "Daily Update",
@@ -1322,7 +1517,14 @@
           "upstreamAssetURL": "https://github.com/roothide/Bootstrap/releases/download/2.2.1/Bootstrap.tipa",
           "version": "2.2.1"
         }
-      ]
+      ],
+      "backup": {
+        "version": "2.2.1",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-c91c6f5926c9d55dfbc1e580-24c43c66579fcbf8735176b8465b58d20d0b92524e5b32ed64c60993d76ec8f5.ipa",
+        "sha256": "24c43c66579fcbf8735176b8465b58d20d0b92524e5b32ed64c60993d76ec8f5",
+        "size": 55704386,
+        "week": "2027-01-01"
+      }
     },
     {
       "appType": "Daily Update",
@@ -1402,7 +1604,14 @@
           "upstreamAssetURL": "https://github.com/Revealer-team/Terminus/releases/download/main-latest/Demo.ipa",
           "version": "1.0"
         }
-      ]
+      ],
+      "backup": {
+        "version": "main-latest",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-9afe20b6358c3008bea6b3cb-3fc7ae634d6d4d693aa90dbdc3a650f9d1cfe519d9842d068489fba1ba8a18ab.ipa",
+        "sha256": "3fc7ae634d6d4d693aa90dbdc3a650f9d1cfe519d9842d068489fba1ba8a18ab",
+        "size": 1231262,
+        "week": "2027-01-01"
+      }
     },
     {
       "appType": "Daily Update",
@@ -1452,7 +1661,14 @@
           "upstreamAssetURL": "https://github.com/NaiveTomcat/HotCards/releases/download/v1.4.0/HotCards-unsigned.ipa",
           "version": "1.4.0"
         }
-      ]
+      ],
+      "backup": {
+        "version": "1.4.0",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-0ef13fb8f40646c38455d6a9-a3b9a0d29440cf49e498d603545102b10fb7fbd431e21845e0c4ae3793fae196.ipa",
+        "sha256": "a3b9a0d29440cf49e498d603545102b10fb7fbd431e21845e0c4ae3793fae196",
+        "size": 5370356,
+        "week": "2027-01-01"
+      }
     },
     {
       "appType": "Daily Update",
@@ -1622,7 +1838,14 @@
           "upstreamAssetURL": "https://github.com/34306/FilzaJailed27/releases/download/3.4/FilzaJailed27.ipa",
           "version": "5.0.1"
         }
-      ]
+      ],
+      "backup": {
+        "version": "3.9.1",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-d4dd3c9a83e5e3087b79faed-b49085a86fa41e5c7429614f07e69bbb1511806ce0868d34d953393263b4d377.ipa",
+        "sha256": "b49085a86fa41e5c7429614f07e69bbb1511806ce0868d34d953393263b4d377",
+        "size": 21291580,
+        "week": "2027-01-01"
+      }
     },
     {
       "appType": "Daily Update",
@@ -1654,13 +1877,52 @@
       "name": "Cyanide-terminus",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-10/Cyanide-2.0.12-beta10.ipa",
-        "checkedAt": "2026-12-31T15:26:22Z",
-        "message": "Download is available"
+        "checkedAt": "2026-12-31T21:29:39Z",
+        "checkedDownloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-11/Cyanide-2.0.13-beta11.ipa",
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "beta-11",
+          "date": "2026-12-31T21:05:56Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-11/Cyanide-2.0.13-beta11.ipa",
+          "upstreamAssetURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-11/Cyanide-2.0.13-beta11.ipa",
+          "size": 8439070,
+          "sha256": "3c4c3ba8dadf483a9a5e65798b5eddae4c1ae73933a0aa385630f45ee77a5c1c",
+          "ipaBundleIdentifier": "com.zeroxjf.ios-cyanide1",
+          "sourceAssetName": "Cyanide-2.0.13-beta11.ipa",
+          "releaseChannel": "beta",
+          "buildVersion": "2000013",
+          "sourceAppName": "Cyanide Terminus"
+        },
+        {
+          "version": "beta-10-dynamic-diag",
+          "date": "2026-12-31T20:27:36Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-10-dynamic-diag/Cyanide-2.0.12-beta10-dynamic-diag-force.ipa",
+          "upstreamAssetURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-10-dynamic-diag/Cyanide-2.0.12-beta10-dynamic-diag-force.ipa",
+          "size": 8402231,
+          "sha256": "1d32e6257c7dbda26a1f6aacdc663dd28d9b5c2cfb7dde276cb0ac85502f5cad",
+          "ipaBundleIdentifier": "com.zeroxjf.ios-cyanide1",
+          "sourceAssetName": "Cyanide-2.0.12-beta10-dynamic-diag-force.ipa",
+          "releaseChannel": "beta",
+          "buildVersion": "2000012",
+          "sourceAppName": "Cyanide Terminus"
+        },
+        {
+          "version": "beta-10-dynamic-diag",
+          "date": "2026-12-31T18:39:04Z",
+          "downloadURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-10-dynamic-diag/Cyanide-2.0.12-beta10-dynamic-diag.ipa",
+          "upstreamAssetURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-10-dynamic-diag/Cyanide-2.0.12-beta10-dynamic-diag.ipa",
+          "size": 8401714,
+          "sha256": "4591c92f018c9eb05d81c709ffcb4b83b0233028c741651b1aeed9f5e8bf2f9a",
+          "ipaBundleIdentifier": "com.zeroxjf.ios-cyanide1",
+          "sourceAssetName": "Cyanide-2.0.12-beta10-dynamic-diag.ipa",
+          "releaseChannel": "beta",
+          "buildVersion": "2000012",
+          "sourceAppName": "Cyanide Terminus"
+        },
         {
           "version": "beta-10",
           "date": "2026-12-31T14:34:57Z",
@@ -1857,7 +2119,14 @@
           "upstreamAssetURL": "https://github.com/kolbicz/Cyanide-terminus/releases/download/beta-1/Cyanide-2.0.0-beta1.ipa",
           "version": "2.0.0"
         }
-      ]
+      ],
+      "backup": {
+        "version": "beta-11",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-e3db701825033443c4965a40-3c4c3ba8dadf483a9a5e65798b5eddae4c1ae73933a0aa385630f45ee77a5c1c.ipa",
+        "sha256": "3c4c3ba8dadf483a9a5e65798b5eddae4c1ae73933a0aa385630f45ee77a5c1c",
+        "size": 8439070,
+        "week": "2027-01-01"
+      }
     },
     {
       "appType": "Daily Update",
@@ -1907,7 +2176,14 @@
           "upstreamAssetURL": "https://github.com/b4ttycre4se/Spider-Man-3-for-iOS/releases/download/v1.0/Spider-Man.3.ipa",
           "version": "1.0.0"
         }
-      ]
+      ],
+      "backup": {
+        "version": "1.0.0",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-37d09f978e8ec4835c50a02a-00314d830affa90ad780d3a85d60e0e2eb7bc014abe05409cd72c10398aaba8e.ipa",
+        "sha256": "00314d830affa90ad780d3a85d60e0e2eb7bc014abe05409cd72c10398aaba8e",
+        "size": 25936757,
+        "week": "2027-01-01"
+      }
     },
     {
       "appType": "Daily Update",
@@ -2039,16 +2315,23 @@
           "version": "2.2.6"
         },
         {
-          "version": "2.2.10",
-          "date": "2026-12-30T16:48:37Z",
-          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.10-build.77/ePhone-2.2.10-adhoc.ipa",
-          "size": 63332640,
-          "buildVersion": "77",
+          "version": "2.2.11",
+          "date": "2026-12-31T15:15:30Z",
+          "downloadURL": "https://github.com/ePhone-ios/ePhone/releases/download/v2.2.11-build.78/ePhone-2.2.11-adhoc.ipa",
+          "size": 89265108,
+          "buildVersion": "78",
           "releaseChannel": "release",
-          "localizedDescription": "Ad-hoc signed IPA for iPhone and iPad. ePhone 2.2.10, build 77.\n\n- **File:** `ePhone-2.2.10-adhoc.ipa` (63,332,640 bytes)\n- **SHA-256:** `0d2450bef9696ebcb78298659a27d20602f671a71fdd7e5cd43d816638313b32`\n- **Needs:** iOS 15.0 or later\n\nThis file does not install by itself. Sign it with your own certificate (AltStore, SideStore, Sideloadly, Feather or Xcode) or install it with TrollStore on a supported iOS version. Steps: https://ephone-ios.github.io/ePhone/installation/\n\n## What is new in 2.2.10\n\nVersion 2.2.10 gives ePhone and the docs a bigger app icon with no white space around it.\n\n- **App icon.** The icon now fills its whole square, edge to edge, with no white corners. The glowing phone is larger in the frame. iOS rounds the corners itself, so the icon matches the size of other apps on the Home Screen.\n- **Docs, README and app source.** The docs header, download card, favicon, README picture and AltStore/SideStore source use the same bigger icon. The rounded shape stays, with dark corners instead of white.\n\nDownload page, checksum and help: https://ephone-ios.github.io/ePhone/download/\nAll builds: https://github.com/ePhone-ios/ePhone/releases\nDiscord server: https://discord.gg/W5KYmvntRf\n\nBuilt automatically by GitHub Actions from commit [`3ea2c43`](https://github.com/ePhone-ios/ePhone/commit/3ea2c43638b6eabb09f2373fb273a6f55774e318) ([run](https://github.com/ePhone-ios/ePhone/actions/runs/52789606192)).",
+          "localizedDescription": "Ad-hoc signed IPA for iPhone and iPad. ePhone 2.2.11, build 78.\n\n- **File:** `ePhone-2.2.11-adhoc.ipa` (89,265,108 bytes)\n- **SHA-256:** `ae05cddfaeffd49c0da9935738eaf391cd6d59cffdd7fb4c5da64c6b4885c2d6`\n- **Needs:** iOS 15.0 or later\n\nThis file does not install by itself. Sign it with your own certificate (AltStore, SideStore, Sideloadly, Feather or Xcode) or install it with TrollStore on a supported iOS version. Steps: https://ephone-ios.github.io/ePhone/installation/\n\n## What is new in 2.2.11\n\nVersion 2.2.11 adds memory, large-write and iOS 27 repeat-boot fixes for the problems that stopped large GSIs (ColorOS 16) and Xubit on new iPhones.\n\n- **More memory on iOS 27.** ePhone now asks for Apple's Increased Memory Limit permission (`com.apple.developer.kernel.increased-memory-limit`). Without it, iOS 27 gives a sideloaded app only about 3.3 GB, even on an iPhone 18 Pro, and iOS ended ePhone with no error when a large GSI used up that budget. With the permission, iOS gives ePhone about 6–8 GB. Xcode with a Personal Team, AltStore, current SideStore builds and iloader grant it on free Apple IDs. A signing tool that cannot grant it drops the permission, and ePhone still installs with the old limit.\n- **Steady large writes.** The ZIP and gzip unpackers, the firmware copy and the Android sparse image converter now flush to disk every 64 MB instead of keeping gigabytes of dirty data in memory. Large images unpack and copy without using up the app memory budget.\n- **Real engine errors.** When QEMU stops with a code, the card now shows QEMU's own last error message after the code, and the full text goes to `qemu-stderr.log` in the phone folder. Before, QEMU's message was lost and the card only said “QEMU exited with code 1.”\n- **Boots on iOS 27.** iOS 27 refuses to load engine copies from the app's data folder, so the temporary copies no longer load there. The IPA now carries five signed copies of each ARM64 engine instead of three: one app launch gives 5 boots with JIT off, or 5 JIT boots plus 5 interpreter fallback boots with JIT on. When the copies are used, the card now says to close ePhone fully from the app switcher, open it again and tap Boot. The IPA is about 25 MB larger.\n\nDownload page, checksum and help: https://ephone-ios.github.io/ePhone/download/\nAll builds: https://github.com/ePhone-ios/ePhone/releases\nDiscord server: https://discord.gg/W5KYmvntRf\n\nBuilt automatically by GitHub Actions from commit [`aaba50a`](https://github.com/ePhone-ios/ePhone/commit/aaba50a8d518b0dedbc71fb4a01931cea7cb7ae3) ([run](https://github.com/ePhone-ios/ePhone/actions/runs/52987598728)).",
           "ipaBundleIdentifier": "com.ephone.app"
         }
-      ]
+      ],
+      "backup": {
+        "version": "v2.2.11-build.78",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-bd131bc3567575569df42db4-ae05cddfaeffd49c0da9935738eaf391cd6d59cffdd7fb4c5da64c6b4885c2d6.ipa",
+        "sha256": "ae05cddfaeffd49c0da9935738eaf391cd6d59cffdd7fb4c5da64c6b4885c2d6",
+        "size": 89265108,
+        "week": "2027-01-01"
+      }
     },
     {
       "appType": "Daily Update",
@@ -2702,7 +2985,14 @@
           "localizedDescription": "# v2.0.4-terminus — MTE aned panic fix\r\n\r\nOff-main prerelease on `terminus-only` (main/release untouched).\r\n\r\n## Root cause\r\n\r\nTwo MTE-device panic reports (iPhone19,4 27.1 24A94232 and iPhone18,3 27.0.1\r\n24A446) both panicked in `aned` inside `AppleH16ANEInterface` with a\r\nsynchronous MTE tag check fault (`ESR 0x96000011`, corrupted pointer tag `0xf4`\r\nvs memory tag `0xf7`).\r\n\r\nConfirmed against `lxreeeeeeeeenz/mte-ane-research` findings: the ANE HWX\r\nparser DMA OOB write on MTE hardware bypasses tag storage and corrupts a\r\npointer at ANE engine descriptor +0xa0; aned's workloop later dereferences it\r\nand panics. The v2.0.3 beta-4 ANE-direct + persistent-bulk default on MTE made\r\nthis worse (every model load/unload is another DMA/teardown path). The socket\r\ncarrier itself is MTE-safe because its accesses are CPU-mediated and preserve\r\ntags via `lara_profile_preserve_ptr`.\r\n\r\n## Fixes (MTE-related code only)\r\n\r\n- MTE hardware default reverted to the beta-5 socket-carrier-only policy;\r\n  `-terminusdirect` / `-terminusbulk` are refused on MTE. MTE profile/geometry\r\n  failures and socket setup failures now fail closed (`-14`) instead of\r\n  falling back to legacy/ANE-direct. Runtime is retained after socket\r\n  activation (no teardown/public ANE model loads).\r\n- Added `krw_mte_patch_ane_object()` in `libkrw.m`: resolves `gConn` via the\r\n  profile's task IPC-space offsets to the `H11ANEInUserClient` kobject, scans\r\n  its 0x1a0-byte class allocation for a validated engine-descriptor pointer\r\n  (page offset 0x18, static vtable, valid +0xa0/+0xb0 pointers, pipe_count in\r\n  1..0x1000 at +0x1fec), then zeroes and verifies pipe_count so the kext's\r\n  `cbz` skips the aned crash block. Runs after proc context, before socket\r\n  setup; fails closed if no candidate is found. Structural ANE layout\r\n  constants only; no per-device kernel offsets.\r\n- Legacy F2 ANE model unloads and `IOServiceClose` are deferred before the\r\n  patch and retained on MTE afterwards (`gKrwMteCarrierOnly` teardown guard).\r\n- MTE selftest uses the socket read-only path (no ANE runtime calls).\r\n- 42-bit aperture check accepts logical tagged aperture pointers\r\n  (`0xfXfffd...`) while still rejecting the 39-bit band on 42-bit.\r\n\r\n## Verification\r\n\r\n- Release `iphoneos` build (unsigned): **BUILD SUCCEEDED**, version 2.0.4 (52).\r\n- Markers in built binary: `[mte_fix]` = 18, `mte-socket-active` = 1, literal\r\n  `\\n` = 0, `darksword` = 0, no kernelcache-download strings.\r\n- Static profile check: both affected lara profiles carry the required\r\n  task/IPC offsets and socket/PTOV fields; `terminus_port` supported.\r\n- Non-MTE regression on 24A435 (iPhone17,5, 39-bit): default classic path ran\r\n  (`carrier=socket`), `terminus selftest rc=0`, `libkrw selftest rc=0`,\r\n  RemoteCall initialized on SpringBoard, exit 0.\r\n- MTE hardware unavailable locally: MTE path is compile/static verified only.\r\n\r\n## SHA-256\r\n\r\n`944faf2427878e3bcefd4547c8ec4c5ccbfcf08ccfe42248ad0f21313cf10dc4  lara-f2.ipa`",
           "ipaBundleIdentifier": "com.roooot.lara"
         }
-      ]
+      ],
+      "backup": {
+        "version": "9214ae8749f28b5e7b46dcfb58ad4d4c901b5757",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-ee14928559b0ac2ae4d3e0e1-d1f7663b69e4855c7aa7d78a6b302c9081260fdce8a847a376f7bd8dfa5b2a60.ipa",
+        "sha256": "d1f7663b69e4855c7aa7d78a6b302c9081260fdce8a847a376f7bd8dfa5b2a60",
+        "size": 19163073,
+        "week": "2027-01-01"
+      }
     },
     {
       "appType": "Daily Update",
@@ -4952,7 +5242,14 @@
           "upstreamAssetURL": "https://api.github.com/repos/Droid-Deck/DroidDeck-iOS/actions/artifacts/17862568316/zip",
           "version": "69d6aea369371fb8fe21ef272ca224ce4d151329"
         }
-      ]
+      ],
+      "backup": {
+        "version": "4d5bdece177668dba9ada90bc7234bbf6dfe7f0c",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-12c04fe847aba9581dda88be-09d6cf1780fd70dbbcdbced0e908925c4641b807f2f274d37ad2f1a0a57af607.ipa",
+        "sha256": "09d6cf1780fd70dbbcdbced0e908925c4641b807f2f274d37ad2f1a0a57af607",
+        "size": 5410962,
+        "week": "2027-01-01"
+      }
     },
     {
       "appType": "Daily Update",
@@ -5306,7 +5603,14 @@
           "upstreamAssetURL": "https://github.com/ibuhs/Xenith/releases/download/emulators-v0.3.1/Xenith-Emulators-Only.ipa",
           "version": "0.3.1"
         }
-      ]
+      ],
+      "backup": {
+        "version": "emulators-v0.3.9",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-413688270391c87d4cdab4c3-22eb5ce2377f38d3664cdadaa9257f4d5ab69f14690b1de66fa66b528bb5ca65.ipa",
+        "sha256": "22eb5ce2377f38d3664cdadaa9257f4d5ab69f14690b1de66fa66b528bb5ca65",
+        "size": 403514333,
+        "week": "2027-01-01"
+      }
     },
     {
       "appType": "Daily Update",
@@ -5318,11 +5622,11 @@
         "workflowPath": ".github/workflows/update-app-project-ab395f18d13a64c0d009b10d524216e2.yml"
       },
       "backup": {
+        "version": "1.0.1",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-7b3328090e72b4598cdc3dda-32dac09cbf72a80685c0a03c05fbf571d36327d5d107e139f9dce8ce2d986099.ipa",
         "sha256": "32dac09cbf72a80685c0a03c05fbf571d36327d5d107e139f9dce8ce2d986099",
         "size": 227307424,
-        "version": "1.0.1",
-        "week": "2026-12-25"
+        "week": "2027-01-01"
       },
       "bundleIdentifier": "com.bc.driv3rios",
       "catalogID": "project-ab395f18d13a64c0d009b10d524216e2",
@@ -5375,11 +5679,11 @@
         "workflowPath": ".github/workflows/update-app-project-a4f861df2ba2a5a996274e92b17eabd9.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-8701646c0a5252baa5ea3f70-643e3e54c4c83b41e9afd5778822069ddd18b4bb81515254b9a32b18894c6935.ipa",
-        "sha256": "643e3e54c4c83b41e9afd5778822069ddd18b4bb81515254b9a32b18894c6935",
-        "size": 27575878,
-        "version": "3.03.1",
-        "week": "2026-12-25"
+        "version": "ios/alpha/3.03.3/174",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-8701646c0a5252baa5ea3f70-642ba39b69244ebcd5719866d2ada047ad75781dc0cd28e38acba5c317f1b74f.ipa",
+        "sha256": "642ba39b69244ebcd5719866d2ada047ad75781dc0cd28e38acba5c317f1b74f",
+        "size": 27430793,
+        "week": "2027-01-01"
       },
       "bundleIdentifier": "com.akylas.weather",
       "bundleIdentifiers": [
@@ -5448,11 +5752,11 @@
         "workflowPath": ".github/workflows/update-app-project-9ab7e181da0961416cf0c6fb0704fa5c.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-fd60a7ab79851e2ccd537f92-76b9437bb03e7de785291d8c62820849af195609fb168d0d086c7b60af3adea0.ipa",
-        "sha256": "76b9437bb03e7de785291d8c62820849af195609fb168d0d086c7b60af3adea0",
-        "size": 48108818,
-        "version": "1.0",
-        "week": "2026-12-25"
+        "version": "v6.3.0",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-fd60a7ab79851e2ccd537f92-d29ae30ff4cbb7953b2b8c9a6605fe22e3bb99b33569978e8d685d38dffc47cd.ipa",
+        "sha256": "d29ae30ff4cbb7953b2b8c9a6605fe22e3bb99b33569978e8d685d38dffc47cd",
+        "size": 49096748,
+        "week": "2027-01-01"
       },
       "bundleIdentifier": "org.spotube.spotube.Spotube",
       "bundleIdentifiers": [
@@ -5529,11 +5833,11 @@
         "workflowPath": ".github/workflows/update-app-project-5e882d390b9644a9f849b2e124106d54.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-afee2b3576f1e95267e60f8a-d4b6fda9a1800cd63223f96b9e137b8c1746ef90d803edc7ec3270fa42b2b6dc.ipa",
-        "sha256": "d4b6fda9a1800cd63223f96b9e137b8c1746ef90d803edc7ec3270fa42b2b6dc",
-        "size": 30877464,
-        "version": "2.00.3",
-        "week": "2026-12-25"
+        "version": "com.akylas.documentscanner/ios/alpha/2.00.4/95",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-afee2b3576f1e95267e60f8a-f0097983aeb143f4590ff79d9c22db12e25d2b49a5a9691e0b4d83e3ef4e3c8a.ipa",
+        "sha256": "f0097983aeb143f4590ff79d9c22db12e25d2b49a5a9691e0b4d83e3ef4e3c8a",
+        "size": 28426725,
+        "week": "2027-01-01"
       },
       "bundleIdentifier": "com.akylas.cardwallet",
       "bundleIdentifiers": [
@@ -5616,11 +5920,11 @@
         "workflowPath": ".github/workflows/update-app-project-ccda56ae8d7021f04b54e54d8940f9c1.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-0e976f7372f3c16f17a8c619-4e1024de255f8bb4249f12f4301223eb223978e07a75a9d6f505d38a5857aff3.ipa",
-        "sha256": "4e1024de255f8bb4249f12f4301223eb223978e07a75a9d6f505d38a5857aff3",
-        "size": 38285021,
-        "version": "0.1.0",
-        "week": "2026-12-25"
+        "version": "ios-v31",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-0e976f7372f3c16f17a8c619-05e4db316809fcf2483584f90c79d6c0fe36f4ca89c22a198c07626a7a776482.ipa",
+        "sha256": "05e4db316809fcf2483584f90c79d6c0fe36f4ca89c22a198c07626a7a776482",
+        "size": 37795418,
+        "week": "2027-01-01"
       },
       "bundleIdentifier": "com.postal2.ios",
       "bundleIdentifiers": [
@@ -5689,11 +5993,11 @@
         "workflowPath": ".github/workflows/update-app-project-c61e95af5f134d16fe38b03317fd6596.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-be35d7e560f5ae43ee85f35d-62a4d4599bdf973bcf51611d5328ed2ed68437c306de3e7579fbb180b9b96ae0.ipa",
-        "sha256": "62a4d4599bdf973bcf51611d5328ed2ed68437c306de3e7579fbb180b9b96ae0",
-        "size": 10095765,
-        "version": "10.1",
-        "week": "2026-12-25"
+        "version": "10.2",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-be35d7e560f5ae43ee85f35d-66c2c6840d76d404905d05c0b351d5ace09db0593fef723a32db745bc709a1b9.ipa",
+        "sha256": "66c2c6840d76d404905d05c0b351d5ace09db0593fef723a32db745bc709a1b9",
+        "size": 10914474,
+        "week": "2027-01-01"
       },
       "bundleIdentifier": "com.goldenshq.goldennuggetmobile",
       "bundleIdentifiers": [
@@ -5762,11 +6066,11 @@
         "workflowPath": ".github/workflows/update-app-project-1fe4482be14953775f1838abc3cf4693.yml"
       },
       "backup": {
+        "version": "4.0.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-45aea23920c88d7a7afe13f8-5d0c81f8ec63c9d92e822f51c209d8724b15df16335cb9c2103926ae98579c5e.ipa",
         "sha256": "5d0c81f8ec63c9d92e822f51c209d8724b15df16335cb9c2103926ae98579c5e",
         "size": 19244300,
-        "version": "4.0.0",
-        "week": "2026-12-25"
+        "week": "2027-01-01"
       },
       "bundleIdentifier": "com.jiaqi.hacki",
       "catalogID": "project-1fe4482be14953775f1838abc3cf4693",
@@ -5819,11 +6123,11 @@
         "workflowPath": ".github/workflows/update-app-project-ca5d5a2d69a960da51f1dfd880add745.yml"
       },
       "backup": {
+        "version": "0.6.2",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-b93914a91336346e8fb815ac-1c49f472f2ec632691f16a428d1f4f48d0a3c994004c16448cfefe6b4884ae31.ipa",
         "sha256": "1c49f472f2ec632691f16a428d1f4f48d0a3c994004c16448cfefe6b4884ae31",
         "size": 30800476,
-        "version": "0.6.2",
-        "week": "2026-12-25"
+        "week": "2027-01-01"
       },
       "bundleIdentifier": "com.bep1s.nfsmwios",
       "catalogID": "project-ca5d5a2d69a960da51f1dfd880add745",
@@ -5876,11 +6180,11 @@
         "workflowPath": ".github/workflows/update-app-project-2f6b3b97106c35f2e7d6c6cd81c783bb.yml"
       },
       "backup": {
+        "version": "1.0.2",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-96111dac92ee4decc261fd17-6b8240054c51a53cff9777bad2f10e46a9a7097e2fbe46091f2a6ecd29a681fd.ipa",
         "sha256": "6b8240054c51a53cff9777bad2f10e46a9a7097e2fbe46091f2a6ecd29a681fd",
         "size": 1800808,
-        "version": "1.0.2",
-        "week": "2026-12-25"
+        "week": "2027-01-01"
       },
       "bundleIdentifier": "com.bc.gh3ios",
       "catalogID": "project-2f6b3b97106c35f2e7d6c6cd81c783bb",
@@ -5933,11 +6237,11 @@
         "workflowPath": ".github/workflows/update-app-project-4d03e0c3d7cf0030dcf6b7ad45b809f6.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-f440b65eb55f636ea04cf996-cfdca7d016cb25907937939733df611854399b7dc07641ffbedf2d38090761f5.ipa",
-        "sha256": "cfdca7d016cb25907937939733df611854399b7dc07641ffbedf2d38090761f5",
-        "size": 6034256,
-        "version": "29d210bd577fbfa14573e571ff1fa8a9236ead68",
-        "week": "2026-12-25"
+        "version": "v1.1.0-build10",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-f440b65eb55f636ea04cf996-50bb4fce137471c0b192ff34e5fa050c7002415108b3fb269ff4be96695f37e6.ipa",
+        "sha256": "50bb4fce137471c0b192ff34e5fa050c7002415108b3fb269ff4be96695f37e6",
+        "size": 9892501,
+        "week": "2027-01-01"
       },
       "bundleIdentifier": "com.sociart.fpsync",
       "bundleIdentifiers": [
@@ -7087,11 +7391,11 @@
         "workflowPath": ".github/workflows/update-app-project-f7c0a871ce6728721481416f10d6d656.yml"
       },
       "backup": {
+        "version": "1.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-0a58b7eeffa38a6af613027c-b7fe9205a977c8db076f1d92867dd9eda03a822afbeb26a33126da2545eb4a43.ipa",
         "sha256": "b7fe9205a977c8db076f1d92867dd9eda03a822afbeb26a33126da2545eb4a43",
         "size": 7237103,
-        "version": "1.0",
-        "week": "2026-12-25"
+        "week": "2027-01-01"
       },
       "bundleIdentifier": "com.trollsign.app",
       "catalogID": "project-f7c0a871ce6728721481416f10d6d656",
@@ -7143,11 +7447,11 @@
         "workflowPath": ".github/workflows/update-app-project-a5147ba6d72022951ef8ab03714f92a5.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-195b1612ce8363bae44a81b1-990cd00f708fb49044a44cd3ffbb3f0b976295602a23030f782a175aab656cd0.ipa",
-        "sha256": "990cd00f708fb49044a44cd3ffbb3f0b976295602a23030f782a175aab656cd0",
-        "size": 2760942,
-        "version": "b60a95af6e7863d75d34d907f88201d7f5b44da4",
-        "week": "2026-12-25"
+        "version": "v0.4.12",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-195b1612ce8363bae44a81b1-01daf3bec071e8684c18cc034660e96981f3e47d2a205b8522a9e3040d96c39a.ipa",
+        "sha256": "01daf3bec071e8684c18cc034660e96981f3e47d2a205b8522a9e3040d96c39a",
+        "size": 4251661,
+        "week": "2027-01-01"
       },
       "bundleIdentifier": "com.huami.facet",
       "bundleIdentifiers": [
@@ -8134,11 +8438,11 @@
     {
       "appType": "Static",
       "backup": {
+        "version": "3.1.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-09c2612ba0444abacdae5a61-34ceba085d110816c3aaca806e517503f8e503dc2381de75eebc0584e90050cb.ipa",
         "sha256": "34ceba085d110816c3aaca806e517503f8e503dc2381de75eebc0584e90050cb",
         "size": 23238614,
-        "version": "3.1.0",
-        "week": "2026-12-25"
+        "week": "2027-01-01"
       },
       "bundleIdentifier": "net.atlasclient.ios.atlaspe",
       "catalogID": "app-fe27a58557e74c09990e492b7b3c84e5",
@@ -8184,11 +8488,11 @@
         "workflowPath": ".github/workflows/update-app-project-85b0ba527adbb24e0e960c99552bc921.yml"
       },
       "backup": {
+        "version": "2.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-656459e742936519af5632e0-8ffbe03a3f52088a178d5519972ff4407f297acb6bd83ee23263ad6641cb80b5.ipa",
         "sha256": "8ffbe03a3f52088a178d5519972ff4407f297acb6bd83ee23263ad6641cb80b5",
         "size": 42123837,
-        "version": "2.0",
-        "week": "2026-12-25"
+        "week": "2027-01-01"
       },
       "bundleIdentifier": "org.legomarvelrecomp.ios",
       "bundleIdentifiers": [
@@ -8269,11 +8573,11 @@
         "workflowPath": ".github/workflows/update-app-project-39a9e22d0924f544ba21882ce57f21cf.yml"
       },
       "backup": {
+        "version": "1.1.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-4faaee9f20a8d122f68963ff-4e2f6de6094b714fdfedfa8fe96e727113119e69827262a8657aa75ea6bff8b3.ipa",
         "sha256": "4e2f6de6094b714fdfedfa8fe96e727113119e69827262a8657aa75ea6bff8b3",
         "size": 6845016,
-        "version": "1.1.0",
-        "week": "2026-12-25"
+        "week": "2027-01-01"
       },
       "bundleIdentifier": "com.ireloc.ios",
       "catalogID": "project-39a9e22d0924f544ba21882ce57f21cf",
@@ -8346,11 +8650,11 @@
         "workflowPath": ".github/workflows/update-app-project-33095be653f39df44da2c52f94468b8b.yml"
       },
       "backup": {
+        "version": "harbor6.0",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-e5eda2959fe8bcffd88653f5-b1c0ea3db1e45cecd451aa7f163c475609fe7e7261b615401cdc51b2acda0e28.ipa",
         "sha256": "b1c0ea3db1e45cecd451aa7f163c475609fe7e7261b615401cdc51b2acda0e28",
         "size": 171951029,
-        "version": "harbor6.0",
-        "week": "2026-12-25"
+        "week": "2027-01-01"
       },
       "bundleIdentifier": "app.harbor.ios",
       "bundleIdentifiers": [
@@ -8430,11 +8734,11 @@
         "workflowPath": ".github/workflows/update-app-project-549006c08d5184bfd18182254cdb1f26.yml"
       },
       "backup": {
+        "version": "v0.0.4",
         "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-0a1d26ec85657a38ef42dd87-ab6457b3810a24a4688c70eab1ca20cbe505456a4da27fb84ca697e712d688c4.ipa",
         "sha256": "ab6457b3810a24a4688c70eab1ca20cbe505456a4da27fb84ca697e712d688c4",
         "size": 17230178,
-        "version": "v0.0.4",
-        "week": "2026-12-25"
+        "week": "2027-01-01"
       },
       "bundleIdentifier": "com.henge.app",
       "bundleIdentifiers": [
@@ -8529,11 +8833,11 @@
         "workflowPath": ".github/workflows/update-app-project-322823ee00d760a7f06f35e32df8e3d2.yml"
       },
       "backup": {
-        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-aad6b61f2f083d1023b54fcb-75bbe3dc7d99e107464ffda77d6b3a4070b637e413fe5e4946e4ee0e124e76e7.ipa",
-        "sha256": "75bbe3dc7d99e107464ffda77d6b3a4070b637e413fe5e4946e4ee0e124e76e7",
-        "size": 2795381,
-        "version": "v1.0.5",
-        "week": "2026-12-25"
+        "version": "v1.0.6",
+        "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/live-github-backups/weekly-aad6b61f2f083d1023b54fcb-50123663f2fe7e6b70129b27774b5957a67bce675f2c23a1bf36366e8eace771.ipa",
+        "sha256": "50123663f2fe7e6b70129b27774b5957a67bce675f2c23a1bf36366e8eace771",
+        "size": 2834445,
+        "week": "2027-01-01"
       },
       "bundleIdentifier": "dev.keyreach.beta",
       "bundleIdentifiers": [
@@ -34672,20 +34976,20 @@
       "name": "iRAM-Plus",
       "status": {
         "state": "healthy",
+        "checkedAt": "2026-12-31T23:34:33Z",
         "checkedDownloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.3/iRAM-Plus.ipa",
-        "checkedAt": "2026-12-31T15:26:22Z",
-        "message": "Download is available"
+        "message": "Updated after package verification"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
         {
           "version": "v1.3.3",
-          "date": "2026-12-30T23:13:58Z",
+          "date": "2026-12-31T23:29:17Z",
           "downloadURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.3/iRAM-Plus.ipa",
           "upstreamAssetURL": "https://github.com/NexSideloading/iRAM-Plus/releases/download/v1.3.3/iRAM-Plus.ipa",
-          "size": 4678510,
-          "sha256": "fd2addd432506730a5fe41acb90495829bb510fc3f8b431d82297089844246e4",
+          "size": 4691027,
+          "sha256": "e9c0cd9bc75f255e7544c0ed8990777261c59a9e88282b5754b87a97c48dccd2",
           "ipaBundleIdentifier": "novadev.iram-plus",
           "sourceAssetName": "iRAM-Plus.ipa",
           "releaseChannel": "alpha",
@@ -45216,13 +45520,19 @@
       "name": "Zeus",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.11-40.ipa",
-        "checkedAt": "2026-12-31T16:51:58Z",
+        "checkedDownloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.12-41.ipa",
+        "checkedAt": "2026-12-31T21:53:48Z",
         "message": "Updated from upstream source"
       },
       "subtitle": "Zeus signs apps with your Apple Account and installs them on this iPhone, then keeps them going: a countdown shows when each one runs out, and Refresh All renews every app, and Zeus itself, in one go.",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "3.7.12",
+          "date": "2026-12-31T00:00:00Z",
+          "downloadURL": "https://repo.getzeus.app/assets/apps/zeus/Zeus-3.7.12-41.ipa",
+          "size": 36721331
+        },
         {
           "version": "3.7.11",
           "date": "2026-12-31T00:00:00Z",
@@ -66936,7 +67246,7 @@
       "automation": {
         "repository": "Sami-Wali/ryP0-automation",
         "configId": "com-willfaust-madeora-e97f8532",
-        "sourceURL": "https://github.com/willfaust/Madeira/actions/runs/52971441778",
+        "sourceURL": "https://github.com/willfaust/Madeira/actions/runs/53040390914",
         "workflowPath": ".github/workflows/update-app-com-willfaust-madeora-e97f8532.yml"
       },
       "backup": {
@@ -66962,13 +67272,37 @@
       "name": "Madeira",
       "status": {
         "state": "healthy",
-        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-a74bdada1015bba8470879ec58b1bcbd53179572-ffbcd459116a.ipa",
-        "checkedAt": "2026-12-31T15:26:22Z",
-        "message": "Download is available"
+        "checkedDownloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-243e204ca5d943dda4587d05cd703e01412bd3fb-d1c03c70e7db.ipa",
+        "checkedAt": "2026-12-31T21:52:58Z",
+        "message": "Updated by private automation"
       },
       "subtitle": "",
       "updatePolicy": "daily",
       "versions": [
+        {
+          "version": "243e204ca5d943dda4587d05cd703e01412bd3fb",
+          "date": "2026-12-31T21:22:13Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-243e204ca5d943dda4587d05cd703e01412bd3fb-d1c03c70e7db.ipa",
+          "size": 291283919,
+          "sha256": "d1c03c70e7db466372d43f528326d3e265888122bf9a585233f055704a99cd15",
+          "upstreamAssetURL": "https://api.github.com/repos/willfaust/Madeira/actions/artifacts/18361003278/zip",
+          "sourceAssetName": "Madeira.ipa",
+          "ipaBundleIdentifier": "com.willfaust.madeora",
+          "releaseChannel": "actions",
+          "buildVersion": "331"
+        },
+        {
+          "version": "aa6b2b5379360bc4996abe1e4e3237d514463e1b",
+          "date": "2026-12-31T20:29:56Z",
+          "downloadURL": "https://github.com/Sami-Wali/ryP0-repository/releases/download/nightly-2/com-willfaust-madeora-e97f8532-aa6b2b5379360bc4996abe1e4e3237d514463e1b-d2e9c1cdeca6.ipa",
+          "size": 291283959,
+          "sha256": "d2e9c1cdeca6208f57d3e949e1dbaa851e69bc2c52810882a02b24cd2d49fa20",
+          "upstreamAssetURL": "https://api.github.com/repos/willfaust/Madeira/actions/artifacts/18359059587/zip",
+          "sourceAssetName": "Madeira.ipa",
+          "ipaBundleIdentifier": "com.willfaust.madeora",
+          "releaseChannel": "actions",
+          "buildVersion": "331"
+        },
         {
           "version": "a74bdada1015bba8470879ec58b1bcbd53179572",
           "date": "2026-12-31T13:16:29Z",
@@ -74733,12 +75067,12 @@
       "category": "Movies",
       "versions": [
         {
-          "version": "5.7",
-          "date": "2026-12-30T09:07:51Z",
-          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/5.7/Antunes-5.7.ipa",
-          "size": 14679683,
+          "version": "5.8",
+          "date": "2026-12-31T19:03:43Z",
+          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/5.8/Antunes-5.8.ipa",
+          "size": 14838689,
           "releaseChannel": "release",
-          "localizedDescription": "Antunes 5.7 为双端带来 DLNA 音频投送、歌词对应时间、板块管理实时预览与车机双栏播放页，同时重整设置页结构，并完成一轮播放控制条、缓存、登录验证与底部栏体验优化。\n\n## 新增\n\n1. **DLNA 音频投送（双端）**：播放页右上角操作列表的「睡眠定时」下方新增「DLNA」入口，支持自动搜索同一 Wi-Fi 下的 DLNA 音箱（如小爱音箱），也可手动输入音箱 IP 添加。投送期间手机静音续播，歌词与进度照常同步；再次点击已连接音箱即可切回本机播放。\n2. **歌词对应时间（双端）**：在「歌词显示」中新增「歌词对应时间」开关，默认关闭，需要时再打开。\n3. **板块管理实时模拟预览（双端）**：展开「底栏和播放控制条」「推荐页板块」「我的音乐板块」「右上角功能管理」时，顶部新增非壁纸状态下的实时模拟预览，调整开关、样式与顺序即刻可见，并同步反映进度条美化、切歌按钮与控制条歌词设置。\n4. **听歌时长上报时间展示（双端）**：在「设置 → 通用 → 听歌时长上报」中，各平台开关旁新增今日上报时长与最近上报时间，上报状态一目了然。\n5. **车机双栏播放页布局（双端）**：新增左封面控制、右侧滚动歌词的车机播放页布局，让车载场景也能兼顾封面操作与歌词浏览。\n\n## 优化\n\n1. **设置页结构整理（双端）**\n   - 「本地优先」移至「播放与音效」中「下载音质」与「提前预加载」之间；\n   - 「提前预加载」与「仅 Wi-Fi」移至「播放与音效」内；\n   - 「自动续播」与「允许与其他应用同时播放」移至「自动混音」下方；\n   - 「播放来源」提示独立分组并紧随「播放来源」设置下方，与音质设置隔离；\n   - 「冷启动板块」移至「通用」内；\n   - 「底栏管理」更名为「底栏和播放控制条」，播放控制条三项开关迁入其中，并与底栏设置分组隔离标注；「底栏文字」与「底栏图标粗细」移至「底栏风格」下方；\n   - 「板块管理」下的五个折叠项拆分为独立卡片。\n2. **歌曲缓存合并（iOS）**：自定义音频缓存及其索引与官方音源缓存合并管理。\n3. **自建玻璃播放控制条防误触（iOS）**：为自建玻璃模式下的播放控制条本体及边缘增加安全保护区与间距，避免点击时同时进入播放页或误触控制条下方内容。\n4. **Safari 底栏颜色文字自适应（iOS）**：根据底栏背景自动调整文字与图标配色。\n\n## 修复\n\n1. **汽水音乐登录验证码乱码（双端）**：修复汽水音乐登录短信安全验证页文字出现乱码的问题。\n2. **实体底栏进度条圆角（iOS）**：修复实体底栏开启播放控制条进度条美化后，进度条圆角与实体底栏弧度不一致的问题。\n\n## 安装包\n\n- **Android**：[Antunes-5.7.apk](https://github.com/Anyu1014/Antunes/releases/download/5.7/Antunes-5.7.apk)（versionCode 57，v2 签名）\n  - SHA-256：`4f391c2c8c0ce796575e1a638abdbc181f86014fa68d00322f4cbe67add49fa0`\n- **iOS**：[Antunes-5.7.ipa](https://github.com/Anyu1014/Antunes/releases/download/5.7/Antunes-5.7.ipa)（Build 74，arm64 侧载包）\n  - SHA-256：`9f60bf50fa3f2e14f39beae6e5b458524b73f57ca70949d6108f80f02e081618`\n  - 普通证书安装时请按描述文件重签；TrollStore 可直接安装。",
+          "localizedDescription": "Antunes 5.8 为双端带来词幕状态栏歌词、评论无限加载、电台滑动切歌、歌单批量删除、歌词简繁转换与 Cover Flow 交互，并继续打磨逐字歌词、迷你播放条、缓存管理和车机体验。\n\n## 新增\n\n1. **词幕状态栏歌词（Android）**：适配 Lyricon，支持逐字歌词、翻译与播放进度同步。\n2. **评论无限加载（双端）**：热门与最新评论均支持触底自动加载更多。\n3. **电台滑动切歌（双端）**\n4. **歌手页切换平台（双端）**：右上角可按歌手名直接替换当前页，切换五平台。\n5. **歌单批量删除（双端）**：多选操作栏新增删除按钮。\n6. **车机平台切换与汽水听歌模式（CarPlay）**：推荐、精选页补齐平台切换，汽水推荐页补上听歌模式。\n7. **歌词转为简体（双端）**：歌词显示设置新增简繁转换开关，默认开启，不影响日韩歌词。\n8. **音乐触感（iPhone，实验性）**：通用设置新增实验性开关，跟随实时音频频谱震动。\n9. **Cover Flow 交互（双端）**：支持跟随切歌、停滑 10 秒自动归位，以及随设备轻微倾斜。\n10. **听歌时长手动刷新与补报（双端）**：开关左侧新增手动刷新入口，并支持补报。\n11. **关于页赞助（双端）**：新增赞助入口，弹窗展示微信与支付宝二维码。（万一有人需要呢(｡ì _ í｡)）\n\n## 优化\n\n1. **逐字擦亮效果（双端）**：Apple Music 与默认播放器统一接入柔边逐字擦亮、上浮发光与长音放大。\n2. **默认播放器操作栏隐藏（双端）**：对齐 Apple Music，隐藏时不移动上方歌词、底部露出更多歌词；点击隐藏区直接唤起而不误触歌词。\n3. **迷你播放条滑动切歌（双端）**：预缓存相邻曲目并优化松手归位动画，减少卡顿与掉帧。\n4. **账号上限扩展（双端）**：已保存登录账号上限由 5 个扩展至 10 个。\n5. **歌词/评论缓存合并（双端）**：评论接入本地缓存，与歌词合并为「歌词/评论缓存」统一管理。\n6. **车机图标与切源细节（iOS）**：放大 CarPlay 底部操作图标；切源保留进度与歌词、快速跳过异常 Ogg、优化跨平台匹配与启动清理临时文件。\n7. **登录过期提示与底栏细节（双端）**：收藏或加歌单失败时补充登录态检查提示。\n8. **移除 iOS 26 尾项底栏 `.search` 角色。**\n\n## 修复\n\n1. **车机收藏与黑屏（CarPlay）**：修复收藏按钮无效，以及切账号或从外部音乐 App 切回黑屏的问题。\n2. **本地聚合竖屏定位（双端）**：修复竖屏模式定位当前歌曲按钮无效。\n3. **流光歌词颜色（iOS）**：修复首次修改流光颜色误改单色的问题。\n4. **播放控制条点击失效（双端）**：修复偶发无法点击进入播放页的问题。\n5. **听歌时长上报与括号歌词（双端）**：修复上报时间不匹配，以及逐字歌词丢失括号内容的问题。\n6. **网易云扫码登录与封面取色兼容性（Android）**：修复 Android 12 及以下或 HarmonyOS 4.x 因调用 `InputStream.readNBytes` 导致网易云扫码登录与封面取色报错的问题。\n\n## 安装包\n\n- **Android**：[Antunes-5.8.apk](https://github.com/Anyu1014/Antunes/releases/download/5.8/Antunes-5.8.apk)（versionCode 59，v2 签名）\n  - SHA-256：`806b6adf17e99e2836574ad5f840f65fee50e8224f25ab05caf2d65f13a0263a`\n- **iOS**：[Antunes-5.8.ipa](https://github.com/Anyu1014/Antunes/releases/download/5.8/Antunes-5.8.ipa)（Build 75，arm64 侧载包）\n  - SHA-256：`6b11e9c796458fe2b41586998f4ec837d51a6e4ab00782c9472ae4762f6a10a1`\n  - 普通证书安装时请按描述文件重签；TrollStore 可直接安装。",
           "ipaBundleIdentifier": "com.antunes.app"
         }
       ],
@@ -75084,12 +75418,12 @@
       "category": "Social",
       "versions": [
         {
-          "version": "3.3.0",
-          "date": "2026-12-25T12:07:02Z",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.3.0/DouDuo-3.3.0-unsigned.ipa",
-          "size": 25364557,
+          "version": "3.4.0",
+          "date": "2026-12-31T16:13:28Z",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.4.0/DouDuo-3.4.0-unsigned.ipa",
+          "size": 25406829,
           "releaseChannel": "release",
-          "localizedDescription": "# DouDuo 3.3.0\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新增功能\n- 「我的」里长按或多选，可以把自己的作品发到壁纸广场，不受下载开关限制\n- 壁纸广场横屏、竖屏都收，可以按横竖筛选\n- 不连电视也能逛壁纸广场、分享作品\n- 抖音作品显示原作者和原链接，可以复制，也能直接看原视频\n\n## 优化\n- 壁纸广场换新界面：首张放大，分类浮在底部，排序和横竖收进「更多」\n- 分享别人的作品前会先确认作者开放了下载，没开放的不能分享\n\n## 修复\n- 双击点赞的爱心出现在手指位置（感谢 @huami1314）\n- 电视壁纸支持连接多台电视，选哪台传哪台\n\n## 使用前要知道\n- 旧版不能再往壁纸广场分享抖音作品，更新到这一版就可以\n- 未公开的作品不能发到壁纸广场\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
+          "localizedDescription": "# DouDuo 3.4.0\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新增功能\n- 「更多」菜单加了画中画开关，打开后退出 App 会自动进小窗；菜单里显示哪些按钮和设置可以自己选\n- 评论和简介里的 @用户 可以点进主页\n- 私信能显示和播放语音消息\n- 手机号登录可以填国家/地区区号\n\n## 优化\n- 转发给朋友改回在网页朋友列表里亲手点发送，减少部分账号转发后掉登录的情况\n- 当前视频下载过慢时，自动换连接接着下\n- 「展开」加大，展开回复整行都能点，不容易误触暂停\n\n## 修复\n- 播放途中画面卡住、声音还在走时，会自动恢复\n- 系统锁定竖屏时不再被转成横屏\n- 搜索时切后台或熄屏，回来不再跳回推荐\n- 评论面板跟随当前视频更新；折叠屏展开时，从消息打开评论不再误弹底部面板\n- 弹幕偶尔整批消失\n- 看大图时双指滑动不再影响后面的首页\n- 私信转屏后输入栏位置不对\n- iPhone Duo 外屏直播间顶部按钮不再被摄像头挡住\n- 自动续火花：发送后如果登录失效，会自动关闭，不再反复重发\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。",
           "ipaBundleIdentifier": "me.rrmm.douduo"
         }
       ],
@@ -75312,10 +75646,10 @@
         {
           "version": "1.1.3",
           "date": "2026-12-30T18:14:01Z",
-          "downloadURL": "https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.3/GlobalRefresh_1.1.3_2026123106_standard.ipa",
-          "size": 8216036,
+          "downloadURL": "https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.3/GlobalRefresh_1.1.3fix_2027010109_widgets.ipa",
+          "size": 8879775,
           "releaseChannel": "release",
-          "localizedDescription": "# 全局高刷 1.1.3（26.12.31）\n\n**日常使用推荐普通版，两个安装包只需选一个。**\n\n- **普通版**（下载后缀 `_standard.ipa`）：无需签署小组件扩展，适合日常使用。\n- **组件版**（下载后缀 `_widgets.ipa`）：来自独立测试分支，增加小组件、灵动岛和锁屏实时活动。自签要求较高，请先查看下方注意事项。\n\n构建号：`2026123106`（普通版和组件版共用）。\n\n## 更新内容\n\n- 首页新增「刷新策略」，支持在 1.1.0fix 和 1.1.2 两套预设之间切换。两套预设均支持悬浮窗共存，并保留了对无法熄屏问题的修复。\n- 重构首页修改悬浮窗样式，可自定义时间、秒数、毫秒及上下行网速的显示。\n- 新增「历史运行记录」，支持查看最近 100 次悬浮窗运行记录及手动清空。\n- 检测到更新时，下载入口由 123 云盘更换为夸克网盘。\n- 优化启动逻辑，支持记忆 0.1 pt 高度并直接启动。\n\n**需要安装组件版（较为繁琐）**\n\n- 新增桌面、锁屏及控制中心小组件，支持查看悬浮窗运行状态和运行时长（自签时需保留插件 App 和跳转选项）。\n- 新增灵动岛及锁屏实时活动，支持独立于悬浮窗开启和关闭。\n\n<details open>\n<summary><strong>组件版安装注意事项</strong></summary>\n\n**推荐方式：使用 LiveContainer 内置的 SideStore，一次注册主程序和小组件。**\n\n在 **SideStore → 我的应用 → 左上角「+」** 中选择组件版（`_widgets.ipa`）。弹出「App Contains Extensions」时，选下图的**第二项「保留扩展（每个扩展单独注册 App ID）」**。\n\n英文界面对应 **Keep App Extensions (Register App ID for Each Extension)**。\n\n<a href=\"https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.3/sidestore-extensions.png\"><img src=\"https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.3/sidestore-extensions-preview.webp\" width=\"300\" alt=\"SideStore 扩展选项：选择第二项，保留扩展并为每个扩展单独注册 App ID\"></a>\n\n> 请在内置的 SideStore 中安装，不要直接导入 LiveContainer 的应用列表。组件版包含 1 个扩展，首次为主程序和扩展分别注册时共需 2 个 App ID。\n\n**签名要求与安装后检查**\n\n1. 自签时保留「插件 App」和「跳转」选项。主程序和组件需使用同一团队签名，签名标识要分别匹配各自的包名。\n2. 若工具改了主包名，组件包名也要同步改为「新主包名.widget」。只改主程序可能提示 `Mismatched bundle IDs`，这种情况下建议改用普通版。\n3. 主程序和组件需能访问同一共享钥匙串组。安装后打开「首页 → 更多设置 → 小组件检查」，绿勾表示扩展存在。添加组件后，数据共享显示「已验证」才表示收到了本次启动的回执。想点按桌面或锁屏组件启动悬浮窗，还需开启「快捷指令功能」。\n4. 锁屏小组件需要 iOS 16 或以上，实时活动需要 iOS 16.1 或以上，灵动岛需要支持该功能的机型，控制中心组件需要 iOS 18 或以上。\n\n</details>\n\n## 来源与署名\n\n感谢 [CaiWanFeng/PiP](https://github.com/CaiWanFeng/PiP) 提供原始示例。[GlobalRefresh-PiP](https://github.com/Yoroin/GlobalRefresh-PiP) 由 Yoroin 在此基础上继续开发和维护。继续开发或分发时，请保留原作者、维护者及对应的项目地址，并注明代码来源。\n\n[组件版源码（测试分支）](https://github.com/Yoroin/GlobalRefresh-PiP/tree/8d78c2f6426648729e43d47b46674b2781aeff38)\n\n## 自签说明\n\n两个 IPA 均不绑定个人证书，安装前请自行签名。两版共用版本号和更新通知，切换版本需手动安装。校验值见附件 `SHA256SUMS`。\n\n---\n\n> <a href=\"https://apps.apple.com/app/id6847932147\"><img src=\"https://raw.githubusercontent.com/Yoroin/GlobalRefresh-PiP/9f22f72ad0efc6dbc742d60795b79c1ee9aec391/assets/app-icon-rounded.png\" width=\"28\" height=\"28\" align=\"absmiddle\" alt=\"GlobalRefresh\"></a>&nbsp;**GlobalRefresh 已上架 App Store**\n>\n> 自签版与 App Store 版均为 Yoroin 维护。App Store 版无需自签，支持自动更新，小组件和控制中心组件。\n>\n> [前往 App Store 下载](https://apps.apple.com/app/id6847932147)",
+          "localizedDescription": "# 全局高刷 1.1.3（26.12.31）\n\n**日常使用推荐普通版，按需选择一个安装包即可。**\n\n- **普通版**（下载后缀 `_standard.ipa`）：无需签署小组件扩展，适合日常使用。\n- **组件版**（下载后缀 `_widgets.ipa`）：来自独立测试分支，增加小组件、灵动岛和锁屏实时活动。自签要求较高，请先查看下方注意事项。遇到灵动岛问题可选 **1.1.3fix 组件版**。\n\n原版 1.1.3 构建号：`2026123106`（普通版和组件版共用）。\n\n## 更新内容\n\n- 首页新增「刷新策略」，支持在 1.1.0fix 和 1.1.2 两套预设之间切换。两套预设均支持悬浮窗共存，并保留了对无法熄屏问题的修复。\n- 重构首页修改悬浮窗样式，可自定义时间、秒数、毫秒及上下行网速的显示。\n- 新增「历史运行记录」，支持查看最近 100 次悬浮窗运行记录及手动清空。\n- 检测到更新时，下载入口由 123 云盘更换为夸克网盘。\n- 优化启动逻辑，支持记忆 0.1 pt 高度并直接启动。\n\n**需要安装组件版（较为繁琐）**\n\n- 新增桌面、锁屏及控制中心小组件，支持查看悬浮窗运行状态和运行时长（自签时需保留插件 App 和跳转选项）。\n- 新增灵动岛及锁屏实时活动，支持独立于悬浮窗开启和关闭。\n\n## 1.1.3fix 组件版（按需下载）\n\n仅供遇到灵动岛显示或刷新率采样问题的组件版用户手动下载。**普通版用户无需更新。**\n\n- 修复部分场景下开启悬浮窗后，灵动岛无法正常显示的问题。\n- 修复悬浮窗收至屏幕侧边或调整至 0.1 pt 后，灵动岛可能无法获取刷新率的问题。\n- 安装后仅接收组件版的更新提醒，单独记录已跳过的更新。\n\n本次为补充构建，不单独推送更新。请在下方附件中选择 [`GlobalRefresh_1.1.3fix_2027010109_组件版.ipa`](https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.3/GlobalRefresh_1.1.3fix_2027010109_widgets.ipa)，自签要求见下方「组件版安装注意事项」。\n\n<details open>\n<summary><strong>组件版安装注意事项</strong></summary>\n\n**推荐方式：使用 LiveContainer 内置的 SideStore，一次注册主程序和小组件。**\n\n在 **SideStore → 我的应用 → 左上角「+」** 中选择组件版（`_widgets.ipa`）。弹出「App Contains Extensions」时，选下图的**第二项「保留扩展（每个扩展单独注册 App ID）」**。\n\n英文界面对应 **Keep App Extensions (Register App ID for Each Extension)**。\n\n<a href=\"https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.3/sidestore-extensions.png\"><img src=\"https://github.com/Yoroin/GlobalRefresh-PiP/releases/download/v1.1.3/sidestore-extensions-preview.webp\" width=\"300\" alt=\"SideStore 扩展选项：选择第二项，保留扩展并为每个扩展单独注册 App ID\"></a>\n\n> 请在内置的 SideStore 中安装，不要直接导入 LiveContainer 的应用列表。组件版包含 1 个扩展，首次为主程序和扩展分别注册时共需 2 个 App ID。\n\n**签名要求与安装后检查**\n\n1. 自签时保留「插件 App」和「跳转」选项。主程序和组件需使用同一团队签名，签名标识要分别匹配各自的包名。\n2. 若工具改了主包名，组件包名也要同步改为「新主包名.widget」。只改主程序可能提示 `Mismatched bundle IDs`，这种情况下建议改用普通版。\n3. 主程序和组件需能访问同一共享钥匙串组。安装后打开「首页 → 更多设置 → 小组件检查」，绿勾表示扩展存在。添加组件后，数据共享显示「已验证」才表示收到了本次启动的回执。想点按桌面或锁屏组件启动悬浮窗，还需开启「快捷指令功能」。\n4. 锁屏小组件需要 iOS 16 或以上，实时活动需要 iOS 16.1 或以上，灵动岛需要支持该功能的机型，控制中心组件需要 iOS 18 或以上。\n\n</details>\n\n## 来源与署名\n\n感谢 [CaiWanFeng/PiP](https://github.com/CaiWanFeng/PiP) 提供原始示例。[GlobalRefresh-PiP](https://github.com/Yoroin/GlobalRefresh-PiP) 由 Yoroin 在此基础上继续开发和维护。继续开发或分发时，请保留原作者、维护者及对应的项目地址，并注明代码来源。\n\n[组件版源码（测试分支）](https://github.com/Yoroin/GlobalRefresh-PiP/tree/8d78c2f6426648729e43d47b46674b2781aeff38) · [1.1.3fix 组件版源码](https://github.com/Yoroin/GlobalRefresh-PiP/tree/4ba08c211948218e4bbe0e37ad36d0da6b42ff07)\n\n## 自签说明\n\n所有 IPA 均不绑定个人证书，安装前请自行签名。原版 1.1.3 的普通版和组件版共用更新通知，切换版本需手动安装。原版校验值见附件 `SHA256SUMS`。\n\n1.1.3fix 组件版 SHA-256：`700e7188c093b4a46d8c1b6cd39a5918bebc250b8694d9fb1e8f5f99d802f273`\n\n---\n\n> <a href=\"https://apps.apple.com/app/id6847932147\"><img src=\"https://raw.githubusercontent.com/Yoroin/GlobalRefresh-PiP/9f22f72ad0efc6dbc742d60795b79c1ee9aec391/assets/app-icon-rounded.png\" width=\"28\" height=\"28\" align=\"absmiddle\" alt=\"GlobalRefresh\"></a>&nbsp;**GlobalRefresh 已上架 App Store**\n>\n> 自签版与 App Store 版均为 Yoroin 维护。App Store 版无需自签，支持自动更新，小组件和控制中心组件。\n>\n> [前往 App Store 下载](https://apps.apple.com/app/id6847932147)",
           "ipaBundleIdentifier": "com.yoroin.globalrefresh"
         }
       ],
@@ -75765,9 +76099,9 @@
           "version": "2.2.2",
           "date": "2026-12-28T23:56:38Z",
           "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.2.2/MoviePilot-2.2.2-ios-legacy-unsigned.ipa",
-          "size": 31688899,
+          "size": 31774742,
           "releaseChannel": "release",
-          "localizedDescription": "MoviePilot **2.2.2** 更新手机、平板与电视的媒体库浏览和连接体验。\n\n### 本次更新\n\n- 发现页与媒体库可从右上角切换媒体来源，支持在已配置的存储实例中为本地媒体库分配目录。电视端可从发现详情直接打开当前成员已入库的作品。\n- 手机端简化登录页。电视端记住手动登录凭据，方便下次连接。\n- 修复 Android 媒体库详情、切集手势和电视配对超时问题。Android TV 通用包支持 Android 9。\n- 更新 Apple TV 应用图标与顶部货架图片，修复鸿蒙部分分库在来源切换菜单中不显示的问题。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| **iOS / iPadOS 标准包** | `2.2.2` | `MoviePilot-2.2.2-ios-unsigned.ipa` | iOS / iPadOS 17.4+，使用 AetherEngine 7.83.1。下载后重签安装。 |\n| **iOS / iPadOS 兼容包** | `2.2.2` | `MoviePilot-2.2.2-ios-legacy-unsigned.ipa` | iOS / iPadOS 16–17.3，使用 AetherEngine 6.89.1。小组件需 iOS 17，重签时保持 App Groups 一致。 |\n| **Apple TV（tvOS）** | `2.2.2` | `MoviePilot-2.2.2-tvos-unsigned.ipa` | tvOS 17.4+，使用 AetherEngine 7.83.1，含 Top Shelf 扩展。下载后重签安装，重签时保持 App Groups（`group.com.moviepilot.app.tv`）一致。 |\n| **Android 手机/平板（推荐）** | `2.2.2` | `MoviePilot-2.2.2-android-arm64-v8a.apk` | 适用于绝大多数现代 64 位 ARM 手机与平板（**Android 10 / API 29+**），体积更小，可直接安装。 |\n| **Android 手机/平板（通用）** | `2.2.2` | `MoviePilot-2.2.2-android-universal.apk` | 同时包含 `arm64-v8a`、`armeabi-v7a` 与 `x86_64` 架构，兼容 32 位旧设备与桌面模拟器。 |\n| **Android TV（推荐）** | `2.2.2` | `MoviePilot-2.2.2-android-tv-arm64-v8a.apk` | 独立电视端（`com.moviepilot.app.tv`），适用于 64 位 ARM Android TV / 智能电视与主流电视盒子（**Android 9+**），内置 MPV 4K 硬解与遥控器焦点体验。 |\n| **Android TV（通用）** | `2.2.2` | `MoviePilot-2.2.2-android-tv-universal.apk` | 独立电视端多架构通用包（`arm64-v8a` / `armeabi-v7a` / `x86_64`），兼容 32 位电视盒子与 x86 电视设备。 |\n| **HarmonyOS NEXT（手机/平板）** | `2.2.2` | `MoviePilot-2.2.2-harmony-unsigned.hap` | 适用于 **HarmonyOS NEXT（API 12+）** 手机与平板，供开发者配置签名后安装至真机或模拟器。 |\n| **HarmonyOS NEXT 智慧屏（TV）** | `2.2.2` | `MoviePilot-2.2.2-harmony-tv-unsigned.hap` | 独立鸿蒙智慧屏大屏客户端（`deviceTypes: [\"tv\"]`），支持自动解码、强制软解与全屏歌词，供配置签名后安装至鸿蒙智慧屏。 |\n\nRelease 同时提供统一校验文件 `SHA256SUMS`。本次发布的内部构建号为 `61`（Android 版本代码 `2020261`，HarmonyOS 版本代码 `2020261`）。\n\n原生通行密钥还要求最终签名与官方域名关联一致：iOS 公开 IPA 仍需正式重签，个人重签不自动继承官方 Associated Domains；Android 需支持通行密钥的凭据提供方；HarmonyOS 原生认证需 6.0 / API 20+。HarmonyOS 应用市场版审核状态独立于 GitHub 构建和发布。\n\n构建源码：[0bef26eba598e85a1477064a15cfa2d9ae2cae75](https://github.com/jxxghp/MoviePilot-App/commit/0bef26eba598e85a1477064a15cfa2d9ae2cae75)。",
+          "localizedDescription": "MoviePilot **2.2.2** 更新手机、平板与电视的媒体库浏览和连接体验。\n\n### 本次更新\n\n- 发现页与媒体库可从右上角切换媒体来源，支持在已配置的存储实例中为本地媒体库分配目录。电视端可从发现详情直接打开当前成员已入库的作品。\n- 手机端简化登录页。电视端记住手动登录凭据，方便下次连接。\n- 修复 Android 媒体库详情、切集手势和电视配对超时问题。Android TV 通用包支持 Android 9。\n- 修复 iPhone 登录后或重新打开应用时，进入发现页可能闪退的问题。\n- 更新 Apple TV 应用图标与顶部货架图片，修复鸿蒙部分分库在来源切换菜单中不显示的问题。\n\n### 安装包说明\n\n| 平台 | 版本 | 产物文件 | 适用设备与安装说明 |\n| :--- | :--- | :--- | :--- |\n| **iOS / iPadOS 标准包** | `2.2.2` | `MoviePilot-2.2.2-ios-unsigned.ipa` | iOS / iPadOS 17.4+，使用 AetherEngine 7.83.1。下载后重签安装。 |\n| **iOS / iPadOS 兼容包** | `2.2.2` | `MoviePilot-2.2.2-ios-legacy-unsigned.ipa` | iOS / iPadOS 16–17.3，使用 AetherEngine 6.89.1。小组件需 iOS 17，重签时保持 App Groups 一致。 |\n| **Apple TV（tvOS）** | `2.2.2` | `MoviePilot-2.2.2-tvos-unsigned.ipa` | tvOS 17.4+，使用 AetherEngine 7.83.1，含 Top Shelf 扩展。下载后重签安装，重签时保持 App Groups（`group.com.moviepilot.app.tv`）一致。 |\n| **Android 手机/平板（推荐）** | `2.2.2` | `MoviePilot-2.2.2-android-arm64-v8a.apk` | 适用于绝大多数现代 64 位 ARM 手机与平板（**Android 10 / API 29+**），体积更小，可直接安装。 |\n| **Android 手机/平板（通用）** | `2.2.2` | `MoviePilot-2.2.2-android-universal.apk` | 同时包含 `arm64-v8a`、`armeabi-v7a` 与 `x86_64` 架构，兼容 32 位旧设备与桌面模拟器。 |\n| **Android TV（推荐）** | `2.2.2` | `MoviePilot-2.2.2-android-tv-arm64-v8a.apk` | 独立电视端（`com.moviepilot.app.tv`），适用于 64 位 ARM Android TV / 智能电视与主流电视盒子（**Android 9+**），内置 MPV 4K 硬解与遥控器焦点体验。 |\n| **Android TV（通用）** | `2.2.2` | `MoviePilot-2.2.2-android-tv-universal.apk` | 独立电视端多架构通用包（`arm64-v8a` / `armeabi-v7a` / `x86_64`），兼容 32 位电视盒子与 x86 电视设备。 |\n| **HarmonyOS NEXT（手机/平板）** | `2.2.2` | `MoviePilot-2.2.2-harmony-unsigned.hap` | 适用于 **HarmonyOS NEXT（API 12+）** 手机与平板，供开发者配置签名后安装至真机或模拟器。 |\n| **HarmonyOS NEXT 智慧屏（TV）** | `2.2.2` | `MoviePilot-2.2.2-harmony-tv-unsigned.hap` | 独立鸿蒙智慧屏大屏客户端（`deviceTypes: [\"tv\"]`），支持自动解码、强制软解与全屏歌词，供配置签名后安装至鸿蒙智慧屏。 |\n\nRelease 同时提供统一校验文件 `SHA256SUMS`。本次发布的内部构建号为 `61`（Android 版本代码 `2020261`，HarmonyOS 版本代码 `2020261`）。\n\n原生通行密钥还要求最终签名与官方域名关联一致：iOS 公开 IPA 仍需正式重签，个人重签不自动继承官方 Associated Domains；Android 需支持通行密钥的凭据提供方；HarmonyOS 原生认证需 6.0 / API 20+。HarmonyOS 应用市场版审核状态独立于 GitHub 构建和发布。\n\n构建源码：[f4e9df5887efa348f0a5ad0cad6ed3860eab907c](https://github.com/jxxghp/MoviePilot-App/commit/f4e9df5887efa348f0a5ad0cad6ed3860eab907c)。",
           "ipaBundleIdentifier": "org.moviepilot.app"
         }
       ],
@@ -75837,12 +76171,12 @@
       "category": "Movies",
       "versions": [
         {
-          "version": "0.4.25",
-          "date": "2026-12-31T05:55:41Z",
-          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.25/mydouyin-ios-0.4.25-unsigned.ipa",
-          "size": 23171093,
+          "version": "0.4.26",
+          "date": "2026-12-31T15:16:14Z",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.26/mydouyin-ios-0.4.26-unsigned.ipa",
+          "size": 23202543,
           "releaseChannel": "release",
-          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.25-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.25-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **抖音「我的」主页、「同城」、同音乐作品、保存命名模板与听抖音省电（Android & iOS）** Android 新增抖音 / TikTok「我的」个人主页，支持编辑个人资料与作品隐私权限（#1702）；新增抖音「同城」频道，支持 IP 定位与手动切换城市（#1860）；短视频补齐精确到秒的发布时间与 IP 属地（#1865），修复搜索页视频弹幕与顶栏重叠（#1864）；右下角音乐新增「查看同音乐作品」并支持连续上下滑刷看（#1886）；抖音 / Twitter / 插件保存视频、图片与封面支持自定义命名模板（#1890）；修复浅色主题首页封面未加载时闪近白底（#1881）。修复「听抖音」（及番茄 / 喜马拉雅音频通道）暂停后前台服务与定时器未退出导致后台持续耗电（#1899），并优化手机息屏与后台无用轮询。\n- **红果家庭多账号、MyTV 竖版选台、央视直播花屏修复与 TV 遥控体验（Android & Android TV）** **红果短剧** 支持家庭多账号保存与切换，追剧、收藏、续播进度与云端回写按账号完全隔离（#1885）；安卓 / TV 短剧播放器面板内置倍速切换（#1852），同步对齐临近片尾原进度续播（#1895）与漫剧出品方标识（#1855）。**Android TV** 各模式从右侧按左键返回侧栏时精准回到当前频道不再乱跳（#1897），修复客厅伴侣配对输入配对码重复吞字与删除（#1861）。**MyTV** 手机 / 平板影视直播选台改为「左分组、右频道」竖版双栏菜单（#1884），手机端源列表直接提供内置本地 T3 引擎（#1875），支持影视仓多仓切换（#1849）并修复 T3 初始化失败崩溃（#1862）；修复 **央视直播（MyTVLive）** 手机与电视端 H5E 加密流斜条纹花屏（#1877）。\n- **本机直接网页/扫码登录、插件快捷安装卸载与平台补齐（Android & iOS）** Android 与 iOS 全面支持按内核声明在本机完成各平台网页登录，并新增虎牙、斗鱼扫码登录与经海外代理打开 YouTube 登录页；Android 手机端「切换平台」面板新增「+ 安装插件」快捷入口，支持长按插件拖至顶部垃圾桶二次确认卸载（#1908），知乎问题详情页每个回答的赞同/收藏/评论操作栏改为固定在对应回答底部不再随页面滚动悬浮（#1909）。Android 与 iOS 接入 YouTube 直播 DVR 进度条回看（#1863）；iOS 修复人人视频播完自动切下一集（#1854）；Android 封面加载不再阻塞等待 HEIF 探测（#1873），系统密钥库或解码器无响应时内核照常启动（#1878），全局搜索不再显示已隐藏平台（#1876）。\n- **共享核心升级（Android & iOS）** 内置 **看剧AI（`kanju 0.1.0`）**（#1604）、**PandaTV** 聚合直播与直连重试（#1770）、**MyTwitter 0.1.6**、**MyWebDAV `.nomedia`（#1856）** 与缩略图（#1846）、插件市场下载前能力/版本校验（#1902、#1907）、B 站 CDN 加速开关持久保存（#1868）与人人收藏完整展示（#1850）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\nSideStore Source：`https://mydouyin.pages.dev/mydouyin/sidestore-source.json`\n国内非 CF 备用直连（无代理可用）：`https://wget.la/https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-tv-0.4.25-universal.apk`（官网 [多线路下载](https://mydouyin.pages.dev/#install) 支持一键切换）",
+          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.26-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.26-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **Android TV 远距离大字模式、遥控器网页登录、红果预约提醒与抖音合集（Android TV）** TV「设置 → 通用与播放 → 外观」新增「观看距离（标准 / 远距离）」与独立「界面字号（100% / 125% / 150%）」，1080p 海报网格自动 6 列转 4 列并支持两行/聚焦展三行片名，完全不影响视频画幅与字幕/弹幕字号（#1941）；网页登录、平台验证与漫源登录窗口统一支持遥控器按返回切到底部「关闭 / 完成登录」并保留输入进度（#1940）；TV 端红果短剧详情页与列表支持遥控器直接预约待上线剧集/新一季并在上线时弹窗提醒直达播放（#1942）；TV 端抖音刷到合集视频长按 OK 面板新增「合集列表」选集连播（#1927）。\n- **本机 T3 透明宿主支持免伴侣扫码弹窗（Android TV & 手机）** 在本机 T3 引擎进程 `:tvbox_dex` 内新增按需拉起的透明 `SpiderActivity` 宿主，不配桌面伴侣时夸克等网盘 T3 片源也能直接在电视与手机上弹出扫码框和 WebView 登录窗（#1943、#1875）。\n- **平板横屏左右分栏、全屏歌词、MyLive 平台分类与抖音/红果修复（Android & iOS）** Android 平板横屏（≥700dp）播放 B 站等长视频自动启用「左视频 + 右简介/选集/评论」左右分栏，与 iPadOS 保持一致（#1937）；音频插件带歌词轨（VTT/SRT/LRC）时在 TV 与手机/平板横屏展示居中高亮同步滚动歌词（#1918）；MyLive 聚合直播顶部改为「关注 + 各平台」并接入 7 大平台真实分类分区（#1934）。修复安卓手机抖音推荐流从第 2 条起单击暂停不显示居中暂停图标（#1933）、刷过直播间后文案与按键一直消失（#1930）、红果追剧多季未合并为单张卡片（#1920）、临近片尾剩 3 秒返回重播（#1921）以及移动端 YouTube 评论总数停在 20（#1863）。同步升级内置插件 `kanju 0.1.1`、`webdav 0.1.5`、`xhs 0.2.16` 及斗鱼多端口弹幕（#1938）、虎牙官方签名（#1919）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\nSideStore Source：`https://mydouyin.pages.dev/mydouyin/sidestore-source.json`\n国内非 CF 备用直连（无代理可用）：`https://wget.la/https://github.com/margbug01/MyDouyin/releases/download/mobile-latest/mydouyin-tv-0.4.26-universal.apk`（官网 [多线路下载](https://mydouyin.pages.dev/#install) 支持一键切换）",
           "ipaBundleIdentifier": "dev.margbug.mydouyin.ios"
         }
       ],
@@ -76589,13 +76923,13 @@
       "category": "Movies",
       "versions": [
         {
-          "version": "1.21.0",
-          "date": "2026-12-22T12:14:47Z",
-          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.21.0/VeneraNext-ios-1.21.0%2B260.ipa",
-          "size": 22276471,
-          "buildVersion": "260",
+          "version": "1.22.0",
+          "date": "2026-12-31T16:01:29Z",
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.22.0/VeneraNext-ios-1.22.0%2B261.ipa",
+          "size": 22421966,
+          "buildVersion": "261",
           "releaseChannel": "release",
-          "localizedDescription": "## v1.21.0\n\n### 修复\n\n- 阅读时网络短暂中断，停在原页也能自动重试加载图片（#301）。\n- 浏览大型本地收藏夹时，后台更新封面不再让列表突然跳回顶部（#296）。\n- 修复切换封面或离开页面后，缩略图加载失败仍可能被误报为应用异常的问题。\n\n### 新增\n\n- 图片加载失败时，可点击单张图片重试，也可用阅读器顶栏的刷新按钮批量重试（#301）。\n- 漫画详情页新增「跨源搜索」，可以用书名在其他漫画源查找作品，也能修改关键词后再搜（#295）。\n- 单源搜索支持跨页多选，可把多页选中的漫画一起加入本地收藏夹。搜索结果和本地收藏都支持区间选择（#163、#283）。\n- WebDAV 漫画归档支持按文件名搜索和拖动滚动条快速定位，切换筛选时保留已勾选的文件（#279、#280）。\n- 漫画源可在自己的设置里提供工具页，展示账号、签到日历或线路测速结果（#222）。\n- 支持漫画源在评论中只遮住剧透文字。点击可逐处揭开，复制时未揭开的内容仍会被遮住（#300）。\n- 应用新增韩语，可跟随系统或在「设置 → 应用 → 语言」切换。官网和 README 也提供韩文版。\n\n### 改进\n\n- 优先加载正在阅读的图片，复用同一站点的连接，减少重复连接的等待。预加载默认 4 张、最多 20 张，可按漫画源或单本漫画调整（#301、#309）。\n- 「漫画源」页可直接管理排序，搜索首页、结果页和聚合搜索都沿用所选顺序（#297）。\n- 「上次阅读」按所在分组显示进度，不再把连载和单行本的章数加在一起（#285）。\n- 网络收藏可点击整行添加或移除漫画（#281）。\n- 从应用打开官网鸣谢名单时，页面跟随应用语言。官网可查看隐私政策和 Windows 代码签名政策。\n- Windows 安装程序和主程序显示一致的完整版本号。\n\n### Windows 安装提示\n\n本版 Windows 安装程序和主程序仍未签名。请从项目官网或 GitHub Releases 下载。\n\n## Windows\n\n[代码签名政策 / Code signing policy](https://cyrilpeng.github.io/Venera-Next/code-signing/)",
+          "localizedDescription": "<!-- VeneraNext: release greeting\n## v1.22.0 -->\n# 以此版本作别 2026，祝各位新的一年万事顺遂。\n# Signing off 2026 with this release. Wishing you smooth sailing into 2027.\n\n### 新增\n\n- 本地漫画支持外挂字幕（实验），默认关闭。在「设置 → 阅读器 → 外挂漫画字幕（实验）」开启后，可从阅读器顶栏载入本章的 ACBF 字幕、切换译文，或用原文和译文跨章搜索对白。\n- 历史记录可切换为画廊，单独设置列数，也可多选漫画加入本地收藏夹（#325）。\n- 漫画源可以给评论中的单张图片或 GIF 加上剧透遮罩，点击揭开后才加载图片（#305）。\n- 可在阅读页顶栏的「设置」中单独关闭当前漫画源的图片自动重试。关闭后，仍可点「重试」或用顶栏刷新补图（#301）。\n\n### 字幕制作\n\n阅读器可离线显示已有字幕，不会自动识字或翻译。项目仓库另提供 Windows 桌面制作工具，可在本地识字和校对，也可自行配置外部翻译服务。\n\n### 修复\n\n- 修复阅读时因连接中断或服务器迟迟不响应而长时间白屏的问题。重试时优先加载当前屏幕上的图片，并显示排队和重试进度。\n- 修复部分 Android TV 设备按一次返回会连续关闭两层弹窗的问题。查看本页对白时，按返回先回到字幕面板，再回到阅读器。\n- 竖向连续和瀑布流模式下，保存、分享和收藏优先选中屏幕中央的图片（#335）。\n- 减少滚动阅读时收藏图标闪烁、页码反复出现的问题（#337）。\n- 修复操作提示和归档文件名挡住滚轮或手指滑动的问题（#336）。\n- 修复 Linux 桌面版在部分 Wayland/X11 环境下窗口外围出现黑色边框的问题（#333）。\n- 修复漫画封面上的阅读进度、收藏和更新标签在不同字号下边缘错位的问题（#343）。\n- 从首页、探索或分类切回大型本地收藏夹时，列表会恢复原来的位置。收藏没有变化时，不再整页重新加载（#317）。\n- 搜索结果页确认筛选后才重新搜索。切换漫画源时使用输入框里最新的关键词，不再带入原源自动添加的语言条件。返回可恢复原来的结果和筛选状态（#324）。\n- 调整搜索源顺序后，首页「漫画源」卡片与「已安装」列表的顺序保持一致（#297）。\n- 修复部分漫画源无法从网页中读取链接和文字的问题。\n- 更新包下载失败时，保留最初的错误原因，方便排查。\n\n## Windows\n\n本版 Windows 主程序和安装器未签名。请从本页下载，可在附件列表核对 SHA-256。\n\nThe Windows app and installer are unsigned for this release. Download them here and check the SHA-256 digests under Assets.\n\n[代码签名政策 / Code signing policy](https://cyrilpeng.github.io/Venera-Next/code-signing/)",
           "ipaBundleIdentifier": "com.github.cyrilpeng.veneranext"
         }
       ],
